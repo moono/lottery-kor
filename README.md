@@ -46,6 +46,8 @@ python3 -m webapp.server
 
 전체 이력과 최근 1년을 전환할 수 있습니다. 기준일은 저장된 분석 데이터의 `as_of`이며, 페이지를 열 때 자동으로 갱신하지 않습니다. 최근 1년은 현재 스냅샷에서 2025-12-02~2026-12-02입니다.
 
+상단의 **자동 · 라이트 · 다크** 버튼으로 테마를 바꿀 수 있습니다. 기본값은 브라우저 설정을 따르는 자동이며, 수동 선택은 브라우저에 저장됩니다. 통계 색상과 번호·버튼의 글자 대비도 테마에 맞춰 조정합니다.
+
 번호 생성 방식과 화면 구성, API는 [웹앱 설명](webapp/README.md)을 참고하세요. 테마 생성은 과거 통계를 활용한 선택 규칙으로 당첨 확률을 높이는 예측 모델이 아닙니다.
 
 ## 검증
@@ -59,9 +61,12 @@ python3 -m unittest discover -s tests -v
 ```sh
 uv run --with playwright python -m playwright install chromium
 uv run --with playwright python tests/browser_smoke.py
+uv run --with playwright python tests/theme_browser.py
 ```
 
 검증은 생성 테마·중복·CSV·복사·집계 조건 연결과 320/390/768/1440px 화면을 확인합니다. 실행 결과와 화면 캡처는 기본적으로 `/tmp/lottery-web-check`에 저장됩니다.
+
+테마 검증은 브라우저 설정 추적·선택 저장·다른 탭 동기화·저장소 제한 환경과 라이트/다크의 텍스트 대비를 확인하며, 결과는 `/tmp/lottery-theme-check`에 저장됩니다. 두 브라우저 검증 스크립트는 `--url`로 Docker 앱 주소도 지정할 수 있습니다.
 
 ## 저장된 데이터
 

@@ -205,7 +205,7 @@ def handler_factory(data):
                     self.send_json(data.cohort(query)[0])
                 elif url.path == "/fonts/PretendardVariable.woff2":
                     self.send_body((STATIC / "fonts/PretendardVariable.woff2").read_bytes(), "font/woff2")
-                elif url.path in {"/", "/index.html", "/app.js", "/styles.css", "/favicon.svg"}:
+                elif url.path in {"/", "/index.html", "/app.js", "/theme.js", "/styles.css", "/favicon.svg"}:
                     name = "index.html" if url.path == "/" else url.path[1:]
                     mime = {".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml"}
                     self.send_body((STATIC / name).read_bytes(), mime[Path(name).suffix] + "; charset=utf-8")

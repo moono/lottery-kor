@@ -4,8 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="theme-color" content="#f5f6f8" />
+    <meta name="color-scheme" content="light dark" />
     <title>Lotto Lab · 번호에 담긴 기록</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script src="/theme.js"></script>
     <link rel="stylesheet" href="/styles.css" />
     <script type="module" src="/app.js"></script>
   </head>
@@ -58,7 +60,35 @@
         <div class="breadcrumb">
           Lotto Lab <span>/</span> <strong id="breadcrumb">번호 만들기</strong>
         </div>
-        <span class="snapshot" id="snapshot">데이터 불러오는 중</span>
+        <div class="topbar-actions">
+          <span class="snapshot" id="snapshot">데이터 불러오는 중</span>
+          <div class="color-mode-switch" role="group" aria-label="화면 테마">
+            <button
+              type="button"
+              data-color-mode="system"
+              aria-pressed="true"
+              title="브라우저 설정 따르기"
+            >
+              자동
+            </button>
+            <button
+              type="button"
+              data-color-mode="light"
+              aria-pressed="false"
+              title="밝은 테마"
+            >
+              라이트
+            </button>
+            <button
+              type="button"
+              data-color-mode="dark"
+              aria-pressed="false"
+              title="어두운 테마"
+            >
+              다크
+            </button>
+          </div>
+        </div>
       </header>
       <main id="main">
         <div class="page-heading">

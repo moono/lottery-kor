@@ -187,13 +187,32 @@ function drawList(rows, limit = 6) {
     )
     .join("")}</div>`;
 }
-const ratePalette = [
-  [241, 249, 245],
-  [195, 230, 209],
-  [127, 193, 157],
-  [48, 137, 101],
-  [7, 76, 57],
-];
+const ratePalettes = {
+  light: [
+    [241, 249, 245],
+    [195, 230, 209],
+    [127, 193, 157],
+    [48, 137, 101],
+    [7, 76, 57],
+  ],
+  dark: [
+    [25, 40, 36],
+    [35, 73, 59],
+    [47, 115, 83],
+    [89, 174, 124],
+    [172, 230, 189],
+  ],
+};
+function ratePalette() {
+  return ratePalettes[
+    document.documentElement.dataset.theme === "dark" ? "dark" : "light"
+  ];
+}
+function rateGradient() {
+  return `linear-gradient(90deg,${ratePalette()
+    .map((rgb) => `rgb(${rgb.join(",")})`)
+    .join(",")})`;
+}
 function rateScale(rates) {
   const observed = rates.filter(Number.isFinite);
   return {
@@ -204,18 +223,18 @@ function rateScale(rates) {
 }
 function rateColorStyle(rate, scale) {
   if (!Number.isFinite(rate)) return "";
+  const palette = ratePalette();
   const fraction =
     scale.max > scale.min
       ? (rate - scale.min) / (scale.max - scale.min)
       : rate > 0
         ? 0.5
         : 0;
-  const position =
-    Math.max(0, Math.min(1, fraction)) * (ratePalette.length - 1);
-  const index = Math.min(Math.floor(position), ratePalette.length - 2);
-  const rgb = ratePalette[index].map((channel, i) =>
+  const position = Math.max(0, Math.min(1, fraction)) * (palette.length - 1);
+  const index = Math.min(Math.floor(position), palette.length - 2);
+  const rgb = palette[index].map((channel, i) =>
     Math.round(
-      channel + (ratePalette[index + 1][i] - channel) * (position - index),
+      channel + (palette[index + 1][i] - channel) * (position - index),
     ),
   );
   const linear = rgb.map((channel) => {
@@ -232,16 +251,31 @@ function rateColorStyle(rate, scale) {
 }
 function rateLegend(scale) {
   if (scale.min == null) return '<div class="heat-legend">표본 없음</div>';
-  const gradient = ratePalette.map((rgb) => `rgb(${rgb.join(",")})`).join(",");
   return `<div class="heat-legend" data-color-min="${scale.min}" data-color-max="${scale.max}">
     ${
       scale.min === scale.max
         ? `<span>출현율 ${pct(scale.min)} · 모든 값 동일</span>`
-        : `<span>낮음 ${pct(scale.min)}</span><span class="legend-gradient" style="background:linear-gradient(90deg,${gradient})" aria-hidden="true"></span><span>높음 ${pct(scale.max)}</span><span class="legend-note">현재 화면의 최저~최고</span>`
+        : `<span>낮음 ${pct(scale.min)}</span><span class="legend-gradient" style="background:${rateGradient()}" aria-hidden="true"></span><span>높음 ${pct(scale.max)}</span><span class="legend-note">현재 화면의 최저~최고</span>`
     }
     ${scale.hasMissing ? '<span class="legend-note">— 표본 없음</span>' : ""}
   </div>`;
 }
+function refreshRateColors() {
+  // Recolor in place so theme changes preserve selections, scroll and generated sets.
+  $$("[data-color-min][data-color-max]").forEach((legend) => {
+    const scale = {
+      min: Number(legend.dataset.colorMin),
+      max: Number(legend.dataset.colorMax),
+    };
+    $$("[data-rate]", legend.previousElementSibling).forEach((cell) => {
+      const rate = cell.dataset.rate === "" ? null : Number(cell.dataset.rate);
+      cell.style.cssText = rateColorStyle(rate, scale);
+    });
+    const gradient = $(".legend-gradient", legend);
+    if (gradient) gradient.style.background = rateGradient();
+  });
+}
+window.addEventListener("lotto:themechange", refreshRateColors);
 function numberGrid(
   counts,
   total,
