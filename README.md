@@ -1,1 +1,83 @@
 # lottery-kor
+
+한국 로또 6/45 분석을 위한 프로젝트입니다.
+
+## Docker Compose로 실행 (원격 서버)
+
+원격 서버의 프로젝트 폴더에서 실행합니다. Docker Engine과 `docker compose` 플러그인이 필요하며, 서버에 Python을 별도로 설치할 필요는 없습니다.
+
+```sh
+docker compose up -d --build --wait
+```
+
+클라이언트 브라우저에서 **`http://원격서버IP:8080`**으로 접속합니다. 기본 바인딩은 `0.0.0.0:8080`이며, 서버의 해당 TCP 포트에 접근할 수 있는 네트워크 환경이어야 합니다. 컨테이너 내부 앱은 `0.0.0.0:8000`에서 실행합니다.
+
+포트를 바꾸려면 `.env.example`을 `.env`로 복사한 뒤 `LOTTO_PORT`를 수정하고 다시 `docker compose up -d --wait`를 실행합니다. `.env` 없이도 기본값으로 실행됩니다.
+
+```sh
+cp .env.example .env
+docker compose config
+docker compose ps
+docker compose logs -f web
+docker compose down
+```
+
+위 명령은 각각 설정 파일 준비·확인, 상태 확인, 로그 보기, 중지에 사용합니다. `./data`는 읽기 전용으로 마운트되므로 컨테이너를 교체해도 프로젝트의 데이터는 유지됩니다. 데이터를 갱신한 뒤에는 `docker compose restart web`, 앱 코드를 변경한 뒤에는 `docker compose up -d --build --wait`를 실행합니다.
+
+SSH 터널, 이미지 단독 실행 및 데이터 갱신 방법은 [Docker 실행 안내](docs/docker.md)를 참고하세요.
+
+## 웹앱 실행
+
+Python 3.10 이상에서 별도의 패키지 설치 없이 실행합니다. 저장된 데이터를 읽으며 외부 API나 데이터베이스는 필요하지 않습니다.
+
+```sh
+python3 -m webapp.server
+```
+
+브라우저에서 **http://127.0.0.1:8000**을 엽니다. 포트를 바꾸려면 `--port 8080`을 지정합니다. 기본값은 로컬 주소에만 연결합니다.
+
+- **번호 만들기**: 무작위·다빈도·저빈도·최근 1년·2개/3개 조합·월별·명절/공휴일/선거·판매량·당첨금 등 10개 테마. 1·5·10·15·20세트 또는 1~100세트 직접 입력. 세트 내 번호 및 한 배치 내 세트 중복 방지, 전체/개별 복사, CSV 저장.
+- **번호 출현 통계**: 번호별 횟수·출현율, 해당 번호가 나온 추첨, 홀짝 구성, 번호 합 분포.
+- **함께 나온 번호**: 2·3·4개 조합 순위, 최소 출현 횟수 필터, 특정 번호의 동반 출현, 실제 추첨 조회.
+- **연간 추첨 기록**: 최근 1년 또는 각 연도별 날짜×번호 히트맵, 번호 강조, 회차 선택.
+- **월별 패턴**: 12개월×45개 번호의 출현율과 실제 횟수, 선택한 월을 생성 테마로 연결.
+- **명절·이벤트**: 설·추석·공휴일·긴 연휴·선거 종류별 전/중/후 비교, 표본 수와 전체 기간 기준값, 생성 조건 연결.
+- **판매·당첨금**: 판매액·계산한 판매 게임 수·1등 당첨금·당첨 게임 수 추이, 회차별 조회.
+
+전체 이력과 최근 1년을 전환할 수 있습니다. 기준일은 저장된 분석 데이터의 `as_of`이며, 페이지를 열 때 자동으로 갱신하지 않습니다. 최근 1년은 현재 스냅샷에서 2025-12-02~2026-12-02입니다.
+
+번호 생성 방식과 화면 구성, API는 [웹앱 설명](webapp/README.md)을 참고하세요. 테마 생성은 과거 통계를 활용한 선택 규칙으로 당첨 확률을 높이는 예측 모델이 아닙니다.
+
+## 검증
+
+```sh
+python3 -m unittest discover -s tests -v
+```
+
+브라우저 통합 검증은 선택 사항이며 Playwright와 Chromium이 필요합니다. 앱 서버를 실행한 상태에서 실행합니다.
+
+```sh
+uv run --with playwright python -m playwright install chromium
+uv run --with playwright python tests/browser_smoke.py
+```
+
+검증은 생성 테마·중복·CSV·복사·집계 조건 연결과 320/390/768/1440px 화면을 확인합니다. 실행 결과와 화면 캡처는 기본적으로 `/tmp/lottery-web-check`에 저장됩니다.
+
+## 저장된 데이터
+
+초기 데이터와 열 정의, 출처, 검증 범위는 [data/README.md](data/README.md)를 참고하세요.
+
+- [통합 CSV](data/lotto_draws.csv): 회차별 번호, 등위별 당첨금·당첨 게임 수, 판매금액과 계산한 판매 게임 수
+- [통합 JSON](data/lotto_draws.json)
+- [수집 메타데이터](data/metadata.json)
+
+월별·설날·추석·공휴일·선거일 전후 번호 통계는 [행사별 분석 설명](data/analysis/README.md)과 [집계 JSON](data/analysis/event_statistics.json)에 저장되어 있습니다.
+
+초기 데이터를 다시 내려받으려면 다음 명령을 실행합니다.
+
+```sh
+python3 scripts/bootstrap_lotto_data.py
+python3 scripts/build_event_statistics.py --as-of YYYY-MM-DD
+```
+
+`YYYY-MM-DD`를 실제 분석 기준일로 바꿉니다. 데이터를 갱신한 뒤 웹앱 서버를 다시 시작해야 반영됩니다. 공휴일·선거 목록의 생성 범위를 벗어나는 새 기간은 달력과 선거 자료부터 갱신해야 합니다.

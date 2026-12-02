@@ -1,0 +1,21 @@
+{
+  "generated_at_utc": "2026-12-02T01:17:53.485107+00:00",
+  "as_of": "2026-12-02",
+  "source_draws_sha256": "35ee3fddae5e2a0bed3001d26f775b005429180638b57372954199e0b3f20e65",
+  "source_calendar_sha256": "02db7228777d08b769bb230e2b9eb433835ca74fb8c861414acfc94e4f484b09",
+  "bonus_included": false,
+  "rate_definition": "number of distinct draws containing this number / number of distinct draws in the cohort",
+  "holiday_period_definition": "Consecutive named public holidays and adjacent Saturday/Sunday days; ordinary weekends alone excluded. Five-day-week comparison convention applied uniformly to all years, not a claim about historical work schedules.",
+  "event_window_definition": "One nearest draw strictly before the start; all draws within the period; one nearest draw strictly after the end. Both before/after draws must be in the scope.",
+  "election_scope": "Presidential, National Assembly and nationwide local elections; excludes by-elections and early voting dates.",
+  "deduplication": "Within each group/phase, count every draw once even if linked to several events.",
+  "overlap": "Groups and phases can overlap; they are not independent samples and must not be added together.",
+  "zero_sample_policy": "Zero eligible draws gives null rates, not 0%.",
+  "small_sample_display_threshold": 10,
+  "interpretation": "Descriptive exploration only. No causal attribution, predictive claim or statistical significance test.",
+  "output_rows": {
+    "monthly": 1080,
+    "events": 2520,
+    "memberships": 1379
+  }
+}

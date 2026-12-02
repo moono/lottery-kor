@@ -1,0 +1,16 @@
+# Only runtime code and the data files required by the app enter the build context.
+**
+!Dockerfile
+!webapp/
+!webapp/**
+webapp/**/__pycache__/
+webapp/**/*.py[cod]
+!data/
+!data/lotto_draws.json
+!data/lotto_draws.csv
+!data/metadata.json
+!data/analysis/
+!data/analysis/event_statistics.json
+!data/analysis/monthly_number_statistics.csv
+!data/analysis/event_number_statistics.csv
+!data/analysis/event_draw_memberships.csv

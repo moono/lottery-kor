@@ -1,0 +1,1380 @@
+﻿scope,group,event_id,event_name,event_start,event_end,phase,draw_no,draw_date
+all,all_holidays,holiday-2002-12-19,대통령 선거일,2002-12-19,2002-12-19,before,2,2002-12-14
+all,all_holidays,holiday-2002-12-25,기독탄신일,2002-12-25,2002-12-25,before,3,2002-12-21
+all,all_holidays,holiday-2003-01-01,신정연휴,2003-01-01,2003-01-01,before,4,2002-12-28
+all,all_holidays,holiday-2003-01-31,설날 / 설날 다음날 / 설날 전날,2003-01-31,2003-02-02,before,8,2003-01-25
+all,all_holidays,holiday-2003-03-01,삼일절,2003-03-01,2003-03-02,before,12,2003-02-22
+all,all_holidays,holiday-2003-04-05,식목일,2003-04-05,2003-04-06,before,17,2003-03-29
+all,all_holidays,holiday-2003-05-03,어린이날,2003-05-03,2003-05-05,before,21,2003-04-26
+all,all_holidays,holiday-2003-05-08,석가탄신일,2003-05-08,2003-05-08,before,22,2003-05-03
+all,all_holidays,holiday-2003-06-06,현충일,2003-06-06,2003-06-08,before,26,2003-05-31
+all,all_holidays,holiday-2003-07-17,제헌절,2003-07-17,2003-07-17,before,32,2003-07-12
+all,all_holidays,holiday-2003-08-15,광복절,2003-08-15,2003-08-17,before,36,2003-08-09
+all,all_holidays,holiday-2003-09-10,추석 / 추석 다음날 / 추석 전날,2003-09-10,2003-09-14,before,40,2003-09-06
+all,all_holidays,holiday-2003-10-03,개천절,2003-10-03,2003-10-05,before,43,2003-09-27
+all,all_holidays,holiday-2003-12-25,기독탄신일,2003-12-25,2003-12-25,before,55,2003-12-20
+all,all_holidays,holiday-2004-01-01,신정연휴,2004-01-01,2004-01-01,before,56,2003-12-27
+all,all_holidays,holiday-2004-01-21,설날 / 설날 다음날 / 설날 전날,2004-01-21,2004-01-25,before,59,2004-01-17
+all,all_holidays,holiday-2004-02-28,삼일절,2004-02-28,2004-03-01,before,64,2004-02-21
+all,all_holidays,holiday-2004-04-03,식목일,2004-04-03,2004-04-05,before,69,2004-03-27
+all,all_holidays,holiday-2004-04-15,국회의원 선거일,2004-04-15,2004-04-15,before,71,2004-04-10
+all,all_holidays,holiday-2004-05-05,어린이날,2004-05-05,2004-05-05,before,74,2004-05-01
+all,all_holidays,holiday-2004-05-26,석가탄신일,2004-05-26,2004-05-26,before,77,2004-05-22
+all,all_holidays,holiday-2004-06-05,현충일,2004-06-05,2004-06-06,before,78,2004-05-29
+all,all_holidays,holiday-2004-07-17,제헌절,2004-07-17,2004-07-18,before,84,2004-07-10
+all,all_holidays,holiday-2004-08-14,광복절,2004-08-14,2004-08-15,before,88,2004-08-07
+all,all_holidays,holiday-2004-09-25,추석 / 추석 다음날 / 추석 전날,2004-09-25,2004-09-29,before,94,2004-09-18
+all,all_holidays,holiday-2004-10-02,개천절,2004-10-02,2004-10-03,before,95,2004-09-25
+all,all_holidays,holiday-2004-12-25,기독탄신일,2004-12-25,2004-12-26,before,107,2004-12-18
+all,all_holidays,holiday-2005-01-01,신정연휴,2005-01-01,2005-01-02,before,108,2004-12-25
+all,all_holidays,holiday-2005-02-08,설날 / 설날 다음날 / 설날 전날,2005-02-08,2005-02-10,before,114,2005-02-05
+all,all_holidays,holiday-2005-03-01,삼일절,2005-03-01,2005-03-01,before,117,2005-02-26
+all,all_holidays,holiday-2005-04-05,식목일,2005-04-05,2005-04-05,before,122,2005-04-02
+all,all_holidays,holiday-2005-05-05,어린이날,2005-05-05,2005-05-05,before,126,2005-04-30
+all,all_holidays,holiday-2005-05-14,석가탄신일,2005-05-14,2005-05-15,before,127,2005-05-07
+all,all_holidays,holiday-2005-06-04,현충일,2005-06-04,2005-06-06,before,130,2005-05-28
+all,all_holidays,holiday-2005-07-16,제헌절,2005-07-16,2005-07-17,before,136,2005-07-09
+all,all_holidays,holiday-2005-08-13,광복절,2005-08-13,2005-08-15,before,140,2005-08-06
+all,all_holidays,holiday-2005-09-17,추석 / 추석 다음날 / 추석 전날,2005-09-17,2005-09-19,before,145,2005-09-10
+all,all_holidays,holiday-2005-10-01,개천절,2005-10-01,2005-10-03,before,147,2005-09-24
+all,all_holidays,holiday-2005-12-24,기독탄신일,2005-12-24,2005-12-25,before,159,2005-12-17
+all,all_holidays,holiday-2005-12-31,신정연휴,2005-12-31,2006-01-01,before,160,2005-12-24
+all,all_holidays,holiday-2006-01-28,설날 / 설날 다음날 / 설날 전날,2006-01-28,2006-01-30,before,164,2006-01-21
+all,all_holidays,holiday-2006-03-01,삼일절,2006-03-01,2006-03-01,before,169,2006-02-25
+all,all_holidays,holiday-2006-05-05,석가탄신일 / 어린이날,2006-05-05,2006-05-07,before,178,2006-04-29
+all,all_holidays,holiday-2006-05-31,지방선거일,2006-05-31,2006-05-31,before,182,2006-05-27
+all,all_holidays,holiday-2006-06-06,현충일,2006-06-06,2006-06-06,before,183,2006-06-03
+all,all_holidays,holiday-2006-07-15,제헌절,2006-07-15,2006-07-17,before,188,2006-07-08
+all,all_holidays,holiday-2006-08-15,광복절,2006-08-15,2006-08-15,before,193,2006-08-12
+all,all_holidays,holiday-2006-10-03,개천절,2006-10-03,2006-10-03,before,200,2006-09-30
+all,all_holidays,holiday-2006-10-05,추석 / 추석 다음날 / 추석 전날,2006-10-05,2006-10-08,before,200,2006-09-30
+all,all_holidays,holiday-2006-12-23,기독탄신일,2006-12-23,2006-12-25,before,211,2006-12-16
+all,all_holidays,holiday-2006-12-30,신정연휴,2006-12-30,2007-01-01,before,212,2006-12-23
+all,all_holidays,holiday-2007-02-17,설날 / 설날 다음날 / 설날 전날,2007-02-17,2007-02-19,before,219,2007-02-10
+all,all_holidays,holiday-2007-03-01,삼일절,2007-03-01,2007-03-01,before,221,2007-02-24
+all,all_holidays,holiday-2007-05-05,어린이날,2007-05-05,2007-05-06,before,230,2007-04-28
+all,all_holidays,holiday-2007-05-24,석가탄신일,2007-05-24,2007-05-24,before,233,2007-05-19
+all,all_holidays,holiday-2007-06-06,현충일,2007-06-06,2007-06-06,before,235,2007-06-02
+all,all_holidays,holiday-2007-07-17,제헌절,2007-07-17,2007-07-17,before,241,2007-07-14
+all,all_holidays,holiday-2007-08-15,광복절,2007-08-15,2007-08-15,before,245,2007-08-11
+all,all_holidays,holiday-2007-09-22,추석 / 추석 다음날 / 추석 전날,2007-09-22,2007-09-26,before,250,2007-09-15
+all,all_holidays,holiday-2007-10-03,개천절,2007-10-03,2007-10-03,before,252,2007-09-29
+all,all_holidays,holiday-2007-12-19,대통령 선거일,2007-12-19,2007-12-19,before,263,2007-12-15
+all,all_holidays,holiday-2007-12-25,기독탄신일,2007-12-25,2007-12-25,before,264,2007-12-22
+all,all_holidays,holiday-2008-01-01,신정연휴,2008-01-01,2008-01-01,before,265,2007-12-29
+all,all_holidays,holiday-2008-02-06,설날 / 설날 다음날 / 설날 전날,2008-02-06,2008-02-10,before,270,2008-02-02
+all,all_holidays,holiday-2008-03-01,삼일절,2008-03-01,2008-03-02,before,273,2008-02-23
+all,all_holidays,holiday-2008-04-09,국회의원 선거일,2008-04-09,2008-04-09,before,279,2008-04-05
+all,all_holidays,holiday-2008-05-03,어린이날,2008-05-03,2008-05-05,before,282,2008-04-26
+all,all_holidays,holiday-2008-05-10,석가탄신일,2008-05-10,2008-05-12,before,283,2008-05-03
+all,all_holidays,holiday-2008-06-06,현충일,2008-06-06,2008-06-08,before,287,2008-05-31
+all,all_holidays,holiday-2008-08-15,광복절,2008-08-15,2008-08-17,before,297,2008-08-09
+all,all_holidays,holiday-2008-09-13,추석 / 추석 다음날 / 추석 전날,2008-09-13,2008-09-15,before,301,2008-09-06
+all,all_holidays,holiday-2008-10-03,개천절,2008-10-03,2008-10-05,before,304,2008-09-27
+all,all_holidays,holiday-2008-12-25,기독탄신일,2008-12-25,2008-12-25,before,316,2008-12-20
+all,all_holidays,holiday-2009-01-01,신정연휴,2009-01-01,2009-01-01,before,317,2008-12-27
+all,all_holidays,holiday-2009-01-24,설날 / 설날 다음날 / 설날 전날,2009-01-24,2009-01-27,before,320,2009-01-17
+all,all_holidays,holiday-2009-02-28,삼일절,2009-02-28,2009-03-01,before,325,2009-02-21
+all,all_holidays,holiday-2009-05-02,석가탄신일,2009-05-02,2009-05-03,before,334,2009-04-25
+all,all_holidays,holiday-2009-05-05,어린이날,2009-05-05,2009-05-05,before,335,2009-05-02
+all,all_holidays,holiday-2009-06-06,현충일,2009-06-06,2009-06-07,before,339,2009-05-30
+all,all_holidays,holiday-2009-08-15,광복절,2009-08-15,2009-08-16,before,349,2009-08-08
+all,all_holidays,holiday-2009-10-02,개천절 / 추석 / 추석 다음날 / 추석 전날,2009-10-02,2009-10-04,before,356,2009-09-26
+all,all_holidays,holiday-2009-12-25,기독탄신일,2009-12-25,2009-12-27,before,368,2009-12-19
+all,all_holidays,holiday-2010-01-01,신정연휴,2010-01-01,2010-01-03,before,369,2009-12-26
+all,all_holidays,holiday-2010-02-13,설날 / 설날 다음날 / 설날 전날,2010-02-13,2010-02-15,before,375,2010-02-06
+all,all_holidays,holiday-2010-02-27,삼일절,2010-02-27,2010-03-01,before,377,2010-02-20
+all,all_holidays,holiday-2010-05-05,어린이날,2010-05-05,2010-05-05,before,387,2010-05-01
+all,all_holidays,holiday-2010-05-21,석가탄신일,2010-05-21,2010-05-23,before,389,2010-05-15
+all,all_holidays,holiday-2010-06-02,지방선거일,2010-06-02,2010-06-02,before,391,2010-05-29
+all,all_holidays,holiday-2010-06-05,현충일,2010-06-05,2010-06-06,before,391,2010-05-29
+all,all_holidays,holiday-2010-08-14,광복절,2010-08-14,2010-08-15,before,401,2010-08-07
+all,all_holidays,holiday-2010-09-21,추석 / 추석 다음날 / 추석 전날,2010-09-21,2010-09-23,before,407,2010-09-18
+all,all_holidays,holiday-2010-10-02,개천절,2010-10-02,2010-10-03,before,408,2010-09-25
+all,all_holidays,holiday-2010-12-25,기독탄신일,2010-12-25,2010-12-26,before,420,2010-12-18
+all,all_holidays,holiday-2011-01-01,신정연휴,2011-01-01,2011-01-02,before,421,2010-12-25
+all,all_holidays,holiday-2011-02-02,설날 / 설날 다음날 / 설날 전날,2011-02-02,2011-02-06,before,426,2011-01-29
+all,all_holidays,holiday-2011-03-01,삼일절,2011-03-01,2011-03-01,before,430,2011-02-26
+all,all_holidays,holiday-2011-05-05,어린이날,2011-05-05,2011-05-05,before,439,2011-04-30
+all,all_holidays,holiday-2011-05-10,석가탄신일,2011-05-10,2011-05-10,before,440,2011-05-07
+all,all_holidays,holiday-2011-06-04,현충일,2011-06-04,2011-06-06,before,443,2011-05-28
+all,all_holidays,holiday-2011-08-13,광복절,2011-08-13,2011-08-15,before,453,2011-08-06
+all,all_holidays,holiday-2011-09-10,추석 / 추석 다음날 / 추석 전날,2011-09-10,2011-09-13,before,457,2011-09-03
+all,all_holidays,holiday-2011-10-01,개천절,2011-10-01,2011-10-03,before,460,2011-09-24
+all,all_holidays,holiday-2011-12-24,기독탄신일,2011-12-24,2011-12-25,before,472,2011-12-17
+all,all_holidays,holiday-2011-12-31,신정연휴,2011-12-31,2012-01-01,before,473,2011-12-24
+all,all_holidays,holiday-2012-01-21,설날 / 설날 다음날 / 설날 전날,2012-01-21,2012-01-24,before,476,2012-01-14
+all,all_holidays,holiday-2012-03-01,삼일절,2012-03-01,2012-03-01,before,482,2012-02-25
+all,all_holidays,holiday-2012-04-11,국회의원 선거일,2012-04-11,2012-04-11,before,488,2012-04-07
+all,all_holidays,holiday-2012-05-05,어린이날,2012-05-05,2012-05-06,before,491,2012-04-28
+all,all_holidays,holiday-2012-05-26,석가탄신일,2012-05-26,2012-05-28,before,494,2012-05-19
+all,all_holidays,holiday-2012-06-06,현충일,2012-06-06,2012-06-06,before,496,2012-06-02
+all,all_holidays,holiday-2012-08-15,광복절,2012-08-15,2012-08-15,before,506,2012-08-11
+all,all_holidays,holiday-2012-09-29,추석 / 추석 다음날 / 추석 전날,2012-09-29,2012-10-01,before,512,2012-09-22
+all,all_holidays,holiday-2012-10-03,개천절,2012-10-03,2012-10-03,before,513,2012-09-29
+all,all_holidays,holiday-2012-12-19,대통령 선거일,2012-12-19,2012-12-19,before,524,2012-12-15
+all,all_holidays,holiday-2012-12-25,기독탄신일,2012-12-25,2012-12-25,before,525,2012-12-22
+all,all_holidays,holiday-2013-01-01,신정연휴,2013-01-01,2013-01-01,before,526,2012-12-29
+all,all_holidays,holiday-2013-02-09,설날 / 설날 다음날 / 설날 전날,2013-02-09,2013-02-11,before,531,2013-02-02
+all,all_holidays,holiday-2013-03-01,삼일절,2013-03-01,2013-03-03,before,534,2013-02-23
+all,all_holidays,holiday-2013-05-04,어린이날,2013-05-04,2013-05-05,before,543,2013-04-27
+all,all_holidays,holiday-2013-05-17,석가탄신일,2013-05-17,2013-05-19,before,545,2013-05-11
+all,all_holidays,holiday-2013-06-06,현충일,2013-06-06,2013-06-06,before,548,2013-06-01
+all,all_holidays,holiday-2013-08-15,광복절,2013-08-15,2013-08-15,before,558,2013-08-10
+all,all_holidays,holiday-2013-09-18,추석 / 추석 다음날 / 추석 전날,2013-09-18,2013-09-22,before,563,2013-09-14
+all,all_holidays,holiday-2013-10-03,개천절,2013-10-03,2013-10-03,before,565,2013-09-28
+all,all_holidays,holiday-2013-10-09,한글날,2013-10-09,2013-10-09,before,566,2013-10-05
+all,all_holidays,holiday-2013-12-25,기독탄신일,2013-12-25,2013-12-25,before,577,2013-12-21
+all,all_holidays,holiday-2014-01-01,신정연휴,2014-01-01,2014-01-01,before,578,2013-12-28
+all,all_holidays,holiday-2014-01-30,설날 / 설날 다음날 / 설날 전날,2014-01-30,2014-02-02,before,582,2014-01-25
+all,all_holidays,holiday-2014-03-01,삼일절,2014-03-01,2014-03-02,before,586,2014-02-22
+all,all_holidays,holiday-2014-05-03,석가탄신일 / 어린이날,2014-05-03,2014-05-06,before,595,2014-04-26
+all,all_holidays,holiday-2014-06-04,지방선거일,2014-06-04,2014-06-04,before,600,2014-05-31
+all,all_holidays,holiday-2014-06-06,현충일,2014-06-06,2014-06-08,before,600,2014-05-31
+all,all_holidays,holiday-2014-08-15,광복절,2014-08-15,2014-08-17,before,610,2014-08-09
+all,all_holidays,holiday-2014-09-06,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2014-09-06,2014-09-10,before,613,2014-08-30
+all,all_holidays,holiday-2014-10-03,개천절,2014-10-03,2014-10-05,before,617,2014-09-27
+all,all_holidays,holiday-2014-10-09,한글날,2014-10-09,2014-10-09,before,618,2014-10-04
+all,all_holidays,holiday-2014-12-25,기독탄신일,2014-12-25,2014-12-25,before,629,2014-12-20
+all,all_holidays,holiday-2015-01-01,신정연휴,2015-01-01,2015-01-01,before,630,2014-12-27
+all,all_holidays,holiday-2015-02-18,설날 / 설날 다음날 / 설날 전날,2015-02-18,2015-02-22,before,637,2015-02-14
+all,all_holidays,holiday-2015-02-28,삼일절,2015-02-28,2015-03-01,before,638,2015-02-21
+all,all_holidays,holiday-2015-05-05,어린이날,2015-05-05,2015-05-05,before,648,2015-05-02
+all,all_holidays,holiday-2015-05-23,석가탄신일,2015-05-23,2015-05-25,before,650,2015-05-16
+all,all_holidays,holiday-2015-06-06,현충일,2015-06-06,2015-06-07,before,652,2015-05-30
+all,all_holidays,holiday-2015-08-14,광복절 / 임시공휴일,2015-08-14,2015-08-16,before,662,2015-08-08
+all,all_holidays,holiday-2015-09-26,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2015-09-26,2015-09-29,before,668,2015-09-19
+all,all_holidays,holiday-2015-10-03,개천절,2015-10-03,2015-10-04,before,669,2015-09-26
+all,all_holidays,holiday-2015-10-09,한글날,2015-10-09,2015-10-11,before,670,2015-10-03
+all,all_holidays,holiday-2015-12-25,기독탄신일,2015-12-25,2015-12-27,before,681,2015-12-19
+all,all_holidays,holiday-2016-01-01,신정연휴,2016-01-01,2016-01-03,before,682,2015-12-26
+all,all_holidays,holiday-2016-02-06,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2016-02-06,2016-02-10,before,687,2016-01-30
+all,all_holidays,holiday-2016-03-01,삼일절,2016-03-01,2016-03-01,before,691,2016-02-27
+all,all_holidays,holiday-2016-04-13,국회의원 선거일,2016-04-13,2016-04-13,before,697,2016-04-09
+all,all_holidays,holiday-2016-05-05,어린이날 / 임시공휴일,2016-05-05,2016-05-08,before,700,2016-04-30
+all,all_holidays,holiday-2016-05-14,석가탄신일,2016-05-14,2016-05-15,before,701,2016-05-07
+all,all_holidays,holiday-2016-06-04,현충일,2016-06-04,2016-06-06,before,704,2016-05-28
+all,all_holidays,holiday-2016-08-13,광복절,2016-08-13,2016-08-15,before,714,2016-08-06
+all,all_holidays,holiday-2016-09-14,추석 / 추석 다음날 / 추석 전날,2016-09-14,2016-09-18,before,719,2016-09-10
+all,all_holidays,holiday-2016-10-01,개천절,2016-10-01,2016-10-03,before,721,2016-09-24
+all,all_holidays,holiday-2016-10-08,한글날,2016-10-08,2016-10-09,before,722,2016-10-01
+all,all_holidays,holiday-2016-12-24,기독탄신일,2016-12-24,2016-12-25,before,733,2016-12-17
+all,all_holidays,holiday-2016-12-31,신정연휴,2016-12-31,2017-01-01,before,734,2016-12-24
+all,all_holidays,holiday-2017-01-27,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2017-01-27,2017-01-30,before,738,2017-01-21
+all,all_holidays,holiday-2017-03-01,삼일절,2017-03-01,2017-03-01,before,743,2017-02-25
+all,all_holidays,holiday-2017-05-03,부처님오신날,2017-05-03,2017-05-03,before,752,2017-04-29
+all,all_holidays,holiday-2017-05-05,어린이날,2017-05-05,2017-05-07,before,752,2017-04-29
+all,all_holidays,holiday-2017-05-09,대통령 선거일,2017-05-09,2017-05-09,before,753,2017-05-06
+all,all_holidays,holiday-2017-06-06,현충일,2017-06-06,2017-06-06,before,757,2017-06-03
+all,all_holidays,holiday-2017-08-15,광복절,2017-08-15,2017-08-15,before,767,2017-08-12
+all,all_holidays,holiday-2017-09-30,개천절 / 임시공휴일 / 추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날 / 한글날,2017-09-30,2017-10-09,before,773,2017-09-23
+all,all_holidays,holiday-2017-12-23,기독탄신일,2017-12-23,2017-12-25,before,785,2017-12-16
+all,all_holidays,holiday-2017-12-30,신정연휴,2017-12-30,2018-01-01,before,786,2017-12-23
+all,all_holidays,holiday-2018-02-15,설날 / 설날 다음날 / 설날 전날,2018-02-15,2018-02-18,before,793,2018-02-10
+all,all_holidays,holiday-2018-03-01,삼일절,2018-03-01,2018-03-01,before,795,2018-02-24
+all,all_holidays,holiday-2018-05-05,어린이날 / 어린이날 대체 휴일,2018-05-05,2018-05-07,before,804,2018-04-28
+all,all_holidays,holiday-2018-05-22,부처님오신날,2018-05-22,2018-05-22,before,807,2018-05-19
+all,all_holidays,holiday-2018-06-06,현충일,2018-06-06,2018-06-06,before,809,2018-06-02
+all,all_holidays,holiday-2018-06-13,지방선거일,2018-06-13,2018-06-13,before,810,2018-06-09
+all,all_holidays,holiday-2018-08-15,광복절,2018-08-15,2018-08-15,before,819,2018-08-11
+all,all_holidays,holiday-2018-09-22,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2018-09-22,2018-09-26,before,824,2018-09-15
+all,all_holidays,holiday-2018-10-03,개천절,2018-10-03,2018-10-03,before,826,2018-09-29
+all,all_holidays,holiday-2018-10-09,한글날,2018-10-09,2018-10-09,before,827,2018-10-06
+all,all_holidays,holiday-2018-12-25,기독탄신일,2018-12-25,2018-12-25,before,838,2018-12-22
+all,all_holidays,holiday-2019-01-01,신정연휴,2019-01-01,2019-01-01,before,839,2018-12-29
+all,all_holidays,holiday-2019-02-02,설날 / 설날 다음날 / 설날 전날,2019-02-02,2019-02-06,before,843,2019-01-26
+all,all_holidays,holiday-2019-03-01,삼일절,2019-03-01,2019-03-03,before,847,2019-02-23
+all,all_holidays,holiday-2019-05-04,어린이날 / 어린이날 대체 휴일,2019-05-04,2019-05-06,before,856,2019-04-27
+all,all_holidays,holiday-2019-05-11,부처님오신날,2019-05-11,2019-05-12,before,857,2019-05-04
+all,all_holidays,holiday-2019-06-06,현충일,2019-06-06,2019-06-06,before,861,2019-06-01
+all,all_holidays,holiday-2019-08-15,광복절,2019-08-15,2019-08-15,before,871,2019-08-10
+all,all_holidays,holiday-2019-09-12,추석 / 추석 다음날 / 추석 전날,2019-09-12,2019-09-15,before,875,2019-09-07
+all,all_holidays,holiday-2019-10-03,개천절,2019-10-03,2019-10-03,before,878,2019-09-28
+all,all_holidays,holiday-2019-10-09,한글날,2019-10-09,2019-10-09,before,879,2019-10-05
+all,all_holidays,holiday-2019-12-25,기독탄신일,2019-12-25,2019-12-25,before,890,2019-12-21
+all,all_holidays,holiday-2020-01-01,신정연휴,2020-01-01,2020-01-01,before,891,2019-12-28
+all,all_holidays,holiday-2020-01-24,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2020-01-24,2020-01-27,before,894,2020-01-18
+all,all_holidays,holiday-2020-02-29,삼일절,2020-02-29,2020-03-01,before,899,2020-02-22
+all,all_holidays,holiday-2020-04-15,국회의원 선거일,2020-04-15,2020-04-15,before,906,2020-04-11
+all,all_holidays,holiday-2020-04-30,부처님오신날,2020-04-30,2020-04-30,before,908,2020-04-25
+all,all_holidays,holiday-2020-05-05,어린이날,2020-05-05,2020-05-05,before,909,2020-05-02
+all,all_holidays,holiday-2020-06-06,현충일,2020-06-06,2020-06-07,before,913,2020-05-30
+all,all_holidays,holiday-2020-08-15,광복절 / 임시공휴일,2020-08-15,2020-08-17,before,923,2020-08-08
+all,all_holidays,holiday-2020-09-30,개천절 / 추석 / 추석 다음날 / 추석 전날,2020-09-30,2020-10-04,before,930,2020-09-26
+all,all_holidays,holiday-2020-10-09,한글날,2020-10-09,2020-10-11,before,931,2020-10-03
+all,all_holidays,holiday-2020-12-25,기독탄신일,2020-12-25,2020-12-27,before,942,2020-12-19
+all,all_holidays,holiday-2021-01-01,신정연휴,2021-01-01,2021-01-03,before,943,2020-12-26
+all,all_holidays,holiday-2021-02-11,설날 / 설날 다음날 / 설날 전날,2021-02-11,2021-02-14,before,949,2021-02-06
+all,all_holidays,holiday-2021-02-27,삼일절,2021-02-27,2021-03-01,before,951,2021-02-20
+all,all_holidays,holiday-2021-05-05,어린이날,2021-05-05,2021-05-05,before,961,2021-05-01
+all,all_holidays,holiday-2021-05-19,부처님오신날,2021-05-19,2021-05-19,before,963,2021-05-15
+all,all_holidays,holiday-2021-06-05,현충일,2021-06-05,2021-06-06,before,965,2021-05-29
+all,all_holidays,holiday-2021-08-14,광복절 / 광복절 대체 휴일,2021-08-14,2021-08-16,before,975,2021-08-07
+all,all_holidays,holiday-2021-09-18,추석 / 추석 다음날 / 추석 전날,2021-09-18,2021-09-22,before,980,2021-09-11
+all,all_holidays,holiday-2021-10-02,개천절 / 개천절 대체 휴일,2021-10-02,2021-10-04,before,982,2021-09-25
+all,all_holidays,holiday-2021-10-09,한글날 / 한글날 대체 휴일,2021-10-09,2021-10-11,before,983,2021-10-02
+all,all_holidays,holiday-2021-12-25,기독탄신일,2021-12-25,2021-12-26,before,994,2021-12-18
+all,all_holidays,holiday-2022-01-01,신정연휴,2022-01-01,2022-01-02,before,995,2021-12-25
+all,all_holidays,holiday-2022-01-29,설날 / 설날 다음날 / 설날 전날,2022-01-29,2022-02-02,before,999,2022-01-22
+all,all_holidays,holiday-2022-03-01,삼일절,2022-03-01,2022-03-01,before,1004,2022-02-26
+all,all_holidays,holiday-2022-03-09,대통령 선거일,2022-03-09,2022-03-09,before,1005,2022-03-05
+all,all_holidays,holiday-2022-05-05,어린이날,2022-05-05,2022-05-05,before,1013,2022-04-30
+all,all_holidays,holiday-2022-05-07,부처님오신날,2022-05-07,2022-05-08,before,1013,2022-04-30
+all,all_holidays,holiday-2022-06-01,지방선거일,2022-06-01,2022-06-01,before,1017,2022-05-28
+all,all_holidays,holiday-2022-06-04,현충일,2022-06-04,2022-06-06,before,1017,2022-05-28
+all,all_holidays,holiday-2022-08-13,광복절,2022-08-13,2022-08-15,before,1027,2022-08-06
+all,all_holidays,holiday-2022-09-09,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2022-09-09,2022-09-12,before,1031,2022-09-03
+all,all_holidays,holiday-2022-10-01,개천절,2022-10-01,2022-10-03,before,1034,2022-09-24
+all,all_holidays,holiday-2022-10-08,한글날 / 한글날 대체 휴일,2022-10-08,2022-10-10,before,1035,2022-10-01
+all,all_holidays,holiday-2022-12-24,기독탄신일,2022-12-24,2022-12-25,before,1046,2022-12-17
+all,all_holidays,holiday-2022-12-31,신정연휴,2022-12-31,2023-01-01,before,1047,2022-12-24
+all,all_holidays,holiday-2023-01-21,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2023-01-21,2023-01-24,before,1050,2023-01-14
+all,all_holidays,holiday-2023-03-01,삼일절,2023-03-01,2023-03-01,before,1056,2023-02-25
+all,all_holidays,holiday-2023-05-05,어린이날,2023-05-05,2023-05-07,before,1065,2023-04-29
+all,all_holidays,holiday-2023-05-27,부처님오신날 / 부처님오신날 대체 휴일,2023-05-27,2023-05-29,before,1068,2023-05-20
+all,all_holidays,holiday-2023-06-06,현충일,2023-06-06,2023-06-06,before,1070,2023-06-03
+all,all_holidays,holiday-2023-08-15,광복절,2023-08-15,2023-08-15,before,1080,2023-08-12
+all,all_holidays,holiday-2023-09-28,개천절 / 임시공휴일 / 추석 / 추석 다음날 / 추석 전날,2023-09-28,2023-10-03,before,1086,2023-09-23
+all,all_holidays,holiday-2023-10-07,한글날,2023-10-07,2023-10-09,before,1087,2023-09-30
+all,all_holidays,holiday-2023-12-23,기독탄신일,2023-12-23,2023-12-25,before,1098,2023-12-16
+all,all_holidays,holiday-2023-12-30,신정연휴,2023-12-30,2024-01-01,before,1099,2023-12-23
+all,all_holidays,holiday-2024-02-09,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2024-02-09,2024-02-12,before,1105,2024-02-03
+all,all_holidays,holiday-2024-03-01,삼일절,2024-03-01,2024-03-03,before,1108,2024-02-24
+all,all_holidays,holiday-2024-04-10,국회의원 선거일,2024-04-10,2024-04-10,before,1114,2024-04-06
+all,all_holidays,holiday-2024-05-04,어린이날 / 어린이날 대체 휴일,2024-05-04,2024-05-06,before,1117,2024-04-27
+all,all_holidays,holiday-2024-05-15,부처님오신날,2024-05-15,2024-05-15,before,1119,2024-05-11
+all,all_holidays,holiday-2024-06-06,현충일,2024-06-06,2024-06-06,before,1122,2024-06-01
+all,all_holidays,holiday-2024-08-15,광복절,2024-08-15,2024-08-15,before,1132,2024-08-10
+all,all_holidays,holiday-2024-09-14,추석 / 추석 다음날 / 추석 전날,2024-09-14,2024-09-18,before,1136,2024-09-07
+all,all_holidays,holiday-2024-10-01,국군의 날,2024-10-01,2024-10-01,before,1139,2024-09-28
+all,all_holidays,holiday-2024-10-03,개천절,2024-10-03,2024-10-03,before,1139,2024-09-28
+all,all_holidays,holiday-2024-10-09,한글날,2024-10-09,2024-10-09,before,1140,2024-10-05
+all,all_holidays,holiday-2024-12-25,기독탄신일,2024-12-25,2024-12-25,before,1151,2024-12-21
+all,all_holidays,holiday-2025-01-01,신정연휴,2025-01-01,2025-01-01,before,1152,2024-12-28
+all,all_holidays,holiday-2025-01-25,설날 / 설날 다음날 / 설날 전날 / 임시공휴일,2025-01-25,2025-01-30,before,1155,2025-01-18
+all,all_holidays,holiday-2025-03-01,삼일절 / 삼일절 대체 휴일,2025-03-01,2025-03-03,before,1160,2025-02-22
+all,all_holidays,holiday-2025-05-03,부처님오신날 / 부처님오신날 대체 휴일 / 어린이날 / 어린이날 대체 휴일,2025-05-03,2025-05-06,before,1169,2025-04-26
+all,all_holidays,holiday-2025-06-03,대통령 선거일,2025-06-03,2025-06-03,before,1174,2025-05-31
+all,all_holidays,holiday-2025-06-06,현충일,2025-06-06,2025-06-08,before,1174,2025-05-31
+all,all_holidays,holiday-2025-08-15,광복절,2025-08-15,2025-08-17,before,1184,2025-08-09
+all,all_holidays,holiday-2025-10-03,개천절 / 추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날 / 한글날,2025-10-03,2025-10-09,before,1191,2025-09-27
+all,all_holidays,holiday-2025-12-25,기독탄신일,2025-12-25,2025-12-25,before,1203,2025-12-20
+all,all_holidays,holiday-2026-01-01,신정연휴,2026-01-01,2026-01-01,before,1204,2025-12-27
+all,all_holidays,holiday-2026-02-14,설날 / 설날 다음날 / 설날 전날,2026-02-14,2026-02-18,before,1210,2026-02-07
+all,all_holidays,holiday-2026-02-28,삼일절 / 삼일절 대체 휴일,2026-02-28,2026-03-02,before,1212,2026-02-21
+all,all_holidays,holiday-2026-05-01,노동절,2026-05-01,2026-05-03,before,1221,2026-04-25
+all,all_holidays,holiday-2026-05-05,어린이날,2026-05-05,2026-05-05,before,1222,2026-05-02
+all,all_holidays,holiday-2026-05-23,부처님오신날 / 부처님오신날 대체 휴일,2026-05-23,2026-05-25,before,1224,2026-05-16
+all,all_holidays,holiday-2026-06-03,지방선거일,2026-06-03,2026-06-03,before,1226,2026-05-30
+all,all_holidays,holiday-2026-06-06,현충일,2026-06-06,2026-06-07,before,1226,2026-05-30
+all,all_holidays,holiday-2026-07-17,제헌절,2026-07-17,2026-07-19,before,1232,2026-07-11
+all,all_holidays,holiday-2026-08-15,광복절 / 광복절 대체 휴일,2026-08-15,2026-08-17,before,1236,2026-08-08
+all,all_holidays,holiday-2026-09-24,추석 / 추석 다음날 / 추석 전날,2026-09-24,2026-09-27,before,1242,2026-09-19
+all,all_holidays,holiday-2026-10-03,개천절 / 개천절 대체 휴일,2026-10-03,2026-10-05,before,1243,2026-09-26
+all,all_holidays,holiday-2026-10-09,한글날,2026-10-09,2026-10-11,before,1244,2026-10-03
+all,all_holidays,holiday-2003-01-31,설날 / 설날 다음날 / 설날 전날,2003-01-31,2003-02-02,during,9,2003-02-01
+all,all_holidays,holiday-2003-03-01,삼일절,2003-03-01,2003-03-02,during,13,2003-03-01
+all,all_holidays,holiday-2003-04-05,식목일,2003-04-05,2003-04-06,during,18,2003-04-05
+all,all_holidays,holiday-2003-05-03,어린이날,2003-05-03,2003-05-05,during,22,2003-05-03
+all,all_holidays,holiday-2003-06-06,현충일,2003-06-06,2003-06-08,during,27,2003-06-07
+all,all_holidays,holiday-2003-08-15,광복절,2003-08-15,2003-08-17,during,37,2003-08-16
+all,all_holidays,holiday-2003-09-10,추석 / 추석 다음날 / 추석 전날,2003-09-10,2003-09-14,during,41,2003-09-13
+all,all_holidays,holiday-2003-10-03,개천절,2003-10-03,2003-10-05,during,44,2003-10-04
+all,all_holidays,holiday-2004-01-21,설날 / 설날 다음날 / 설날 전날,2004-01-21,2004-01-25,during,60,2004-01-24
+all,all_holidays,holiday-2004-02-28,삼일절,2004-02-28,2004-03-01,during,65,2004-02-28
+all,all_holidays,holiday-2004-04-03,식목일,2004-04-03,2004-04-05,during,70,2004-04-03
+all,all_holidays,holiday-2004-06-05,현충일,2004-06-05,2004-06-06,during,79,2004-06-05
+all,all_holidays,holiday-2004-07-17,제헌절,2004-07-17,2004-07-18,during,85,2004-07-17
+all,all_holidays,holiday-2004-08-14,광복절,2004-08-14,2004-08-15,during,89,2004-08-14
+all,all_holidays,holiday-2004-09-25,추석 / 추석 다음날 / 추석 전날,2004-09-25,2004-09-29,during,95,2004-09-25
+all,all_holidays,holiday-2004-10-02,개천절,2004-10-02,2004-10-03,during,96,2004-10-02
+all,all_holidays,holiday-2004-12-25,기독탄신일,2004-12-25,2004-12-26,during,108,2004-12-25
+all,all_holidays,holiday-2005-01-01,신정연휴,2005-01-01,2005-01-02,during,109,2005-01-01
+all,all_holidays,holiday-2005-05-14,석가탄신일,2005-05-14,2005-05-15,during,128,2005-05-14
+all,all_holidays,holiday-2005-06-04,현충일,2005-06-04,2005-06-06,during,131,2005-06-04
+all,all_holidays,holiday-2005-07-16,제헌절,2005-07-16,2005-07-17,during,137,2005-07-16
+all,all_holidays,holiday-2005-08-13,광복절,2005-08-13,2005-08-15,during,141,2005-08-13
+all,all_holidays,holiday-2005-09-17,추석 / 추석 다음날 / 추석 전날,2005-09-17,2005-09-19,during,146,2005-09-17
+all,all_holidays,holiday-2005-10-01,개천절,2005-10-01,2005-10-03,during,148,2005-10-01
+all,all_holidays,holiday-2005-12-24,기독탄신일,2005-12-24,2005-12-25,during,160,2005-12-24
+all,all_holidays,holiday-2005-12-31,신정연휴,2005-12-31,2006-01-01,during,161,2005-12-31
+all,all_holidays,holiday-2006-01-28,설날 / 설날 다음날 / 설날 전날,2006-01-28,2006-01-30,during,165,2006-01-28
+all,all_holidays,holiday-2006-05-05,석가탄신일 / 어린이날,2006-05-05,2006-05-07,during,179,2006-05-06
+all,all_holidays,holiday-2006-07-15,제헌절,2006-07-15,2006-07-17,during,189,2006-07-15
+all,all_holidays,holiday-2006-10-05,추석 / 추석 다음날 / 추석 전날,2006-10-05,2006-10-08,during,201,2006-10-07
+all,all_holidays,holiday-2006-12-23,기독탄신일,2006-12-23,2006-12-25,during,212,2006-12-23
+all,all_holidays,holiday-2006-12-30,신정연휴,2006-12-30,2007-01-01,during,213,2006-12-30
+all,all_holidays,holiday-2007-02-17,설날 / 설날 다음날 / 설날 전날,2007-02-17,2007-02-19,during,220,2007-02-17
+all,all_holidays,holiday-2007-05-05,어린이날,2007-05-05,2007-05-06,during,231,2007-05-05
+all,all_holidays,holiday-2007-09-22,추석 / 추석 다음날 / 추석 전날,2007-09-22,2007-09-26,during,251,2007-09-22
+all,all_holidays,holiday-2008-02-06,설날 / 설날 다음날 / 설날 전날,2008-02-06,2008-02-10,during,271,2008-02-09
+all,all_holidays,holiday-2008-03-01,삼일절,2008-03-01,2008-03-02,during,274,2008-03-01
+all,all_holidays,holiday-2008-05-03,어린이날,2008-05-03,2008-05-05,during,283,2008-05-03
+all,all_holidays,holiday-2008-05-10,석가탄신일,2008-05-10,2008-05-12,during,284,2008-05-10
+all,all_holidays,holiday-2008-06-06,현충일,2008-06-06,2008-06-08,during,288,2008-06-07
+all,all_holidays,holiday-2008-08-15,광복절,2008-08-15,2008-08-17,during,298,2008-08-16
+all,all_holidays,holiday-2008-09-13,추석 / 추석 다음날 / 추석 전날,2008-09-13,2008-09-15,during,302,2008-09-13
+all,all_holidays,holiday-2008-10-03,개천절,2008-10-03,2008-10-05,during,305,2008-10-04
+all,all_holidays,holiday-2009-01-24,설날 / 설날 다음날 / 설날 전날,2009-01-24,2009-01-27,during,321,2009-01-24
+all,all_holidays,holiday-2009-02-28,삼일절,2009-02-28,2009-03-01,during,326,2009-02-28
+all,all_holidays,holiday-2009-05-02,석가탄신일,2009-05-02,2009-05-03,during,335,2009-05-02
+all,all_holidays,holiday-2009-06-06,현충일,2009-06-06,2009-06-07,during,340,2009-06-06
+all,all_holidays,holiday-2009-08-15,광복절,2009-08-15,2009-08-16,during,350,2009-08-15
+all,all_holidays,holiday-2009-10-02,개천절 / 추석 / 추석 다음날 / 추석 전날,2009-10-02,2009-10-04,during,357,2009-10-03
+all,all_holidays,holiday-2009-12-25,기독탄신일,2009-12-25,2009-12-27,during,369,2009-12-26
+all,all_holidays,holiday-2010-01-01,신정연휴,2010-01-01,2010-01-03,during,370,2010-01-02
+all,all_holidays,holiday-2010-02-13,설날 / 설날 다음날 / 설날 전날,2010-02-13,2010-02-15,during,376,2010-02-13
+all,all_holidays,holiday-2010-02-27,삼일절,2010-02-27,2010-03-01,during,378,2010-02-27
+all,all_holidays,holiday-2010-05-21,석가탄신일,2010-05-21,2010-05-23,during,390,2010-05-22
+all,all_holidays,holiday-2010-06-05,현충일,2010-06-05,2010-06-06,during,392,2010-06-05
+all,all_holidays,holiday-2010-08-14,광복절,2010-08-14,2010-08-15,during,402,2010-08-14
+all,all_holidays,holiday-2010-10-02,개천절,2010-10-02,2010-10-03,during,409,2010-10-02
+all,all_holidays,holiday-2010-12-25,기독탄신일,2010-12-25,2010-12-26,during,421,2010-12-25
+all,all_holidays,holiday-2011-01-01,신정연휴,2011-01-01,2011-01-02,during,422,2011-01-01
+all,all_holidays,holiday-2011-02-02,설날 / 설날 다음날 / 설날 전날,2011-02-02,2011-02-06,during,427,2011-02-05
+all,all_holidays,holiday-2011-06-04,현충일,2011-06-04,2011-06-06,during,444,2011-06-04
+all,all_holidays,holiday-2011-08-13,광복절,2011-08-13,2011-08-15,during,454,2011-08-13
+all,all_holidays,holiday-2011-09-10,추석 / 추석 다음날 / 추석 전날,2011-09-10,2011-09-13,during,458,2011-09-10
+all,all_holidays,holiday-2011-10-01,개천절,2011-10-01,2011-10-03,during,461,2011-10-01
+all,all_holidays,holiday-2011-12-24,기독탄신일,2011-12-24,2011-12-25,during,473,2011-12-24
+all,all_holidays,holiday-2011-12-31,신정연휴,2011-12-31,2012-01-01,during,474,2011-12-31
+all,all_holidays,holiday-2012-01-21,설날 / 설날 다음날 / 설날 전날,2012-01-21,2012-01-24,during,477,2012-01-21
+all,all_holidays,holiday-2012-05-05,어린이날,2012-05-05,2012-05-06,during,492,2012-05-05
+all,all_holidays,holiday-2012-05-26,석가탄신일,2012-05-26,2012-05-28,during,495,2012-05-26
+all,all_holidays,holiday-2012-09-29,추석 / 추석 다음날 / 추석 전날,2012-09-29,2012-10-01,during,513,2012-09-29
+all,all_holidays,holiday-2013-02-09,설날 / 설날 다음날 / 설날 전날,2013-02-09,2013-02-11,during,532,2013-02-09
+all,all_holidays,holiday-2013-03-01,삼일절,2013-03-01,2013-03-03,during,535,2013-03-02
+all,all_holidays,holiday-2013-05-04,어린이날,2013-05-04,2013-05-05,during,544,2013-05-04
+all,all_holidays,holiday-2013-05-17,석가탄신일,2013-05-17,2013-05-19,during,546,2013-05-18
+all,all_holidays,holiday-2013-09-18,추석 / 추석 다음날 / 추석 전날,2013-09-18,2013-09-22,during,564,2013-09-21
+all,all_holidays,holiday-2014-01-30,설날 / 설날 다음날 / 설날 전날,2014-01-30,2014-02-02,during,583,2014-02-01
+all,all_holidays,holiday-2014-03-01,삼일절,2014-03-01,2014-03-02,during,587,2014-03-01
+all,all_holidays,holiday-2014-05-03,석가탄신일 / 어린이날,2014-05-03,2014-05-06,during,596,2014-05-03
+all,all_holidays,holiday-2014-06-06,현충일,2014-06-06,2014-06-08,during,601,2014-06-07
+all,all_holidays,holiday-2014-08-15,광복절,2014-08-15,2014-08-17,during,611,2014-08-16
+all,all_holidays,holiday-2014-09-06,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2014-09-06,2014-09-10,during,614,2014-09-06
+all,all_holidays,holiday-2014-10-03,개천절,2014-10-03,2014-10-05,during,618,2014-10-04
+all,all_holidays,holiday-2015-02-18,설날 / 설날 다음날 / 설날 전날,2015-02-18,2015-02-22,during,638,2015-02-21
+all,all_holidays,holiday-2015-02-28,삼일절,2015-02-28,2015-03-01,during,639,2015-02-28
+all,all_holidays,holiday-2015-05-23,석가탄신일,2015-05-23,2015-05-25,during,651,2015-05-23
+all,all_holidays,holiday-2015-06-06,현충일,2015-06-06,2015-06-07,during,653,2015-06-06
+all,all_holidays,holiday-2015-08-14,광복절 / 임시공휴일,2015-08-14,2015-08-16,during,663,2015-08-15
+all,all_holidays,holiday-2015-09-26,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2015-09-26,2015-09-29,during,669,2015-09-26
+all,all_holidays,holiday-2015-10-03,개천절,2015-10-03,2015-10-04,during,670,2015-10-03
+all,all_holidays,holiday-2015-10-09,한글날,2015-10-09,2015-10-11,during,671,2015-10-10
+all,all_holidays,holiday-2015-12-25,기독탄신일,2015-12-25,2015-12-27,during,682,2015-12-26
+all,all_holidays,holiday-2016-01-01,신정연휴,2016-01-01,2016-01-03,during,683,2016-01-02
+all,all_holidays,holiday-2016-02-06,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2016-02-06,2016-02-10,during,688,2016-02-06
+all,all_holidays,holiday-2016-05-05,어린이날 / 임시공휴일,2016-05-05,2016-05-08,during,701,2016-05-07
+all,all_holidays,holiday-2016-05-14,석가탄신일,2016-05-14,2016-05-15,during,702,2016-05-14
+all,all_holidays,holiday-2016-06-04,현충일,2016-06-04,2016-06-06,during,705,2016-06-04
+all,all_holidays,holiday-2016-08-13,광복절,2016-08-13,2016-08-15,during,715,2016-08-13
+all,all_holidays,holiday-2016-09-14,추석 / 추석 다음날 / 추석 전날,2016-09-14,2016-09-18,during,720,2016-09-17
+all,all_holidays,holiday-2016-10-01,개천절,2016-10-01,2016-10-03,during,722,2016-10-01
+all,all_holidays,holiday-2016-10-08,한글날,2016-10-08,2016-10-09,during,723,2016-10-08
+all,all_holidays,holiday-2016-12-24,기독탄신일,2016-12-24,2016-12-25,during,734,2016-12-24
+all,all_holidays,holiday-2016-12-31,신정연휴,2016-12-31,2017-01-01,during,735,2016-12-31
+all,all_holidays,holiday-2017-01-27,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2017-01-27,2017-01-30,during,739,2017-01-28
+all,all_holidays,holiday-2017-05-05,어린이날,2017-05-05,2017-05-07,during,753,2017-05-06
+all,all_holidays,holiday-2017-09-30,개천절 / 임시공휴일 / 추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날 / 한글날,2017-09-30,2017-10-09,during,774,2017-09-30
+all,all_holidays,holiday-2017-09-30,개천절 / 임시공휴일 / 추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날 / 한글날,2017-09-30,2017-10-09,during,775,2017-10-07
+all,all_holidays,holiday-2017-12-23,기독탄신일,2017-12-23,2017-12-25,during,786,2017-12-23
+all,all_holidays,holiday-2017-12-30,신정연휴,2017-12-30,2018-01-01,during,787,2017-12-30
+all,all_holidays,holiday-2018-02-15,설날 / 설날 다음날 / 설날 전날,2018-02-15,2018-02-18,during,794,2018-02-17
+all,all_holidays,holiday-2018-05-05,어린이날 / 어린이날 대체 휴일,2018-05-05,2018-05-07,during,805,2018-05-05
+all,all_holidays,holiday-2018-09-22,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2018-09-22,2018-09-26,during,825,2018-09-22
+all,all_holidays,holiday-2019-02-02,설날 / 설날 다음날 / 설날 전날,2019-02-02,2019-02-06,during,844,2019-02-02
+all,all_holidays,holiday-2019-03-01,삼일절,2019-03-01,2019-03-03,during,848,2019-03-02
+all,all_holidays,holiday-2019-05-04,어린이날 / 어린이날 대체 휴일,2019-05-04,2019-05-06,during,857,2019-05-04
+all,all_holidays,holiday-2019-05-11,부처님오신날,2019-05-11,2019-05-12,during,858,2019-05-11
+all,all_holidays,holiday-2019-09-12,추석 / 추석 다음날 / 추석 전날,2019-09-12,2019-09-15,during,876,2019-09-14
+all,all_holidays,holiday-2020-01-24,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2020-01-24,2020-01-27,during,895,2020-01-25
+all,all_holidays,holiday-2020-02-29,삼일절,2020-02-29,2020-03-01,during,900,2020-02-29
+all,all_holidays,holiday-2020-06-06,현충일,2020-06-06,2020-06-07,during,914,2020-06-06
+all,all_holidays,holiday-2020-08-15,광복절 / 임시공휴일,2020-08-15,2020-08-17,during,924,2020-08-15
+all,all_holidays,holiday-2020-09-30,개천절 / 추석 / 추석 다음날 / 추석 전날,2020-09-30,2020-10-04,during,931,2020-10-03
+all,all_holidays,holiday-2020-10-09,한글날,2020-10-09,2020-10-11,during,932,2020-10-10
+all,all_holidays,holiday-2020-12-25,기독탄신일,2020-12-25,2020-12-27,during,943,2020-12-26
+all,all_holidays,holiday-2021-01-01,신정연휴,2021-01-01,2021-01-03,during,944,2021-01-02
+all,all_holidays,holiday-2021-02-11,설날 / 설날 다음날 / 설날 전날,2021-02-11,2021-02-14,during,950,2021-02-13
+all,all_holidays,holiday-2021-02-27,삼일절,2021-02-27,2021-03-01,during,952,2021-02-27
+all,all_holidays,holiday-2021-06-05,현충일,2021-06-05,2021-06-06,during,966,2021-06-05
+all,all_holidays,holiday-2021-08-14,광복절 / 광복절 대체 휴일,2021-08-14,2021-08-16,during,976,2021-08-14
+all,all_holidays,holiday-2021-09-18,추석 / 추석 다음날 / 추석 전날,2021-09-18,2021-09-22,during,981,2021-09-18
+all,all_holidays,holiday-2021-10-02,개천절 / 개천절 대체 휴일,2021-10-02,2021-10-04,during,983,2021-10-02
+all,all_holidays,holiday-2021-10-09,한글날 / 한글날 대체 휴일,2021-10-09,2021-10-11,during,984,2021-10-09
+all,all_holidays,holiday-2021-12-25,기독탄신일,2021-12-25,2021-12-26,during,995,2021-12-25
+all,all_holidays,holiday-2022-01-01,신정연휴,2022-01-01,2022-01-02,during,996,2022-01-01
+all,all_holidays,holiday-2022-01-29,설날 / 설날 다음날 / 설날 전날,2022-01-29,2022-02-02,during,1000,2022-01-29
+all,all_holidays,holiday-2022-05-07,부처님오신날,2022-05-07,2022-05-08,during,1014,2022-05-07
+all,all_holidays,holiday-2022-06-04,현충일,2022-06-04,2022-06-06,during,1018,2022-06-04
+all,all_holidays,holiday-2022-08-13,광복절,2022-08-13,2022-08-15,during,1028,2022-08-13
+all,all_holidays,holiday-2022-09-09,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2022-09-09,2022-09-12,during,1032,2022-09-10
+all,all_holidays,holiday-2022-10-01,개천절,2022-10-01,2022-10-03,during,1035,2022-10-01
+all,all_holidays,holiday-2022-10-08,한글날 / 한글날 대체 휴일,2022-10-08,2022-10-10,during,1036,2022-10-08
+all,all_holidays,holiday-2022-12-24,기독탄신일,2022-12-24,2022-12-25,during,1047,2022-12-24
+all,all_holidays,holiday-2022-12-31,신정연휴,2022-12-31,2023-01-01,during,1048,2022-12-31
+all,all_holidays,holiday-2023-01-21,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2023-01-21,2023-01-24,during,1051,2023-01-21
+all,all_holidays,holiday-2023-05-05,어린이날,2023-05-05,2023-05-07,during,1066,2023-05-06
+all,all_holidays,holiday-2023-05-27,부처님오신날 / 부처님오신날 대체 휴일,2023-05-27,2023-05-29,during,1069,2023-05-27
+all,all_holidays,holiday-2023-09-28,개천절 / 임시공휴일 / 추석 / 추석 다음날 / 추석 전날,2023-09-28,2023-10-03,during,1087,2023-09-30
+all,all_holidays,holiday-2023-10-07,한글날,2023-10-07,2023-10-09,during,1088,2023-10-07
+all,all_holidays,holiday-2023-12-23,기독탄신일,2023-12-23,2023-12-25,during,1099,2023-12-23
+all,all_holidays,holiday-2023-12-30,신정연휴,2023-12-30,2024-01-01,during,1100,2023-12-30
+all,all_holidays,holiday-2024-02-09,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2024-02-09,2024-02-12,during,1106,2024-02-10
+all,all_holidays,holiday-2024-03-01,삼일절,2024-03-01,2024-03-03,during,1109,2024-03-02
+all,all_holidays,holiday-2024-05-04,어린이날 / 어린이날 대체 휴일,2024-05-04,2024-05-06,during,1118,2024-05-04
+all,all_holidays,holiday-2024-09-14,추석 / 추석 다음날 / 추석 전날,2024-09-14,2024-09-18,during,1137,2024-09-14
+all,all_holidays,holiday-2025-01-25,설날 / 설날 다음날 / 설날 전날 / 임시공휴일,2025-01-25,2025-01-30,during,1156,2025-01-25
+all,all_holidays,holiday-2025-03-01,삼일절 / 삼일절 대체 휴일,2025-03-01,2025-03-03,during,1161,2025-03-01
+all,all_holidays,holiday-2025-05-03,부처님오신날 / 부처님오신날 대체 휴일 / 어린이날 / 어린이날 대체 휴일,2025-05-03,2025-05-06,during,1170,2025-05-03
+all,all_holidays,holiday-2025-06-06,현충일,2025-06-06,2025-06-08,during,1175,2025-06-07
+all,all_holidays,holiday-2025-08-15,광복절,2025-08-15,2025-08-17,during,1185,2025-08-16
+all,all_holidays,holiday-2025-10-03,개천절 / 추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날 / 한글날,2025-10-03,2025-10-09,during,1192,2025-10-04
+all,all_holidays,holiday-2026-02-14,설날 / 설날 다음날 / 설날 전날,2026-02-14,2026-02-18,during,1211,2026-02-14
+all,all_holidays,holiday-2026-02-28,삼일절 / 삼일절 대체 휴일,2026-02-28,2026-03-02,during,1213,2026-02-28
+all,all_holidays,holiday-2026-05-01,노동절,2026-05-01,2026-05-03,during,1222,2026-05-02
+all,all_holidays,holiday-2026-05-23,부처님오신날 / 부처님오신날 대체 휴일,2026-05-23,2026-05-25,during,1225,2026-05-23
+all,all_holidays,holiday-2026-06-06,현충일,2026-06-06,2026-06-07,during,1227,2026-06-06
+all,all_holidays,holiday-2026-07-17,제헌절,2026-07-17,2026-07-19,during,1233,2026-07-18
+all,all_holidays,holiday-2026-08-15,광복절 / 광복절 대체 휴일,2026-08-15,2026-08-17,during,1237,2026-08-15
+all,all_holidays,holiday-2026-09-24,추석 / 추석 다음날 / 추석 전날,2026-09-24,2026-09-27,during,1243,2026-09-26
+all,all_holidays,holiday-2026-10-03,개천절 / 개천절 대체 휴일,2026-10-03,2026-10-05,during,1244,2026-10-03
+all,all_holidays,holiday-2026-10-09,한글날,2026-10-09,2026-10-11,during,1245,2026-10-10
+all,all_holidays,holiday-2002-12-19,대통령 선거일,2002-12-19,2002-12-19,after,3,2002-12-21
+all,all_holidays,holiday-2002-12-25,기독탄신일,2002-12-25,2002-12-25,after,4,2002-12-28
+all,all_holidays,holiday-2003-01-01,신정연휴,2003-01-01,2003-01-01,after,5,2003-01-04
+all,all_holidays,holiday-2003-01-31,설날 / 설날 다음날 / 설날 전날,2003-01-31,2003-02-02,after,10,2003-02-08
+all,all_holidays,holiday-2003-03-01,삼일절,2003-03-01,2003-03-02,after,14,2003-03-08
+all,all_holidays,holiday-2003-04-05,식목일,2003-04-05,2003-04-06,after,19,2003-04-12
+all,all_holidays,holiday-2003-05-03,어린이날,2003-05-03,2003-05-05,after,23,2003-05-10
+all,all_holidays,holiday-2003-05-08,석가탄신일,2003-05-08,2003-05-08,after,23,2003-05-10
+all,all_holidays,holiday-2003-06-06,현충일,2003-06-06,2003-06-08,after,28,2003-06-14
+all,all_holidays,holiday-2003-07-17,제헌절,2003-07-17,2003-07-17,after,33,2003-07-19
+all,all_holidays,holiday-2003-08-15,광복절,2003-08-15,2003-08-17,after,38,2003-08-23
+all,all_holidays,holiday-2003-09-10,추석 / 추석 다음날 / 추석 전날,2003-09-10,2003-09-14,after,42,2003-09-20
+all,all_holidays,holiday-2003-10-03,개천절,2003-10-03,2003-10-05,after,45,2003-10-11
+all,all_holidays,holiday-2003-12-25,기독탄신일,2003-12-25,2003-12-25,after,56,2003-12-27
+all,all_holidays,holiday-2004-01-01,신정연휴,2004-01-01,2004-01-01,after,57,2004-01-03
+all,all_holidays,holiday-2004-01-21,설날 / 설날 다음날 / 설날 전날,2004-01-21,2004-01-25,after,61,2004-01-31
+all,all_holidays,holiday-2004-02-28,삼일절,2004-02-28,2004-03-01,after,66,2004-03-06
+all,all_holidays,holiday-2004-04-03,식목일,2004-04-03,2004-04-05,after,71,2004-04-10
+all,all_holidays,holiday-2004-04-15,국회의원 선거일,2004-04-15,2004-04-15,after,72,2004-04-17
+all,all_holidays,holiday-2004-05-05,어린이날,2004-05-05,2004-05-05,after,75,2004-05-08
+all,all_holidays,holiday-2004-05-26,석가탄신일,2004-05-26,2004-05-26,after,78,2004-05-29
+all,all_holidays,holiday-2004-06-05,현충일,2004-06-05,2004-06-06,after,80,2004-06-12
+all,all_holidays,holiday-2004-07-17,제헌절,2004-07-17,2004-07-18,after,86,2004-07-24
+all,all_holidays,holiday-2004-08-14,광복절,2004-08-14,2004-08-15,after,90,2004-08-21
+all,all_holidays,holiday-2004-09-25,추석 / 추석 다음날 / 추석 전날,2004-09-25,2004-09-29,after,96,2004-10-02
+all,all_holidays,holiday-2004-10-02,개천절,2004-10-02,2004-10-03,after,97,2004-10-09
+all,all_holidays,holiday-2004-12-25,기독탄신일,2004-12-25,2004-12-26,after,109,2005-01-01
+all,all_holidays,holiday-2005-01-01,신정연휴,2005-01-01,2005-01-02,after,110,2005-01-08
+all,all_holidays,holiday-2005-02-08,설날 / 설날 다음날 / 설날 전날,2005-02-08,2005-02-10,after,115,2005-02-12
+all,all_holidays,holiday-2005-03-01,삼일절,2005-03-01,2005-03-01,after,118,2005-03-05
+all,all_holidays,holiday-2005-04-05,식목일,2005-04-05,2005-04-05,after,123,2005-04-09
+all,all_holidays,holiday-2005-05-05,어린이날,2005-05-05,2005-05-05,after,127,2005-05-07
+all,all_holidays,holiday-2005-05-14,석가탄신일,2005-05-14,2005-05-15,after,129,2005-05-21
+all,all_holidays,holiday-2005-06-04,현충일,2005-06-04,2005-06-06,after,132,2005-06-11
+all,all_holidays,holiday-2005-07-16,제헌절,2005-07-16,2005-07-17,after,138,2005-07-23
+all,all_holidays,holiday-2005-08-13,광복절,2005-08-13,2005-08-15,after,142,2005-08-20
+all,all_holidays,holiday-2005-09-17,추석 / 추석 다음날 / 추석 전날,2005-09-17,2005-09-19,after,147,2005-09-24
+all,all_holidays,holiday-2005-10-01,개천절,2005-10-01,2005-10-03,after,149,2005-10-08
+all,all_holidays,holiday-2005-12-24,기독탄신일,2005-12-24,2005-12-25,after,161,2005-12-31
+all,all_holidays,holiday-2005-12-31,신정연휴,2005-12-31,2006-01-01,after,162,2006-01-07
+all,all_holidays,holiday-2006-01-28,설날 / 설날 다음날 / 설날 전날,2006-01-28,2006-01-30,after,166,2006-02-04
+all,all_holidays,holiday-2006-03-01,삼일절,2006-03-01,2006-03-01,after,170,2006-03-04
+all,all_holidays,holiday-2006-05-05,석가탄신일 / 어린이날,2006-05-05,2006-05-07,after,180,2006-05-13
+all,all_holidays,holiday-2006-05-31,지방선거일,2006-05-31,2006-05-31,after,183,2006-06-03
+all,all_holidays,holiday-2006-06-06,현충일,2006-06-06,2006-06-06,after,184,2006-06-10
+all,all_holidays,holiday-2006-07-15,제헌절,2006-07-15,2006-07-17,after,190,2006-07-22
+all,all_holidays,holiday-2006-08-15,광복절,2006-08-15,2006-08-15,after,194,2006-08-19
+all,all_holidays,holiday-2006-10-03,개천절,2006-10-03,2006-10-03,after,201,2006-10-07
+all,all_holidays,holiday-2006-10-05,추석 / 추석 다음날 / 추석 전날,2006-10-05,2006-10-08,after,202,2006-10-14
+all,all_holidays,holiday-2006-12-23,기독탄신일,2006-12-23,2006-12-25,after,213,2006-12-30
+all,all_holidays,holiday-2006-12-30,신정연휴,2006-12-30,2007-01-01,after,214,2007-01-06
+all,all_holidays,holiday-2007-02-17,설날 / 설날 다음날 / 설날 전날,2007-02-17,2007-02-19,after,221,2007-02-24
+all,all_holidays,holiday-2007-03-01,삼일절,2007-03-01,2007-03-01,after,222,2007-03-03
+all,all_holidays,holiday-2007-05-05,어린이날,2007-05-05,2007-05-06,after,232,2007-05-12
+all,all_holidays,holiday-2007-05-24,석가탄신일,2007-05-24,2007-05-24,after,234,2007-05-26
+all,all_holidays,holiday-2007-06-06,현충일,2007-06-06,2007-06-06,after,236,2007-06-09
+all,all_holidays,holiday-2007-07-17,제헌절,2007-07-17,2007-07-17,after,242,2007-07-21
+all,all_holidays,holiday-2007-08-15,광복절,2007-08-15,2007-08-15,after,246,2007-08-18
+all,all_holidays,holiday-2007-09-22,추석 / 추석 다음날 / 추석 전날,2007-09-22,2007-09-26,after,252,2007-09-29
+all,all_holidays,holiday-2007-10-03,개천절,2007-10-03,2007-10-03,after,253,2007-10-06
+all,all_holidays,holiday-2007-12-19,대통령 선거일,2007-12-19,2007-12-19,after,264,2007-12-22
+all,all_holidays,holiday-2007-12-25,기독탄신일,2007-12-25,2007-12-25,after,265,2007-12-29
+all,all_holidays,holiday-2008-01-01,신정연휴,2008-01-01,2008-01-01,after,266,2008-01-05
+all,all_holidays,holiday-2008-02-06,설날 / 설날 다음날 / 설날 전날,2008-02-06,2008-02-10,after,272,2008-02-16
+all,all_holidays,holiday-2008-03-01,삼일절,2008-03-01,2008-03-02,after,275,2008-03-08
+all,all_holidays,holiday-2008-04-09,국회의원 선거일,2008-04-09,2008-04-09,after,280,2008-04-12
+all,all_holidays,holiday-2008-05-03,어린이날,2008-05-03,2008-05-05,after,284,2008-05-10
+all,all_holidays,holiday-2008-05-10,석가탄신일,2008-05-10,2008-05-12,after,285,2008-05-17
+all,all_holidays,holiday-2008-06-06,현충일,2008-06-06,2008-06-08,after,289,2008-06-14
+all,all_holidays,holiday-2008-08-15,광복절,2008-08-15,2008-08-17,after,299,2008-08-23
+all,all_holidays,holiday-2008-09-13,추석 / 추석 다음날 / 추석 전날,2008-09-13,2008-09-15,after,303,2008-09-20
+all,all_holidays,holiday-2008-10-03,개천절,2008-10-03,2008-10-05,after,306,2008-10-11
+all,all_holidays,holiday-2008-12-25,기독탄신일,2008-12-25,2008-12-25,after,317,2008-12-27
+all,all_holidays,holiday-2009-01-01,신정연휴,2009-01-01,2009-01-01,after,318,2009-01-03
+all,all_holidays,holiday-2009-01-24,설날 / 설날 다음날 / 설날 전날,2009-01-24,2009-01-27,after,322,2009-01-31
+all,all_holidays,holiday-2009-02-28,삼일절,2009-02-28,2009-03-01,after,327,2009-03-07
+all,all_holidays,holiday-2009-05-02,석가탄신일,2009-05-02,2009-05-03,after,336,2009-05-09
+all,all_holidays,holiday-2009-05-05,어린이날,2009-05-05,2009-05-05,after,336,2009-05-09
+all,all_holidays,holiday-2009-06-06,현충일,2009-06-06,2009-06-07,after,341,2009-06-13
+all,all_holidays,holiday-2009-08-15,광복절,2009-08-15,2009-08-16,after,351,2009-08-22
+all,all_holidays,holiday-2009-10-02,개천절 / 추석 / 추석 다음날 / 추석 전날,2009-10-02,2009-10-04,after,358,2009-10-10
+all,all_holidays,holiday-2009-12-25,기독탄신일,2009-12-25,2009-12-27,after,370,2010-01-02
+all,all_holidays,holiday-2010-01-01,신정연휴,2010-01-01,2010-01-03,after,371,2010-01-09
+all,all_holidays,holiday-2010-02-13,설날 / 설날 다음날 / 설날 전날,2010-02-13,2010-02-15,after,377,2010-02-20
+all,all_holidays,holiday-2010-02-27,삼일절,2010-02-27,2010-03-01,after,379,2010-03-06
+all,all_holidays,holiday-2010-05-05,어린이날,2010-05-05,2010-05-05,after,388,2010-05-08
+all,all_holidays,holiday-2010-05-21,석가탄신일,2010-05-21,2010-05-23,after,391,2010-05-29
+all,all_holidays,holiday-2010-06-02,지방선거일,2010-06-02,2010-06-02,after,392,2010-06-05
+all,all_holidays,holiday-2010-06-05,현충일,2010-06-05,2010-06-06,after,393,2010-06-12
+all,all_holidays,holiday-2010-08-14,광복절,2010-08-14,2010-08-15,after,403,2010-08-21
+all,all_holidays,holiday-2010-09-21,추석 / 추석 다음날 / 추석 전날,2010-09-21,2010-09-23,after,408,2010-09-25
+all,all_holidays,holiday-2010-10-02,개천절,2010-10-02,2010-10-03,after,410,2010-10-09
+all,all_holidays,holiday-2010-12-25,기독탄신일,2010-12-25,2010-12-26,after,422,2011-01-01
+all,all_holidays,holiday-2011-01-01,신정연휴,2011-01-01,2011-01-02,after,423,2011-01-08
+all,all_holidays,holiday-2011-02-02,설날 / 설날 다음날 / 설날 전날,2011-02-02,2011-02-06,after,428,2011-02-12
+all,all_holidays,holiday-2011-03-01,삼일절,2011-03-01,2011-03-01,after,431,2011-03-05
+all,all_holidays,holiday-2011-05-05,어린이날,2011-05-05,2011-05-05,after,440,2011-05-07
+all,all_holidays,holiday-2011-05-10,석가탄신일,2011-05-10,2011-05-10,after,441,2011-05-14
+all,all_holidays,holiday-2011-06-04,현충일,2011-06-04,2011-06-06,after,445,2011-06-11
+all,all_holidays,holiday-2011-08-13,광복절,2011-08-13,2011-08-15,after,455,2011-08-20
+all,all_holidays,holiday-2011-09-10,추석 / 추석 다음날 / 추석 전날,2011-09-10,2011-09-13,after,459,2011-09-17
+all,all_holidays,holiday-2011-10-01,개천절,2011-10-01,2011-10-03,after,462,2011-10-08
+all,all_holidays,holiday-2011-12-24,기독탄신일,2011-12-24,2011-12-25,after,474,2011-12-31
+all,all_holidays,holiday-2011-12-31,신정연휴,2011-12-31,2012-01-01,after,475,2012-01-07
+all,all_holidays,holiday-2012-01-21,설날 / 설날 다음날 / 설날 전날,2012-01-21,2012-01-24,after,478,2012-01-28
+all,all_holidays,holiday-2012-03-01,삼일절,2012-03-01,2012-03-01,after,483,2012-03-03
+all,all_holidays,holiday-2012-04-11,국회의원 선거일,2012-04-11,2012-04-11,after,489,2012-04-14
+all,all_holidays,holiday-2012-05-05,어린이날,2012-05-05,2012-05-06,after,493,2012-05-12
+all,all_holidays,holiday-2012-05-26,석가탄신일,2012-05-26,2012-05-28,after,496,2012-06-02
+all,all_holidays,holiday-2012-06-06,현충일,2012-06-06,2012-06-06,after,497,2012-06-09
+all,all_holidays,holiday-2012-08-15,광복절,2012-08-15,2012-08-15,after,507,2012-08-18
+all,all_holidays,holiday-2012-09-29,추석 / 추석 다음날 / 추석 전날,2012-09-29,2012-10-01,after,514,2012-10-06
+all,all_holidays,holiday-2012-10-03,개천절,2012-10-03,2012-10-03,after,514,2012-10-06
+all,all_holidays,holiday-2012-12-19,대통령 선거일,2012-12-19,2012-12-19,after,525,2012-12-22
+all,all_holidays,holiday-2012-12-25,기독탄신일,2012-12-25,2012-12-25,after,526,2012-12-29
+all,all_holidays,holiday-2013-01-01,신정연휴,2013-01-01,2013-01-01,after,527,2013-01-05
+all,all_holidays,holiday-2013-02-09,설날 / 설날 다음날 / 설날 전날,2013-02-09,2013-02-11,after,533,2013-02-16
+all,all_holidays,holiday-2013-03-01,삼일절,2013-03-01,2013-03-03,after,536,2013-03-09
+all,all_holidays,holiday-2013-05-04,어린이날,2013-05-04,2013-05-05,after,545,2013-05-11
+all,all_holidays,holiday-2013-05-17,석가탄신일,2013-05-17,2013-05-19,after,547,2013-05-25
+all,all_holidays,holiday-2013-06-06,현충일,2013-06-06,2013-06-06,after,549,2013-06-08
+all,all_holidays,holiday-2013-08-15,광복절,2013-08-15,2013-08-15,after,559,2013-08-17
+all,all_holidays,holiday-2013-09-18,추석 / 추석 다음날 / 추석 전날,2013-09-18,2013-09-22,after,565,2013-09-28
+all,all_holidays,holiday-2013-10-03,개천절,2013-10-03,2013-10-03,after,566,2013-10-05
+all,all_holidays,holiday-2013-10-09,한글날,2013-10-09,2013-10-09,after,567,2013-10-12
+all,all_holidays,holiday-2013-12-25,기독탄신일,2013-12-25,2013-12-25,after,578,2013-12-28
+all,all_holidays,holiday-2014-01-01,신정연휴,2014-01-01,2014-01-01,after,579,2014-01-04
+all,all_holidays,holiday-2014-01-30,설날 / 설날 다음날 / 설날 전날,2014-01-30,2014-02-02,after,584,2014-02-08
+all,all_holidays,holiday-2014-03-01,삼일절,2014-03-01,2014-03-02,after,588,2014-03-08
+all,all_holidays,holiday-2014-05-03,석가탄신일 / 어린이날,2014-05-03,2014-05-06,after,597,2014-05-10
+all,all_holidays,holiday-2014-06-04,지방선거일,2014-06-04,2014-06-04,after,601,2014-06-07
+all,all_holidays,holiday-2014-06-06,현충일,2014-06-06,2014-06-08,after,602,2014-06-14
+all,all_holidays,holiday-2014-08-15,광복절,2014-08-15,2014-08-17,after,612,2014-08-23
+all,all_holidays,holiday-2014-09-06,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2014-09-06,2014-09-10,after,615,2014-09-13
+all,all_holidays,holiday-2014-10-03,개천절,2014-10-03,2014-10-05,after,619,2014-10-11
+all,all_holidays,holiday-2014-10-09,한글날,2014-10-09,2014-10-09,after,619,2014-10-11
+all,all_holidays,holiday-2014-12-25,기독탄신일,2014-12-25,2014-12-25,after,630,2014-12-27
+all,all_holidays,holiday-2015-01-01,신정연휴,2015-01-01,2015-01-01,after,631,2015-01-03
+all,all_holidays,holiday-2015-02-18,설날 / 설날 다음날 / 설날 전날,2015-02-18,2015-02-22,after,639,2015-02-28
+all,all_holidays,holiday-2015-02-28,삼일절,2015-02-28,2015-03-01,after,640,2015-03-07
+all,all_holidays,holiday-2015-05-05,어린이날,2015-05-05,2015-05-05,after,649,2015-05-09
+all,all_holidays,holiday-2015-05-23,석가탄신일,2015-05-23,2015-05-25,after,652,2015-05-30
+all,all_holidays,holiday-2015-06-06,현충일,2015-06-06,2015-06-07,after,654,2015-06-13
+all,all_holidays,holiday-2015-08-14,광복절 / 임시공휴일,2015-08-14,2015-08-16,after,664,2015-08-22
+all,all_holidays,holiday-2015-09-26,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2015-09-26,2015-09-29,after,670,2015-10-03
+all,all_holidays,holiday-2015-10-03,개천절,2015-10-03,2015-10-04,after,671,2015-10-10
+all,all_holidays,holiday-2015-10-09,한글날,2015-10-09,2015-10-11,after,672,2015-10-17
+all,all_holidays,holiday-2015-12-25,기독탄신일,2015-12-25,2015-12-27,after,683,2016-01-02
+all,all_holidays,holiday-2016-01-01,신정연휴,2016-01-01,2016-01-03,after,684,2016-01-09
+all,all_holidays,holiday-2016-02-06,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2016-02-06,2016-02-10,after,689,2016-02-13
+all,all_holidays,holiday-2016-03-01,삼일절,2016-03-01,2016-03-01,after,692,2016-03-05
+all,all_holidays,holiday-2016-04-13,국회의원 선거일,2016-04-13,2016-04-13,after,698,2016-04-16
+all,all_holidays,holiday-2016-05-05,어린이날 / 임시공휴일,2016-05-05,2016-05-08,after,702,2016-05-14
+all,all_holidays,holiday-2016-05-14,석가탄신일,2016-05-14,2016-05-15,after,703,2016-05-21
+all,all_holidays,holiday-2016-06-04,현충일,2016-06-04,2016-06-06,after,706,2016-06-11
+all,all_holidays,holiday-2016-08-13,광복절,2016-08-13,2016-08-15,after,716,2016-08-20
+all,all_holidays,holiday-2016-09-14,추석 / 추석 다음날 / 추석 전날,2016-09-14,2016-09-18,after,721,2016-09-24
+all,all_holidays,holiday-2016-10-01,개천절,2016-10-01,2016-10-03,after,723,2016-10-08
+all,all_holidays,holiday-2016-10-08,한글날,2016-10-08,2016-10-09,after,724,2016-10-15
+all,all_holidays,holiday-2016-12-24,기독탄신일,2016-12-24,2016-12-25,after,735,2016-12-31
+all,all_holidays,holiday-2016-12-31,신정연휴,2016-12-31,2017-01-01,after,736,2017-01-07
+all,all_holidays,holiday-2017-01-27,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2017-01-27,2017-01-30,after,740,2017-02-04
+all,all_holidays,holiday-2017-03-01,삼일절,2017-03-01,2017-03-01,after,744,2017-03-04
+all,all_holidays,holiday-2017-05-03,부처님오신날,2017-05-03,2017-05-03,after,753,2017-05-06
+all,all_holidays,holiday-2017-05-05,어린이날,2017-05-05,2017-05-07,after,754,2017-05-13
+all,all_holidays,holiday-2017-05-09,대통령 선거일,2017-05-09,2017-05-09,after,754,2017-05-13
+all,all_holidays,holiday-2017-06-06,현충일,2017-06-06,2017-06-06,after,758,2017-06-10
+all,all_holidays,holiday-2017-08-15,광복절,2017-08-15,2017-08-15,after,768,2017-08-19
+all,all_holidays,holiday-2017-09-30,개천절 / 임시공휴일 / 추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날 / 한글날,2017-09-30,2017-10-09,after,776,2017-10-14
+all,all_holidays,holiday-2017-12-23,기독탄신일,2017-12-23,2017-12-25,after,787,2017-12-30
+all,all_holidays,holiday-2017-12-30,신정연휴,2017-12-30,2018-01-01,after,788,2018-01-06
+all,all_holidays,holiday-2018-02-15,설날 / 설날 다음날 / 설날 전날,2018-02-15,2018-02-18,after,795,2018-02-24
+all,all_holidays,holiday-2018-03-01,삼일절,2018-03-01,2018-03-01,after,796,2018-03-03
+all,all_holidays,holiday-2018-05-05,어린이날 / 어린이날 대체 휴일,2018-05-05,2018-05-07,after,806,2018-05-12
+all,all_holidays,holiday-2018-05-22,부처님오신날,2018-05-22,2018-05-22,after,808,2018-05-26
+all,all_holidays,holiday-2018-06-06,현충일,2018-06-06,2018-06-06,after,810,2018-06-09
+all,all_holidays,holiday-2018-06-13,지방선거일,2018-06-13,2018-06-13,after,811,2018-06-16
+all,all_holidays,holiday-2018-08-15,광복절,2018-08-15,2018-08-15,after,820,2018-08-18
+all,all_holidays,holiday-2018-09-22,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2018-09-22,2018-09-26,after,826,2018-09-29
+all,all_holidays,holiday-2018-10-03,개천절,2018-10-03,2018-10-03,after,827,2018-10-06
+all,all_holidays,holiday-2018-10-09,한글날,2018-10-09,2018-10-09,after,828,2018-10-13
+all,all_holidays,holiday-2018-12-25,기독탄신일,2018-12-25,2018-12-25,after,839,2018-12-29
+all,all_holidays,holiday-2019-01-01,신정연휴,2019-01-01,2019-01-01,after,840,2019-01-05
+all,all_holidays,holiday-2019-02-02,설날 / 설날 다음날 / 설날 전날,2019-02-02,2019-02-06,after,845,2019-02-09
+all,all_holidays,holiday-2019-03-01,삼일절,2019-03-01,2019-03-03,after,849,2019-03-09
+all,all_holidays,holiday-2019-05-04,어린이날 / 어린이날 대체 휴일,2019-05-04,2019-05-06,after,858,2019-05-11
+all,all_holidays,holiday-2019-05-11,부처님오신날,2019-05-11,2019-05-12,after,859,2019-05-18
+all,all_holidays,holiday-2019-06-06,현충일,2019-06-06,2019-06-06,after,862,2019-06-08
+all,all_holidays,holiday-2019-08-15,광복절,2019-08-15,2019-08-15,after,872,2019-08-17
+all,all_holidays,holiday-2019-09-12,추석 / 추석 다음날 / 추석 전날,2019-09-12,2019-09-15,after,877,2019-09-21
+all,all_holidays,holiday-2019-10-03,개천절,2019-10-03,2019-10-03,after,879,2019-10-05
+all,all_holidays,holiday-2019-10-09,한글날,2019-10-09,2019-10-09,after,880,2019-10-12
+all,all_holidays,holiday-2019-12-25,기독탄신일,2019-12-25,2019-12-25,after,891,2019-12-28
+all,all_holidays,holiday-2020-01-01,신정연휴,2020-01-01,2020-01-01,after,892,2020-01-04
+all,all_holidays,holiday-2020-01-24,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2020-01-24,2020-01-27,after,896,2020-02-01
+all,all_holidays,holiday-2020-02-29,삼일절,2020-02-29,2020-03-01,after,901,2020-03-07
+all,all_holidays,holiday-2020-04-15,국회의원 선거일,2020-04-15,2020-04-15,after,907,2020-04-18
+all,all_holidays,holiday-2020-04-30,부처님오신날,2020-04-30,2020-04-30,after,909,2020-05-02
+all,all_holidays,holiday-2020-05-05,어린이날,2020-05-05,2020-05-05,after,910,2020-05-09
+all,all_holidays,holiday-2020-06-06,현충일,2020-06-06,2020-06-07,after,915,2020-06-13
+all,all_holidays,holiday-2020-08-15,광복절 / 임시공휴일,2020-08-15,2020-08-17,after,925,2020-08-22
+all,all_holidays,holiday-2020-09-30,개천절 / 추석 / 추석 다음날 / 추석 전날,2020-09-30,2020-10-04,after,932,2020-10-10
+all,all_holidays,holiday-2020-10-09,한글날,2020-10-09,2020-10-11,after,933,2020-10-17
+all,all_holidays,holiday-2020-12-25,기독탄신일,2020-12-25,2020-12-27,after,944,2021-01-02
+all,all_holidays,holiday-2021-01-01,신정연휴,2021-01-01,2021-01-03,after,945,2021-01-09
+all,all_holidays,holiday-2021-02-11,설날 / 설날 다음날 / 설날 전날,2021-02-11,2021-02-14,after,951,2021-02-20
+all,all_holidays,holiday-2021-02-27,삼일절,2021-02-27,2021-03-01,after,953,2021-03-06
+all,all_holidays,holiday-2021-05-05,어린이날,2021-05-05,2021-05-05,after,962,2021-05-08
+all,all_holidays,holiday-2021-05-19,부처님오신날,2021-05-19,2021-05-19,after,964,2021-05-22
+all,all_holidays,holiday-2021-06-05,현충일,2021-06-05,2021-06-06,after,967,2021-06-12
+all,all_holidays,holiday-2021-08-14,광복절 / 광복절 대체 휴일,2021-08-14,2021-08-16,after,977,2021-08-21
+all,all_holidays,holiday-2021-09-18,추석 / 추석 다음날 / 추석 전날,2021-09-18,2021-09-22,after,982,2021-09-25
+all,all_holidays,holiday-2021-10-02,개천절 / 개천절 대체 휴일,2021-10-02,2021-10-04,after,984,2021-10-09
+all,all_holidays,holiday-2021-10-09,한글날 / 한글날 대체 휴일,2021-10-09,2021-10-11,after,985,2021-10-16
+all,all_holidays,holiday-2021-12-25,기독탄신일,2021-12-25,2021-12-26,after,996,2022-01-01
+all,all_holidays,holiday-2022-01-01,신정연휴,2022-01-01,2022-01-02,after,997,2022-01-08
+all,all_holidays,holiday-2022-01-29,설날 / 설날 다음날 / 설날 전날,2022-01-29,2022-02-02,after,1001,2022-02-05
+all,all_holidays,holiday-2022-03-01,삼일절,2022-03-01,2022-03-01,after,1005,2022-03-05
+all,all_holidays,holiday-2022-03-09,대통령 선거일,2022-03-09,2022-03-09,after,1006,2022-03-12
+all,all_holidays,holiday-2022-05-05,어린이날,2022-05-05,2022-05-05,after,1014,2022-05-07
+all,all_holidays,holiday-2022-05-07,부처님오신날,2022-05-07,2022-05-08,after,1015,2022-05-14
+all,all_holidays,holiday-2022-06-01,지방선거일,2022-06-01,2022-06-01,after,1018,2022-06-04
+all,all_holidays,holiday-2022-06-04,현충일,2022-06-04,2022-06-06,after,1019,2022-06-11
+all,all_holidays,holiday-2022-08-13,광복절,2022-08-13,2022-08-15,after,1029,2022-08-20
+all,all_holidays,holiday-2022-09-09,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2022-09-09,2022-09-12,after,1033,2022-09-17
+all,all_holidays,holiday-2022-10-01,개천절,2022-10-01,2022-10-03,after,1036,2022-10-08
+all,all_holidays,holiday-2022-10-08,한글날 / 한글날 대체 휴일,2022-10-08,2022-10-10,after,1037,2022-10-15
+all,all_holidays,holiday-2022-12-24,기독탄신일,2022-12-24,2022-12-25,after,1048,2022-12-31
+all,all_holidays,holiday-2022-12-31,신정연휴,2022-12-31,2023-01-01,after,1049,2023-01-07
+all,all_holidays,holiday-2023-01-21,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2023-01-21,2023-01-24,after,1052,2023-01-28
+all,all_holidays,holiday-2023-03-01,삼일절,2023-03-01,2023-03-01,after,1057,2023-03-04
+all,all_holidays,holiday-2023-05-05,어린이날,2023-05-05,2023-05-07,after,1067,2023-05-13
+all,all_holidays,holiday-2023-05-27,부처님오신날 / 부처님오신날 대체 휴일,2023-05-27,2023-05-29,after,1070,2023-06-03
+all,all_holidays,holiday-2023-06-06,현충일,2023-06-06,2023-06-06,after,1071,2023-06-10
+all,all_holidays,holiday-2023-08-15,광복절,2023-08-15,2023-08-15,after,1081,2023-08-19
+all,all_holidays,holiday-2023-09-28,개천절 / 임시공휴일 / 추석 / 추석 다음날 / 추석 전날,2023-09-28,2023-10-03,after,1088,2023-10-07
+all,all_holidays,holiday-2023-10-07,한글날,2023-10-07,2023-10-09,after,1089,2023-10-14
+all,all_holidays,holiday-2023-12-23,기독탄신일,2023-12-23,2023-12-25,after,1100,2023-12-30
+all,all_holidays,holiday-2023-12-30,신정연휴,2023-12-30,2024-01-01,after,1101,2024-01-06
+all,all_holidays,holiday-2024-02-09,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2024-02-09,2024-02-12,after,1107,2024-02-17
+all,all_holidays,holiday-2024-03-01,삼일절,2024-03-01,2024-03-03,after,1110,2024-03-09
+all,all_holidays,holiday-2024-04-10,국회의원 선거일,2024-04-10,2024-04-10,after,1115,2024-04-13
+all,all_holidays,holiday-2024-05-04,어린이날 / 어린이날 대체 휴일,2024-05-04,2024-05-06,after,1119,2024-05-11
+all,all_holidays,holiday-2024-05-15,부처님오신날,2024-05-15,2024-05-15,after,1120,2024-05-18
+all,all_holidays,holiday-2024-06-06,현충일,2024-06-06,2024-06-06,after,1123,2024-06-08
+all,all_holidays,holiday-2024-08-15,광복절,2024-08-15,2024-08-15,after,1133,2024-08-17
+all,all_holidays,holiday-2024-09-14,추석 / 추석 다음날 / 추석 전날,2024-09-14,2024-09-18,after,1138,2024-09-21
+all,all_holidays,holiday-2024-10-01,국군의 날,2024-10-01,2024-10-01,after,1140,2024-10-05
+all,all_holidays,holiday-2024-10-03,개천절,2024-10-03,2024-10-03,after,1140,2024-10-05
+all,all_holidays,holiday-2024-10-09,한글날,2024-10-09,2024-10-09,after,1141,2024-10-12
+all,all_holidays,holiday-2024-12-25,기독탄신일,2024-12-25,2024-12-25,after,1152,2024-12-28
+all,all_holidays,holiday-2025-01-01,신정연휴,2025-01-01,2025-01-01,after,1153,2025-01-04
+all,all_holidays,holiday-2025-01-25,설날 / 설날 다음날 / 설날 전날 / 임시공휴일,2025-01-25,2025-01-30,after,1157,2025-02-01
+all,all_holidays,holiday-2025-03-01,삼일절 / 삼일절 대체 휴일,2025-03-01,2025-03-03,after,1162,2025-03-08
+all,all_holidays,holiday-2025-05-03,부처님오신날 / 부처님오신날 대체 휴일 / 어린이날 / 어린이날 대체 휴일,2025-05-03,2025-05-06,after,1171,2025-05-10
+all,all_holidays,holiday-2025-06-03,대통령 선거일,2025-06-03,2025-06-03,after,1175,2025-06-07
+all,all_holidays,holiday-2025-06-06,현충일,2025-06-06,2025-06-08,after,1176,2025-06-14
+all,all_holidays,holiday-2025-08-15,광복절,2025-08-15,2025-08-17,after,1186,2025-08-23
+all,all_holidays,holiday-2025-10-03,개천절 / 추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날 / 한글날,2025-10-03,2025-10-09,after,1193,2025-10-11
+all,all_holidays,holiday-2025-12-25,기독탄신일,2025-12-25,2025-12-25,after,1204,2025-12-27
+all,all_holidays,holiday-2026-01-01,신정연휴,2026-01-01,2026-01-01,after,1205,2026-01-03
+all,all_holidays,holiday-2026-02-14,설날 / 설날 다음날 / 설날 전날,2026-02-14,2026-02-18,after,1212,2026-02-21
+all,all_holidays,holiday-2026-02-28,삼일절 / 삼일절 대체 휴일,2026-02-28,2026-03-02,after,1214,2026-03-07
+all,all_holidays,holiday-2026-05-01,노동절,2026-05-01,2026-05-03,after,1223,2026-05-09
+all,all_holidays,holiday-2026-05-05,어린이날,2026-05-05,2026-05-05,after,1223,2026-05-09
+all,all_holidays,holiday-2026-05-23,부처님오신날 / 부처님오신날 대체 휴일,2026-05-23,2026-05-25,after,1226,2026-05-30
+all,all_holidays,holiday-2026-06-03,지방선거일,2026-06-03,2026-06-03,after,1227,2026-06-06
+all,all_holidays,holiday-2026-06-06,현충일,2026-06-06,2026-06-07,after,1228,2026-06-13
+all,all_holidays,holiday-2026-07-17,제헌절,2026-07-17,2026-07-19,after,1234,2026-07-25
+all,all_holidays,holiday-2026-08-15,광복절 / 광복절 대체 휴일,2026-08-15,2026-08-17,after,1238,2026-08-22
+all,all_holidays,holiday-2026-09-24,추석 / 추석 다음날 / 추석 전날,2026-09-24,2026-09-27,after,1244,2026-10-03
+all,all_holidays,holiday-2026-10-03,개천절 / 개천절 대체 휴일,2026-10-03,2026-10-05,after,1245,2026-10-10
+all,all_holidays,holiday-2026-10-09,한글날,2026-10-09,2026-10-11,after,1246,2026-10-17
+all,long_breaks,holiday-2003-01-31,설날 / 설날 다음날 / 설날 전날,2003-01-31,2003-02-02,before,8,2003-01-25
+all,long_breaks,holiday-2003-05-03,어린이날,2003-05-03,2003-05-05,before,21,2003-04-26
+all,long_breaks,holiday-2003-06-06,현충일,2003-06-06,2003-06-08,before,26,2003-05-31
+all,long_breaks,holiday-2003-08-15,광복절,2003-08-15,2003-08-17,before,36,2003-08-09
+all,long_breaks,holiday-2003-09-10,추석 / 추석 다음날 / 추석 전날,2003-09-10,2003-09-14,before,40,2003-09-06
+all,long_breaks,holiday-2003-10-03,개천절,2003-10-03,2003-10-05,before,43,2003-09-27
+all,long_breaks,holiday-2004-01-21,설날 / 설날 다음날 / 설날 전날,2004-01-21,2004-01-25,before,59,2004-01-17
+all,long_breaks,holiday-2004-02-28,삼일절,2004-02-28,2004-03-01,before,64,2004-02-21
+all,long_breaks,holiday-2004-04-03,식목일,2004-04-03,2004-04-05,before,69,2004-03-27
+all,long_breaks,holiday-2004-09-25,추석 / 추석 다음날 / 추석 전날,2004-09-25,2004-09-29,before,94,2004-09-18
+all,long_breaks,holiday-2005-02-08,설날 / 설날 다음날 / 설날 전날,2005-02-08,2005-02-10,before,114,2005-02-05
+all,long_breaks,holiday-2005-06-04,현충일,2005-06-04,2005-06-06,before,130,2005-05-28
+all,long_breaks,holiday-2005-08-13,광복절,2005-08-13,2005-08-15,before,140,2005-08-06
+all,long_breaks,holiday-2005-09-17,추석 / 추석 다음날 / 추석 전날,2005-09-17,2005-09-19,before,145,2005-09-10
+all,long_breaks,holiday-2005-10-01,개천절,2005-10-01,2005-10-03,before,147,2005-09-24
+all,long_breaks,holiday-2006-01-28,설날 / 설날 다음날 / 설날 전날,2006-01-28,2006-01-30,before,164,2006-01-21
+all,long_breaks,holiday-2006-05-05,석가탄신일 / 어린이날,2006-05-05,2006-05-07,before,178,2006-04-29
+all,long_breaks,holiday-2006-07-15,제헌절,2006-07-15,2006-07-17,before,188,2006-07-08
+all,long_breaks,holiday-2006-10-05,추석 / 추석 다음날 / 추석 전날,2006-10-05,2006-10-08,before,200,2006-09-30
+all,long_breaks,holiday-2006-12-23,기독탄신일,2006-12-23,2006-12-25,before,211,2006-12-16
+all,long_breaks,holiday-2006-12-30,신정연휴,2006-12-30,2007-01-01,before,212,2006-12-23
+all,long_breaks,holiday-2007-02-17,설날 / 설날 다음날 / 설날 전날,2007-02-17,2007-02-19,before,219,2007-02-10
+all,long_breaks,holiday-2007-09-22,추석 / 추석 다음날 / 추석 전날,2007-09-22,2007-09-26,before,250,2007-09-15
+all,long_breaks,holiday-2008-02-06,설날 / 설날 다음날 / 설날 전날,2008-02-06,2008-02-10,before,270,2008-02-02
+all,long_breaks,holiday-2008-05-03,어린이날,2008-05-03,2008-05-05,before,282,2008-04-26
+all,long_breaks,holiday-2008-05-10,석가탄신일,2008-05-10,2008-05-12,before,283,2008-05-03
+all,long_breaks,holiday-2008-06-06,현충일,2008-06-06,2008-06-08,before,287,2008-05-31
+all,long_breaks,holiday-2008-08-15,광복절,2008-08-15,2008-08-17,before,297,2008-08-09
+all,long_breaks,holiday-2008-09-13,추석 / 추석 다음날 / 추석 전날,2008-09-13,2008-09-15,before,301,2008-09-06
+all,long_breaks,holiday-2008-10-03,개천절,2008-10-03,2008-10-05,before,304,2008-09-27
+all,long_breaks,holiday-2009-01-24,설날 / 설날 다음날 / 설날 전날,2009-01-24,2009-01-27,before,320,2009-01-17
+all,long_breaks,holiday-2009-10-02,개천절 / 추석 / 추석 다음날 / 추석 전날,2009-10-02,2009-10-04,before,356,2009-09-26
+all,long_breaks,holiday-2009-12-25,기독탄신일,2009-12-25,2009-12-27,before,368,2009-12-19
+all,long_breaks,holiday-2010-01-01,신정연휴,2010-01-01,2010-01-03,before,369,2009-12-26
+all,long_breaks,holiday-2010-02-13,설날 / 설날 다음날 / 설날 전날,2010-02-13,2010-02-15,before,375,2010-02-06
+all,long_breaks,holiday-2010-02-27,삼일절,2010-02-27,2010-03-01,before,377,2010-02-20
+all,long_breaks,holiday-2010-05-21,석가탄신일,2010-05-21,2010-05-23,before,389,2010-05-15
+all,long_breaks,holiday-2010-09-21,추석 / 추석 다음날 / 추석 전날,2010-09-21,2010-09-23,before,407,2010-09-18
+all,long_breaks,holiday-2011-02-02,설날 / 설날 다음날 / 설날 전날,2011-02-02,2011-02-06,before,426,2011-01-29
+all,long_breaks,holiday-2011-06-04,현충일,2011-06-04,2011-06-06,before,443,2011-05-28
+all,long_breaks,holiday-2011-08-13,광복절,2011-08-13,2011-08-15,before,453,2011-08-06
+all,long_breaks,holiday-2011-09-10,추석 / 추석 다음날 / 추석 전날,2011-09-10,2011-09-13,before,457,2011-09-03
+all,long_breaks,holiday-2011-10-01,개천절,2011-10-01,2011-10-03,before,460,2011-09-24
+all,long_breaks,holiday-2012-01-21,설날 / 설날 다음날 / 설날 전날,2012-01-21,2012-01-24,before,476,2012-01-14
+all,long_breaks,holiday-2012-05-26,석가탄신일,2012-05-26,2012-05-28,before,494,2012-05-19
+all,long_breaks,holiday-2012-09-29,추석 / 추석 다음날 / 추석 전날,2012-09-29,2012-10-01,before,512,2012-09-22
+all,long_breaks,holiday-2013-02-09,설날 / 설날 다음날 / 설날 전날,2013-02-09,2013-02-11,before,531,2013-02-02
+all,long_breaks,holiday-2013-03-01,삼일절,2013-03-01,2013-03-03,before,534,2013-02-23
+all,long_breaks,holiday-2013-05-17,석가탄신일,2013-05-17,2013-05-19,before,545,2013-05-11
+all,long_breaks,holiday-2013-09-18,추석 / 추석 다음날 / 추석 전날,2013-09-18,2013-09-22,before,563,2013-09-14
+all,long_breaks,holiday-2014-01-30,설날 / 설날 다음날 / 설날 전날,2014-01-30,2014-02-02,before,582,2014-01-25
+all,long_breaks,holiday-2014-05-03,석가탄신일 / 어린이날,2014-05-03,2014-05-06,before,595,2014-04-26
+all,long_breaks,holiday-2014-06-06,현충일,2014-06-06,2014-06-08,before,600,2014-05-31
+all,long_breaks,holiday-2014-08-15,광복절,2014-08-15,2014-08-17,before,610,2014-08-09
+all,long_breaks,holiday-2014-09-06,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2014-09-06,2014-09-10,before,613,2014-08-30
+all,long_breaks,holiday-2014-10-03,개천절,2014-10-03,2014-10-05,before,617,2014-09-27
+all,long_breaks,holiday-2015-02-18,설날 / 설날 다음날 / 설날 전날,2015-02-18,2015-02-22,before,637,2015-02-14
+all,long_breaks,holiday-2015-05-23,석가탄신일,2015-05-23,2015-05-25,before,650,2015-05-16
+all,long_breaks,holiday-2015-08-14,광복절 / 임시공휴일,2015-08-14,2015-08-16,before,662,2015-08-08
+all,long_breaks,holiday-2015-09-26,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2015-09-26,2015-09-29,before,668,2015-09-19
+all,long_breaks,holiday-2015-10-09,한글날,2015-10-09,2015-10-11,before,670,2015-10-03
+all,long_breaks,holiday-2015-12-25,기독탄신일,2015-12-25,2015-12-27,before,681,2015-12-19
+all,long_breaks,holiday-2016-01-01,신정연휴,2016-01-01,2016-01-03,before,682,2015-12-26
+all,long_breaks,holiday-2016-02-06,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2016-02-06,2016-02-10,before,687,2016-01-30
+all,long_breaks,holiday-2016-05-05,어린이날 / 임시공휴일,2016-05-05,2016-05-08,before,700,2016-04-30
+all,long_breaks,holiday-2016-06-04,현충일,2016-06-04,2016-06-06,before,704,2016-05-28
+all,long_breaks,holiday-2016-08-13,광복절,2016-08-13,2016-08-15,before,714,2016-08-06
+all,long_breaks,holiday-2016-09-14,추석 / 추석 다음날 / 추석 전날,2016-09-14,2016-09-18,before,719,2016-09-10
+all,long_breaks,holiday-2016-10-01,개천절,2016-10-01,2016-10-03,before,721,2016-09-24
+all,long_breaks,holiday-2017-01-27,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2017-01-27,2017-01-30,before,738,2017-01-21
+all,long_breaks,holiday-2017-05-05,어린이날,2017-05-05,2017-05-07,before,752,2017-04-29
+all,long_breaks,holiday-2017-09-30,개천절 / 임시공휴일 / 추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날 / 한글날,2017-09-30,2017-10-09,before,773,2017-09-23
+all,long_breaks,holiday-2017-12-23,기독탄신일,2017-12-23,2017-12-25,before,785,2017-12-16
+all,long_breaks,holiday-2017-12-30,신정연휴,2017-12-30,2018-01-01,before,786,2017-12-23
+all,long_breaks,holiday-2018-02-15,설날 / 설날 다음날 / 설날 전날,2018-02-15,2018-02-18,before,793,2018-02-10
+all,long_breaks,holiday-2018-05-05,어린이날 / 어린이날 대체 휴일,2018-05-05,2018-05-07,before,804,2018-04-28
+all,long_breaks,holiday-2018-09-22,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2018-09-22,2018-09-26,before,824,2018-09-15
+all,long_breaks,holiday-2019-02-02,설날 / 설날 다음날 / 설날 전날,2019-02-02,2019-02-06,before,843,2019-01-26
+all,long_breaks,holiday-2019-03-01,삼일절,2019-03-01,2019-03-03,before,847,2019-02-23
+all,long_breaks,holiday-2019-05-04,어린이날 / 어린이날 대체 휴일,2019-05-04,2019-05-06,before,856,2019-04-27
+all,long_breaks,holiday-2019-09-12,추석 / 추석 다음날 / 추석 전날,2019-09-12,2019-09-15,before,875,2019-09-07
+all,long_breaks,holiday-2020-01-24,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2020-01-24,2020-01-27,before,894,2020-01-18
+all,long_breaks,holiday-2020-08-15,광복절 / 임시공휴일,2020-08-15,2020-08-17,before,923,2020-08-08
+all,long_breaks,holiday-2020-09-30,개천절 / 추석 / 추석 다음날 / 추석 전날,2020-09-30,2020-10-04,before,930,2020-09-26
+all,long_breaks,holiday-2020-10-09,한글날,2020-10-09,2020-10-11,before,931,2020-10-03
+all,long_breaks,holiday-2020-12-25,기독탄신일,2020-12-25,2020-12-27,before,942,2020-12-19
+all,long_breaks,holiday-2021-01-01,신정연휴,2021-01-01,2021-01-03,before,943,2020-12-26
+all,long_breaks,holiday-2021-02-11,설날 / 설날 다음날 / 설날 전날,2021-02-11,2021-02-14,before,949,2021-02-06
+all,long_breaks,holiday-2021-02-27,삼일절,2021-02-27,2021-03-01,before,951,2021-02-20
+all,long_breaks,holiday-2021-08-14,광복절 / 광복절 대체 휴일,2021-08-14,2021-08-16,before,975,2021-08-07
+all,long_breaks,holiday-2021-09-18,추석 / 추석 다음날 / 추석 전날,2021-09-18,2021-09-22,before,980,2021-09-11
+all,long_breaks,holiday-2021-10-02,개천절 / 개천절 대체 휴일,2021-10-02,2021-10-04,before,982,2021-09-25
+all,long_breaks,holiday-2021-10-09,한글날 / 한글날 대체 휴일,2021-10-09,2021-10-11,before,983,2021-10-02
+all,long_breaks,holiday-2022-01-29,설날 / 설날 다음날 / 설날 전날,2022-01-29,2022-02-02,before,999,2022-01-22
+all,long_breaks,holiday-2022-06-04,현충일,2022-06-04,2022-06-06,before,1017,2022-05-28
+all,long_breaks,holiday-2022-08-13,광복절,2022-08-13,2022-08-15,before,1027,2022-08-06
+all,long_breaks,holiday-2022-09-09,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2022-09-09,2022-09-12,before,1031,2022-09-03
+all,long_breaks,holiday-2022-10-01,개천절,2022-10-01,2022-10-03,before,1034,2022-09-24
+all,long_breaks,holiday-2022-10-08,한글날 / 한글날 대체 휴일,2022-10-08,2022-10-10,before,1035,2022-10-01
+all,long_breaks,holiday-2023-01-21,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2023-01-21,2023-01-24,before,1050,2023-01-14
+all,long_breaks,holiday-2023-05-05,어린이날,2023-05-05,2023-05-07,before,1065,2023-04-29
+all,long_breaks,holiday-2023-05-27,부처님오신날 / 부처님오신날 대체 휴일,2023-05-27,2023-05-29,before,1068,2023-05-20
+all,long_breaks,holiday-2023-09-28,개천절 / 임시공휴일 / 추석 / 추석 다음날 / 추석 전날,2023-09-28,2023-10-03,before,1086,2023-09-23
+all,long_breaks,holiday-2023-10-07,한글날,2023-10-07,2023-10-09,before,1087,2023-09-30
+all,long_breaks,holiday-2023-12-23,기독탄신일,2023-12-23,2023-12-25,before,1098,2023-12-16
+all,long_breaks,holiday-2023-12-30,신정연휴,2023-12-30,2024-01-01,before,1099,2023-12-23
+all,long_breaks,holiday-2024-02-09,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2024-02-09,2024-02-12,before,1105,2024-02-03
+all,long_breaks,holiday-2024-03-01,삼일절,2024-03-01,2024-03-03,before,1108,2024-02-24
+all,long_breaks,holiday-2024-05-04,어린이날 / 어린이날 대체 휴일,2024-05-04,2024-05-06,before,1117,2024-04-27
+all,long_breaks,holiday-2024-09-14,추석 / 추석 다음날 / 추석 전날,2024-09-14,2024-09-18,before,1136,2024-09-07
+all,long_breaks,holiday-2025-01-25,설날 / 설날 다음날 / 설날 전날 / 임시공휴일,2025-01-25,2025-01-30,before,1155,2025-01-18
+all,long_breaks,holiday-2025-03-01,삼일절 / 삼일절 대체 휴일,2025-03-01,2025-03-03,before,1160,2025-02-22
+all,long_breaks,holiday-2025-05-03,부처님오신날 / 부처님오신날 대체 휴일 / 어린이날 / 어린이날 대체 휴일,2025-05-03,2025-05-06,before,1169,2025-04-26
+all,long_breaks,holiday-2025-06-06,현충일,2025-06-06,2025-06-08,before,1174,2025-05-31
+all,long_breaks,holiday-2025-08-15,광복절,2025-08-15,2025-08-17,before,1184,2025-08-09
+all,long_breaks,holiday-2025-10-03,개천절 / 추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날 / 한글날,2025-10-03,2025-10-09,before,1191,2025-09-27
+all,long_breaks,holiday-2026-02-14,설날 / 설날 다음날 / 설날 전날,2026-02-14,2026-02-18,before,1210,2026-02-07
+all,long_breaks,holiday-2026-02-28,삼일절 / 삼일절 대체 휴일,2026-02-28,2026-03-02,before,1212,2026-02-21
+all,long_breaks,holiday-2026-05-01,노동절,2026-05-01,2026-05-03,before,1221,2026-04-25
+all,long_breaks,holiday-2026-05-23,부처님오신날 / 부처님오신날 대체 휴일,2026-05-23,2026-05-25,before,1224,2026-05-16
+all,long_breaks,holiday-2026-07-17,제헌절,2026-07-17,2026-07-19,before,1232,2026-07-11
+all,long_breaks,holiday-2026-08-15,광복절 / 광복절 대체 휴일,2026-08-15,2026-08-17,before,1236,2026-08-08
+all,long_breaks,holiday-2026-09-24,추석 / 추석 다음날 / 추석 전날,2026-09-24,2026-09-27,before,1242,2026-09-19
+all,long_breaks,holiday-2026-10-03,개천절 / 개천절 대체 휴일,2026-10-03,2026-10-05,before,1243,2026-09-26
+all,long_breaks,holiday-2026-10-09,한글날,2026-10-09,2026-10-11,before,1244,2026-10-03
+all,long_breaks,holiday-2003-01-31,설날 / 설날 다음날 / 설날 전날,2003-01-31,2003-02-02,during,9,2003-02-01
+all,long_breaks,holiday-2003-05-03,어린이날,2003-05-03,2003-05-05,during,22,2003-05-03
+all,long_breaks,holiday-2003-06-06,현충일,2003-06-06,2003-06-08,during,27,2003-06-07
+all,long_breaks,holiday-2003-08-15,광복절,2003-08-15,2003-08-17,during,37,2003-08-16
+all,long_breaks,holiday-2003-09-10,추석 / 추석 다음날 / 추석 전날,2003-09-10,2003-09-14,during,41,2003-09-13
+all,long_breaks,holiday-2003-10-03,개천절,2003-10-03,2003-10-05,during,44,2003-10-04
+all,long_breaks,holiday-2004-01-21,설날 / 설날 다음날 / 설날 전날,2004-01-21,2004-01-25,during,60,2004-01-24
+all,long_breaks,holiday-2004-02-28,삼일절,2004-02-28,2004-03-01,during,65,2004-02-28
+all,long_breaks,holiday-2004-04-03,식목일,2004-04-03,2004-04-05,during,70,2004-04-03
+all,long_breaks,holiday-2004-09-25,추석 / 추석 다음날 / 추석 전날,2004-09-25,2004-09-29,during,95,2004-09-25
+all,long_breaks,holiday-2005-06-04,현충일,2005-06-04,2005-06-06,during,131,2005-06-04
+all,long_breaks,holiday-2005-08-13,광복절,2005-08-13,2005-08-15,during,141,2005-08-13
+all,long_breaks,holiday-2005-09-17,추석 / 추석 다음날 / 추석 전날,2005-09-17,2005-09-19,during,146,2005-09-17
+all,long_breaks,holiday-2005-10-01,개천절,2005-10-01,2005-10-03,during,148,2005-10-01
+all,long_breaks,holiday-2006-01-28,설날 / 설날 다음날 / 설날 전날,2006-01-28,2006-01-30,during,165,2006-01-28
+all,long_breaks,holiday-2006-05-05,석가탄신일 / 어린이날,2006-05-05,2006-05-07,during,179,2006-05-06
+all,long_breaks,holiday-2006-07-15,제헌절,2006-07-15,2006-07-17,during,189,2006-07-15
+all,long_breaks,holiday-2006-10-05,추석 / 추석 다음날 / 추석 전날,2006-10-05,2006-10-08,during,201,2006-10-07
+all,long_breaks,holiday-2006-12-23,기독탄신일,2006-12-23,2006-12-25,during,212,2006-12-23
+all,long_breaks,holiday-2006-12-30,신정연휴,2006-12-30,2007-01-01,during,213,2006-12-30
+all,long_breaks,holiday-2007-02-17,설날 / 설날 다음날 / 설날 전날,2007-02-17,2007-02-19,during,220,2007-02-17
+all,long_breaks,holiday-2007-09-22,추석 / 추석 다음날 / 추석 전날,2007-09-22,2007-09-26,during,251,2007-09-22
+all,long_breaks,holiday-2008-02-06,설날 / 설날 다음날 / 설날 전날,2008-02-06,2008-02-10,during,271,2008-02-09
+all,long_breaks,holiday-2008-05-03,어린이날,2008-05-03,2008-05-05,during,283,2008-05-03
+all,long_breaks,holiday-2008-05-10,석가탄신일,2008-05-10,2008-05-12,during,284,2008-05-10
+all,long_breaks,holiday-2008-06-06,현충일,2008-06-06,2008-06-08,during,288,2008-06-07
+all,long_breaks,holiday-2008-08-15,광복절,2008-08-15,2008-08-17,during,298,2008-08-16
+all,long_breaks,holiday-2008-09-13,추석 / 추석 다음날 / 추석 전날,2008-09-13,2008-09-15,during,302,2008-09-13
+all,long_breaks,holiday-2008-10-03,개천절,2008-10-03,2008-10-05,during,305,2008-10-04
+all,long_breaks,holiday-2009-01-24,설날 / 설날 다음날 / 설날 전날,2009-01-24,2009-01-27,during,321,2009-01-24
+all,long_breaks,holiday-2009-10-02,개천절 / 추석 / 추석 다음날 / 추석 전날,2009-10-02,2009-10-04,during,357,2009-10-03
+all,long_breaks,holiday-2009-12-25,기독탄신일,2009-12-25,2009-12-27,during,369,2009-12-26
+all,long_breaks,holiday-2010-01-01,신정연휴,2010-01-01,2010-01-03,during,370,2010-01-02
+all,long_breaks,holiday-2010-02-13,설날 / 설날 다음날 / 설날 전날,2010-02-13,2010-02-15,during,376,2010-02-13
+all,long_breaks,holiday-2010-02-27,삼일절,2010-02-27,2010-03-01,during,378,2010-02-27
+all,long_breaks,holiday-2010-05-21,석가탄신일,2010-05-21,2010-05-23,during,390,2010-05-22
+all,long_breaks,holiday-2011-02-02,설날 / 설날 다음날 / 설날 전날,2011-02-02,2011-02-06,during,427,2011-02-05
+all,long_breaks,holiday-2011-06-04,현충일,2011-06-04,2011-06-06,during,444,2011-06-04
+all,long_breaks,holiday-2011-08-13,광복절,2011-08-13,2011-08-15,during,454,2011-08-13
+all,long_breaks,holiday-2011-09-10,추석 / 추석 다음날 / 추석 전날,2011-09-10,2011-09-13,during,458,2011-09-10
+all,long_breaks,holiday-2011-10-01,개천절,2011-10-01,2011-10-03,during,461,2011-10-01
+all,long_breaks,holiday-2012-01-21,설날 / 설날 다음날 / 설날 전날,2012-01-21,2012-01-24,during,477,2012-01-21
+all,long_breaks,holiday-2012-05-26,석가탄신일,2012-05-26,2012-05-28,during,495,2012-05-26
+all,long_breaks,holiday-2012-09-29,추석 / 추석 다음날 / 추석 전날,2012-09-29,2012-10-01,during,513,2012-09-29
+all,long_breaks,holiday-2013-02-09,설날 / 설날 다음날 / 설날 전날,2013-02-09,2013-02-11,during,532,2013-02-09
+all,long_breaks,holiday-2013-03-01,삼일절,2013-03-01,2013-03-03,during,535,2013-03-02
+all,long_breaks,holiday-2013-05-17,석가탄신일,2013-05-17,2013-05-19,during,546,2013-05-18
+all,long_breaks,holiday-2013-09-18,추석 / 추석 다음날 / 추석 전날,2013-09-18,2013-09-22,during,564,2013-09-21
+all,long_breaks,holiday-2014-01-30,설날 / 설날 다음날 / 설날 전날,2014-01-30,2014-02-02,during,583,2014-02-01
+all,long_breaks,holiday-2014-05-03,석가탄신일 / 어린이날,2014-05-03,2014-05-06,during,596,2014-05-03
+all,long_breaks,holiday-2014-06-06,현충일,2014-06-06,2014-06-08,during,601,2014-06-07
+all,long_breaks,holiday-2014-08-15,광복절,2014-08-15,2014-08-17,during,611,2014-08-16
+all,long_breaks,holiday-2014-09-06,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2014-09-06,2014-09-10,during,614,2014-09-06
+all,long_breaks,holiday-2014-10-03,개천절,2014-10-03,2014-10-05,during,618,2014-10-04
+all,long_breaks,holiday-2015-02-18,설날 / 설날 다음날 / 설날 전날,2015-02-18,2015-02-22,during,638,2015-02-21
+all,long_breaks,holiday-2015-05-23,석가탄신일,2015-05-23,2015-05-25,during,651,2015-05-23
+all,long_breaks,holiday-2015-08-14,광복절 / 임시공휴일,2015-08-14,2015-08-16,during,663,2015-08-15
+all,long_breaks,holiday-2015-09-26,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2015-09-26,2015-09-29,during,669,2015-09-26
+all,long_breaks,holiday-2015-10-09,한글날,2015-10-09,2015-10-11,during,671,2015-10-10
+all,long_breaks,holiday-2015-12-25,기독탄신일,2015-12-25,2015-12-27,during,682,2015-12-26
+all,long_breaks,holiday-2016-01-01,신정연휴,2016-01-01,2016-01-03,during,683,2016-01-02
+all,long_breaks,holiday-2016-02-06,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2016-02-06,2016-02-10,during,688,2016-02-06
+all,long_breaks,holiday-2016-05-05,어린이날 / 임시공휴일,2016-05-05,2016-05-08,during,701,2016-05-07
+all,long_breaks,holiday-2016-06-04,현충일,2016-06-04,2016-06-06,during,705,2016-06-04
+all,long_breaks,holiday-2016-08-13,광복절,2016-08-13,2016-08-15,during,715,2016-08-13
+all,long_breaks,holiday-2016-09-14,추석 / 추석 다음날 / 추석 전날,2016-09-14,2016-09-18,during,720,2016-09-17
+all,long_breaks,holiday-2016-10-01,개천절,2016-10-01,2016-10-03,during,722,2016-10-01
+all,long_breaks,holiday-2017-01-27,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2017-01-27,2017-01-30,during,739,2017-01-28
+all,long_breaks,holiday-2017-05-05,어린이날,2017-05-05,2017-05-07,during,753,2017-05-06
+all,long_breaks,holiday-2017-09-30,개천절 / 임시공휴일 / 추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날 / 한글날,2017-09-30,2017-10-09,during,774,2017-09-30
+all,long_breaks,holiday-2017-09-30,개천절 / 임시공휴일 / 추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날 / 한글날,2017-09-30,2017-10-09,during,775,2017-10-07
+all,long_breaks,holiday-2017-12-23,기독탄신일,2017-12-23,2017-12-25,during,786,2017-12-23
+all,long_breaks,holiday-2017-12-30,신정연휴,2017-12-30,2018-01-01,during,787,2017-12-30
+all,long_breaks,holiday-2018-02-15,설날 / 설날 다음날 / 설날 전날,2018-02-15,2018-02-18,during,794,2018-02-17
+all,long_breaks,holiday-2018-05-05,어린이날 / 어린이날 대체 휴일,2018-05-05,2018-05-07,during,805,2018-05-05
+all,long_breaks,holiday-2018-09-22,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2018-09-22,2018-09-26,during,825,2018-09-22
+all,long_breaks,holiday-2019-02-02,설날 / 설날 다음날 / 설날 전날,2019-02-02,2019-02-06,during,844,2019-02-02
+all,long_breaks,holiday-2019-03-01,삼일절,2019-03-01,2019-03-03,during,848,2019-03-02
+all,long_breaks,holiday-2019-05-04,어린이날 / 어린이날 대체 휴일,2019-05-04,2019-05-06,during,857,2019-05-04
+all,long_breaks,holiday-2019-09-12,추석 / 추석 다음날 / 추석 전날,2019-09-12,2019-09-15,during,876,2019-09-14
+all,long_breaks,holiday-2020-01-24,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2020-01-24,2020-01-27,during,895,2020-01-25
+all,long_breaks,holiday-2020-08-15,광복절 / 임시공휴일,2020-08-15,2020-08-17,during,924,2020-08-15
+all,long_breaks,holiday-2020-09-30,개천절 / 추석 / 추석 다음날 / 추석 전날,2020-09-30,2020-10-04,during,931,2020-10-03
+all,long_breaks,holiday-2020-10-09,한글날,2020-10-09,2020-10-11,during,932,2020-10-10
+all,long_breaks,holiday-2020-12-25,기독탄신일,2020-12-25,2020-12-27,during,943,2020-12-26
+all,long_breaks,holiday-2021-01-01,신정연휴,2021-01-01,2021-01-03,during,944,2021-01-02
+all,long_breaks,holiday-2021-02-11,설날 / 설날 다음날 / 설날 전날,2021-02-11,2021-02-14,during,950,2021-02-13
+all,long_breaks,holiday-2021-02-27,삼일절,2021-02-27,2021-03-01,during,952,2021-02-27
+all,long_breaks,holiday-2021-08-14,광복절 / 광복절 대체 휴일,2021-08-14,2021-08-16,during,976,2021-08-14
+all,long_breaks,holiday-2021-09-18,추석 / 추석 다음날 / 추석 전날,2021-09-18,2021-09-22,during,981,2021-09-18
+all,long_breaks,holiday-2021-10-02,개천절 / 개천절 대체 휴일,2021-10-02,2021-10-04,during,983,2021-10-02
+all,long_breaks,holiday-2021-10-09,한글날 / 한글날 대체 휴일,2021-10-09,2021-10-11,during,984,2021-10-09
+all,long_breaks,holiday-2022-01-29,설날 / 설날 다음날 / 설날 전날,2022-01-29,2022-02-02,during,1000,2022-01-29
+all,long_breaks,holiday-2022-06-04,현충일,2022-06-04,2022-06-06,during,1018,2022-06-04
+all,long_breaks,holiday-2022-08-13,광복절,2022-08-13,2022-08-15,during,1028,2022-08-13
+all,long_breaks,holiday-2022-09-09,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2022-09-09,2022-09-12,during,1032,2022-09-10
+all,long_breaks,holiday-2022-10-01,개천절,2022-10-01,2022-10-03,during,1035,2022-10-01
+all,long_breaks,holiday-2022-10-08,한글날 / 한글날 대체 휴일,2022-10-08,2022-10-10,during,1036,2022-10-08
+all,long_breaks,holiday-2023-01-21,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2023-01-21,2023-01-24,during,1051,2023-01-21
+all,long_breaks,holiday-2023-05-05,어린이날,2023-05-05,2023-05-07,during,1066,2023-05-06
+all,long_breaks,holiday-2023-05-27,부처님오신날 / 부처님오신날 대체 휴일,2023-05-27,2023-05-29,during,1069,2023-05-27
+all,long_breaks,holiday-2023-09-28,개천절 / 임시공휴일 / 추석 / 추석 다음날 / 추석 전날,2023-09-28,2023-10-03,during,1087,2023-09-30
+all,long_breaks,holiday-2023-10-07,한글날,2023-10-07,2023-10-09,during,1088,2023-10-07
+all,long_breaks,holiday-2023-12-23,기독탄신일,2023-12-23,2023-12-25,during,1099,2023-12-23
+all,long_breaks,holiday-2023-12-30,신정연휴,2023-12-30,2024-01-01,during,1100,2023-12-30
+all,long_breaks,holiday-2024-02-09,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2024-02-09,2024-02-12,during,1106,2024-02-10
+all,long_breaks,holiday-2024-03-01,삼일절,2024-03-01,2024-03-03,during,1109,2024-03-02
+all,long_breaks,holiday-2024-05-04,어린이날 / 어린이날 대체 휴일,2024-05-04,2024-05-06,during,1118,2024-05-04
+all,long_breaks,holiday-2024-09-14,추석 / 추석 다음날 / 추석 전날,2024-09-14,2024-09-18,during,1137,2024-09-14
+all,long_breaks,holiday-2025-01-25,설날 / 설날 다음날 / 설날 전날 / 임시공휴일,2025-01-25,2025-01-30,during,1156,2025-01-25
+all,long_breaks,holiday-2025-03-01,삼일절 / 삼일절 대체 휴일,2025-03-01,2025-03-03,during,1161,2025-03-01
+all,long_breaks,holiday-2025-05-03,부처님오신날 / 부처님오신날 대체 휴일 / 어린이날 / 어린이날 대체 휴일,2025-05-03,2025-05-06,during,1170,2025-05-03
+all,long_breaks,holiday-2025-06-06,현충일,2025-06-06,2025-06-08,during,1175,2025-06-07
+all,long_breaks,holiday-2025-08-15,광복절,2025-08-15,2025-08-17,during,1185,2025-08-16
+all,long_breaks,holiday-2025-10-03,개천절 / 추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날 / 한글날,2025-10-03,2025-10-09,during,1192,2025-10-04
+all,long_breaks,holiday-2026-02-14,설날 / 설날 다음날 / 설날 전날,2026-02-14,2026-02-18,during,1211,2026-02-14
+all,long_breaks,holiday-2026-02-28,삼일절 / 삼일절 대체 휴일,2026-02-28,2026-03-02,during,1213,2026-02-28
+all,long_breaks,holiday-2026-05-01,노동절,2026-05-01,2026-05-03,during,1222,2026-05-02
+all,long_breaks,holiday-2026-05-23,부처님오신날 / 부처님오신날 대체 휴일,2026-05-23,2026-05-25,during,1225,2026-05-23
+all,long_breaks,holiday-2026-07-17,제헌절,2026-07-17,2026-07-19,during,1233,2026-07-18
+all,long_breaks,holiday-2026-08-15,광복절 / 광복절 대체 휴일,2026-08-15,2026-08-17,during,1237,2026-08-15
+all,long_breaks,holiday-2026-09-24,추석 / 추석 다음날 / 추석 전날,2026-09-24,2026-09-27,during,1243,2026-09-26
+all,long_breaks,holiday-2026-10-03,개천절 / 개천절 대체 휴일,2026-10-03,2026-10-05,during,1244,2026-10-03
+all,long_breaks,holiday-2026-10-09,한글날,2026-10-09,2026-10-11,during,1245,2026-10-10
+all,long_breaks,holiday-2003-01-31,설날 / 설날 다음날 / 설날 전날,2003-01-31,2003-02-02,after,10,2003-02-08
+all,long_breaks,holiday-2003-05-03,어린이날,2003-05-03,2003-05-05,after,23,2003-05-10
+all,long_breaks,holiday-2003-06-06,현충일,2003-06-06,2003-06-08,after,28,2003-06-14
+all,long_breaks,holiday-2003-08-15,광복절,2003-08-15,2003-08-17,after,38,2003-08-23
+all,long_breaks,holiday-2003-09-10,추석 / 추석 다음날 / 추석 전날,2003-09-10,2003-09-14,after,42,2003-09-20
+all,long_breaks,holiday-2003-10-03,개천절,2003-10-03,2003-10-05,after,45,2003-10-11
+all,long_breaks,holiday-2004-01-21,설날 / 설날 다음날 / 설날 전날,2004-01-21,2004-01-25,after,61,2004-01-31
+all,long_breaks,holiday-2004-02-28,삼일절,2004-02-28,2004-03-01,after,66,2004-03-06
+all,long_breaks,holiday-2004-04-03,식목일,2004-04-03,2004-04-05,after,71,2004-04-10
+all,long_breaks,holiday-2004-09-25,추석 / 추석 다음날 / 추석 전날,2004-09-25,2004-09-29,after,96,2004-10-02
+all,long_breaks,holiday-2005-02-08,설날 / 설날 다음날 / 설날 전날,2005-02-08,2005-02-10,after,115,2005-02-12
+all,long_breaks,holiday-2005-06-04,현충일,2005-06-04,2005-06-06,after,132,2005-06-11
+all,long_breaks,holiday-2005-08-13,광복절,2005-08-13,2005-08-15,after,142,2005-08-20
+all,long_breaks,holiday-2005-09-17,추석 / 추석 다음날 / 추석 전날,2005-09-17,2005-09-19,after,147,2005-09-24
+all,long_breaks,holiday-2005-10-01,개천절,2005-10-01,2005-10-03,after,149,2005-10-08
+all,long_breaks,holiday-2006-01-28,설날 / 설날 다음날 / 설날 전날,2006-01-28,2006-01-30,after,166,2006-02-04
+all,long_breaks,holiday-2006-05-05,석가탄신일 / 어린이날,2006-05-05,2006-05-07,after,180,2006-05-13
+all,long_breaks,holiday-2006-07-15,제헌절,2006-07-15,2006-07-17,after,190,2006-07-22
+all,long_breaks,holiday-2006-10-05,추석 / 추석 다음날 / 추석 전날,2006-10-05,2006-10-08,after,202,2006-10-14
+all,long_breaks,holiday-2006-12-23,기독탄신일,2006-12-23,2006-12-25,after,213,2006-12-30
+all,long_breaks,holiday-2006-12-30,신정연휴,2006-12-30,2007-01-01,after,214,2007-01-06
+all,long_breaks,holiday-2007-02-17,설날 / 설날 다음날 / 설날 전날,2007-02-17,2007-02-19,after,221,2007-02-24
+all,long_breaks,holiday-2007-09-22,추석 / 추석 다음날 / 추석 전날,2007-09-22,2007-09-26,after,252,2007-09-29
+all,long_breaks,holiday-2008-02-06,설날 / 설날 다음날 / 설날 전날,2008-02-06,2008-02-10,after,272,2008-02-16
+all,long_breaks,holiday-2008-05-03,어린이날,2008-05-03,2008-05-05,after,284,2008-05-10
+all,long_breaks,holiday-2008-05-10,석가탄신일,2008-05-10,2008-05-12,after,285,2008-05-17
+all,long_breaks,holiday-2008-06-06,현충일,2008-06-06,2008-06-08,after,289,2008-06-14
+all,long_breaks,holiday-2008-08-15,광복절,2008-08-15,2008-08-17,after,299,2008-08-23
+all,long_breaks,holiday-2008-09-13,추석 / 추석 다음날 / 추석 전날,2008-09-13,2008-09-15,after,303,2008-09-20
+all,long_breaks,holiday-2008-10-03,개천절,2008-10-03,2008-10-05,after,306,2008-10-11
+all,long_breaks,holiday-2009-01-24,설날 / 설날 다음날 / 설날 전날,2009-01-24,2009-01-27,after,322,2009-01-31
+all,long_breaks,holiday-2009-10-02,개천절 / 추석 / 추석 다음날 / 추석 전날,2009-10-02,2009-10-04,after,358,2009-10-10
+all,long_breaks,holiday-2009-12-25,기독탄신일,2009-12-25,2009-12-27,after,370,2010-01-02
+all,long_breaks,holiday-2010-01-01,신정연휴,2010-01-01,2010-01-03,after,371,2010-01-09
+all,long_breaks,holiday-2010-02-13,설날 / 설날 다음날 / 설날 전날,2010-02-13,2010-02-15,after,377,2010-02-20
+all,long_breaks,holiday-2010-02-27,삼일절,2010-02-27,2010-03-01,after,379,2010-03-06
+all,long_breaks,holiday-2010-05-21,석가탄신일,2010-05-21,2010-05-23,after,391,2010-05-29
+all,long_breaks,holiday-2010-09-21,추석 / 추석 다음날 / 추석 전날,2010-09-21,2010-09-23,after,408,2010-09-25
+all,long_breaks,holiday-2011-02-02,설날 / 설날 다음날 / 설날 전날,2011-02-02,2011-02-06,after,428,2011-02-12
+all,long_breaks,holiday-2011-06-04,현충일,2011-06-04,2011-06-06,after,445,2011-06-11
+all,long_breaks,holiday-2011-08-13,광복절,2011-08-13,2011-08-15,after,455,2011-08-20
+all,long_breaks,holiday-2011-09-10,추석 / 추석 다음날 / 추석 전날,2011-09-10,2011-09-13,after,459,2011-09-17
+all,long_breaks,holiday-2011-10-01,개천절,2011-10-01,2011-10-03,after,462,2011-10-08
+all,long_breaks,holiday-2012-01-21,설날 / 설날 다음날 / 설날 전날,2012-01-21,2012-01-24,after,478,2012-01-28
+all,long_breaks,holiday-2012-05-26,석가탄신일,2012-05-26,2012-05-28,after,496,2012-06-02
+all,long_breaks,holiday-2012-09-29,추석 / 추석 다음날 / 추석 전날,2012-09-29,2012-10-01,after,514,2012-10-06
+all,long_breaks,holiday-2013-02-09,설날 / 설날 다음날 / 설날 전날,2013-02-09,2013-02-11,after,533,2013-02-16
+all,long_breaks,holiday-2013-03-01,삼일절,2013-03-01,2013-03-03,after,536,2013-03-09
+all,long_breaks,holiday-2013-05-17,석가탄신일,2013-05-17,2013-05-19,after,547,2013-05-25
+all,long_breaks,holiday-2013-09-18,추석 / 추석 다음날 / 추석 전날,2013-09-18,2013-09-22,after,565,2013-09-28
+all,long_breaks,holiday-2014-01-30,설날 / 설날 다음날 / 설날 전날,2014-01-30,2014-02-02,after,584,2014-02-08
+all,long_breaks,holiday-2014-05-03,석가탄신일 / 어린이날,2014-05-03,2014-05-06,after,597,2014-05-10
+all,long_breaks,holiday-2014-06-06,현충일,2014-06-06,2014-06-08,after,602,2014-06-14
+all,long_breaks,holiday-2014-08-15,광복절,2014-08-15,2014-08-17,after,612,2014-08-23
+all,long_breaks,holiday-2014-09-06,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2014-09-06,2014-09-10,after,615,2014-09-13
+all,long_breaks,holiday-2014-10-03,개천절,2014-10-03,2014-10-05,after,619,2014-10-11
+all,long_breaks,holiday-2015-02-18,설날 / 설날 다음날 / 설날 전날,2015-02-18,2015-02-22,after,639,2015-02-28
+all,long_breaks,holiday-2015-05-23,석가탄신일,2015-05-23,2015-05-25,after,652,2015-05-30
+all,long_breaks,holiday-2015-08-14,광복절 / 임시공휴일,2015-08-14,2015-08-16,after,664,2015-08-22
+all,long_breaks,holiday-2015-09-26,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2015-09-26,2015-09-29,after,670,2015-10-03
+all,long_breaks,holiday-2015-10-09,한글날,2015-10-09,2015-10-11,after,672,2015-10-17
+all,long_breaks,holiday-2015-12-25,기독탄신일,2015-12-25,2015-12-27,after,683,2016-01-02
+all,long_breaks,holiday-2016-01-01,신정연휴,2016-01-01,2016-01-03,after,684,2016-01-09
+all,long_breaks,holiday-2016-02-06,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2016-02-06,2016-02-10,after,689,2016-02-13
+all,long_breaks,holiday-2016-05-05,어린이날 / 임시공휴일,2016-05-05,2016-05-08,after,702,2016-05-14
+all,long_breaks,holiday-2016-06-04,현충일,2016-06-04,2016-06-06,after,706,2016-06-11
+all,long_breaks,holiday-2016-08-13,광복절,2016-08-13,2016-08-15,after,716,2016-08-20
+all,long_breaks,holiday-2016-09-14,추석 / 추석 다음날 / 추석 전날,2016-09-14,2016-09-18,after,721,2016-09-24
+all,long_breaks,holiday-2016-10-01,개천절,2016-10-01,2016-10-03,after,723,2016-10-08
+all,long_breaks,holiday-2017-01-27,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2017-01-27,2017-01-30,after,740,2017-02-04
+all,long_breaks,holiday-2017-05-05,어린이날,2017-05-05,2017-05-07,after,754,2017-05-13
+all,long_breaks,holiday-2017-09-30,개천절 / 임시공휴일 / 추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날 / 한글날,2017-09-30,2017-10-09,after,776,2017-10-14
+all,long_breaks,holiday-2017-12-23,기독탄신일,2017-12-23,2017-12-25,after,787,2017-12-30
+all,long_breaks,holiday-2017-12-30,신정연휴,2017-12-30,2018-01-01,after,788,2018-01-06
+all,long_breaks,holiday-2018-02-15,설날 / 설날 다음날 / 설날 전날,2018-02-15,2018-02-18,after,795,2018-02-24
+all,long_breaks,holiday-2018-05-05,어린이날 / 어린이날 대체 휴일,2018-05-05,2018-05-07,after,806,2018-05-12
+all,long_breaks,holiday-2018-09-22,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2018-09-22,2018-09-26,after,826,2018-09-29
+all,long_breaks,holiday-2019-02-02,설날 / 설날 다음날 / 설날 전날,2019-02-02,2019-02-06,after,845,2019-02-09
+all,long_breaks,holiday-2019-03-01,삼일절,2019-03-01,2019-03-03,after,849,2019-03-09
+all,long_breaks,holiday-2019-05-04,어린이날 / 어린이날 대체 휴일,2019-05-04,2019-05-06,after,858,2019-05-11
+all,long_breaks,holiday-2019-09-12,추석 / 추석 다음날 / 추석 전날,2019-09-12,2019-09-15,after,877,2019-09-21
+all,long_breaks,holiday-2020-01-24,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2020-01-24,2020-01-27,after,896,2020-02-01
+all,long_breaks,holiday-2020-08-15,광복절 / 임시공휴일,2020-08-15,2020-08-17,after,925,2020-08-22
+all,long_breaks,holiday-2020-09-30,개천절 / 추석 / 추석 다음날 / 추석 전날,2020-09-30,2020-10-04,after,932,2020-10-10
+all,long_breaks,holiday-2020-10-09,한글날,2020-10-09,2020-10-11,after,933,2020-10-17
+all,long_breaks,holiday-2020-12-25,기독탄신일,2020-12-25,2020-12-27,after,944,2021-01-02
+all,long_breaks,holiday-2021-01-01,신정연휴,2021-01-01,2021-01-03,after,945,2021-01-09
+all,long_breaks,holiday-2021-02-11,설날 / 설날 다음날 / 설날 전날,2021-02-11,2021-02-14,after,951,2021-02-20
+all,long_breaks,holiday-2021-02-27,삼일절,2021-02-27,2021-03-01,after,953,2021-03-06
+all,long_breaks,holiday-2021-08-14,광복절 / 광복절 대체 휴일,2021-08-14,2021-08-16,after,977,2021-08-21
+all,long_breaks,holiday-2021-09-18,추석 / 추석 다음날 / 추석 전날,2021-09-18,2021-09-22,after,982,2021-09-25
+all,long_breaks,holiday-2021-10-02,개천절 / 개천절 대체 휴일,2021-10-02,2021-10-04,after,984,2021-10-09
+all,long_breaks,holiday-2021-10-09,한글날 / 한글날 대체 휴일,2021-10-09,2021-10-11,after,985,2021-10-16
+all,long_breaks,holiday-2022-01-29,설날 / 설날 다음날 / 설날 전날,2022-01-29,2022-02-02,after,1001,2022-02-05
+all,long_breaks,holiday-2022-06-04,현충일,2022-06-04,2022-06-06,after,1019,2022-06-11
+all,long_breaks,holiday-2022-08-13,광복절,2022-08-13,2022-08-15,after,1029,2022-08-20
+all,long_breaks,holiday-2022-09-09,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2022-09-09,2022-09-12,after,1033,2022-09-17
+all,long_breaks,holiday-2022-10-01,개천절,2022-10-01,2022-10-03,after,1036,2022-10-08
+all,long_breaks,holiday-2022-10-08,한글날 / 한글날 대체 휴일,2022-10-08,2022-10-10,after,1037,2022-10-15
+all,long_breaks,holiday-2023-01-21,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2023-01-21,2023-01-24,after,1052,2023-01-28
+all,long_breaks,holiday-2023-05-05,어린이날,2023-05-05,2023-05-07,after,1067,2023-05-13
+all,long_breaks,holiday-2023-05-27,부처님오신날 / 부처님오신날 대체 휴일,2023-05-27,2023-05-29,after,1070,2023-06-03
+all,long_breaks,holiday-2023-09-28,개천절 / 임시공휴일 / 추석 / 추석 다음날 / 추석 전날,2023-09-28,2023-10-03,after,1088,2023-10-07
+all,long_breaks,holiday-2023-10-07,한글날,2023-10-07,2023-10-09,after,1089,2023-10-14
+all,long_breaks,holiday-2023-12-23,기독탄신일,2023-12-23,2023-12-25,after,1100,2023-12-30
+all,long_breaks,holiday-2023-12-30,신정연휴,2023-12-30,2024-01-01,after,1101,2024-01-06
+all,long_breaks,holiday-2024-02-09,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2024-02-09,2024-02-12,after,1107,2024-02-17
+all,long_breaks,holiday-2024-03-01,삼일절,2024-03-01,2024-03-03,after,1110,2024-03-09
+all,long_breaks,holiday-2024-05-04,어린이날 / 어린이날 대체 휴일,2024-05-04,2024-05-06,after,1119,2024-05-11
+all,long_breaks,holiday-2024-09-14,추석 / 추석 다음날 / 추석 전날,2024-09-14,2024-09-18,after,1138,2024-09-21
+all,long_breaks,holiday-2025-01-25,설날 / 설날 다음날 / 설날 전날 / 임시공휴일,2025-01-25,2025-01-30,after,1157,2025-02-01
+all,long_breaks,holiday-2025-03-01,삼일절 / 삼일절 대체 휴일,2025-03-01,2025-03-03,after,1162,2025-03-08
+all,long_breaks,holiday-2025-05-03,부처님오신날 / 부처님오신날 대체 휴일 / 어린이날 / 어린이날 대체 휴일,2025-05-03,2025-05-06,after,1171,2025-05-10
+all,long_breaks,holiday-2025-06-06,현충일,2025-06-06,2025-06-08,after,1176,2025-06-14
+all,long_breaks,holiday-2025-08-15,광복절,2025-08-15,2025-08-17,after,1186,2025-08-23
+all,long_breaks,holiday-2025-10-03,개천절 / 추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날 / 한글날,2025-10-03,2025-10-09,after,1193,2025-10-11
+all,long_breaks,holiday-2026-02-14,설날 / 설날 다음날 / 설날 전날,2026-02-14,2026-02-18,after,1212,2026-02-21
+all,long_breaks,holiday-2026-02-28,삼일절 / 삼일절 대체 휴일,2026-02-28,2026-03-02,after,1214,2026-03-07
+all,long_breaks,holiday-2026-05-01,노동절,2026-05-01,2026-05-03,after,1223,2026-05-09
+all,long_breaks,holiday-2026-05-23,부처님오신날 / 부처님오신날 대체 휴일,2026-05-23,2026-05-25,after,1226,2026-05-30
+all,long_breaks,holiday-2026-07-17,제헌절,2026-07-17,2026-07-19,after,1234,2026-07-25
+all,long_breaks,holiday-2026-08-15,광복절 / 광복절 대체 휴일,2026-08-15,2026-08-17,after,1238,2026-08-22
+all,long_breaks,holiday-2026-09-24,추석 / 추석 다음날 / 추석 전날,2026-09-24,2026-09-27,after,1244,2026-10-03
+all,long_breaks,holiday-2026-10-03,개천절 / 개천절 대체 휴일,2026-10-03,2026-10-05,after,1245,2026-10-10
+all,long_breaks,holiday-2026-10-09,한글날,2026-10-09,2026-10-11,after,1246,2026-10-17
+all,seollal,holiday-2003-01-31,설날 / 설날 다음날 / 설날 전날,2003-01-31,2003-02-02,before,8,2003-01-25
+all,seollal,holiday-2004-01-21,설날 / 설날 다음날 / 설날 전날,2004-01-21,2004-01-25,before,59,2004-01-17
+all,seollal,holiday-2005-02-08,설날 / 설날 다음날 / 설날 전날,2005-02-08,2005-02-10,before,114,2005-02-05
+all,seollal,holiday-2006-01-28,설날 / 설날 다음날 / 설날 전날,2006-01-28,2006-01-30,before,164,2006-01-21
+all,seollal,holiday-2007-02-17,설날 / 설날 다음날 / 설날 전날,2007-02-17,2007-02-19,before,219,2007-02-10
+all,seollal,holiday-2008-02-06,설날 / 설날 다음날 / 설날 전날,2008-02-06,2008-02-10,before,270,2008-02-02
+all,seollal,holiday-2009-01-24,설날 / 설날 다음날 / 설날 전날,2009-01-24,2009-01-27,before,320,2009-01-17
+all,seollal,holiday-2010-02-13,설날 / 설날 다음날 / 설날 전날,2010-02-13,2010-02-15,before,375,2010-02-06
+all,seollal,holiday-2011-02-02,설날 / 설날 다음날 / 설날 전날,2011-02-02,2011-02-06,before,426,2011-01-29
+all,seollal,holiday-2012-01-21,설날 / 설날 다음날 / 설날 전날,2012-01-21,2012-01-24,before,476,2012-01-14
+all,seollal,holiday-2013-02-09,설날 / 설날 다음날 / 설날 전날,2013-02-09,2013-02-11,before,531,2013-02-02
+all,seollal,holiday-2014-01-30,설날 / 설날 다음날 / 설날 전날,2014-01-30,2014-02-02,before,582,2014-01-25
+all,seollal,holiday-2015-02-18,설날 / 설날 다음날 / 설날 전날,2015-02-18,2015-02-22,before,637,2015-02-14
+all,seollal,holiday-2016-02-06,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2016-02-06,2016-02-10,before,687,2016-01-30
+all,seollal,holiday-2017-01-27,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2017-01-27,2017-01-30,before,738,2017-01-21
+all,seollal,holiday-2018-02-15,설날 / 설날 다음날 / 설날 전날,2018-02-15,2018-02-18,before,793,2018-02-10
+all,seollal,holiday-2019-02-02,설날 / 설날 다음날 / 설날 전날,2019-02-02,2019-02-06,before,843,2019-01-26
+all,seollal,holiday-2020-01-24,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2020-01-24,2020-01-27,before,894,2020-01-18
+all,seollal,holiday-2021-02-11,설날 / 설날 다음날 / 설날 전날,2021-02-11,2021-02-14,before,949,2021-02-06
+all,seollal,holiday-2022-01-29,설날 / 설날 다음날 / 설날 전날,2022-01-29,2022-02-02,before,999,2022-01-22
+all,seollal,holiday-2023-01-21,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2023-01-21,2023-01-24,before,1050,2023-01-14
+all,seollal,holiday-2024-02-09,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2024-02-09,2024-02-12,before,1105,2024-02-03
+all,seollal,holiday-2025-01-25,설날 / 설날 다음날 / 설날 전날 / 임시공휴일,2025-01-25,2025-01-30,before,1155,2025-01-18
+all,seollal,holiday-2026-02-14,설날 / 설날 다음날 / 설날 전날,2026-02-14,2026-02-18,before,1210,2026-02-07
+all,seollal,holiday-2003-01-31,설날 / 설날 다음날 / 설날 전날,2003-01-31,2003-02-02,during,9,2003-02-01
+all,seollal,holiday-2004-01-21,설날 / 설날 다음날 / 설날 전날,2004-01-21,2004-01-25,during,60,2004-01-24
+all,seollal,holiday-2006-01-28,설날 / 설날 다음날 / 설날 전날,2006-01-28,2006-01-30,during,165,2006-01-28
+all,seollal,holiday-2007-02-17,설날 / 설날 다음날 / 설날 전날,2007-02-17,2007-02-19,during,220,2007-02-17
+all,seollal,holiday-2008-02-06,설날 / 설날 다음날 / 설날 전날,2008-02-06,2008-02-10,during,271,2008-02-09
+all,seollal,holiday-2009-01-24,설날 / 설날 다음날 / 설날 전날,2009-01-24,2009-01-27,during,321,2009-01-24
+all,seollal,holiday-2010-02-13,설날 / 설날 다음날 / 설날 전날,2010-02-13,2010-02-15,during,376,2010-02-13
+all,seollal,holiday-2011-02-02,설날 / 설날 다음날 / 설날 전날,2011-02-02,2011-02-06,during,427,2011-02-05
+all,seollal,holiday-2012-01-21,설날 / 설날 다음날 / 설날 전날,2012-01-21,2012-01-24,during,477,2012-01-21
+all,seollal,holiday-2013-02-09,설날 / 설날 다음날 / 설날 전날,2013-02-09,2013-02-11,during,532,2013-02-09
+all,seollal,holiday-2014-01-30,설날 / 설날 다음날 / 설날 전날,2014-01-30,2014-02-02,during,583,2014-02-01
+all,seollal,holiday-2015-02-18,설날 / 설날 다음날 / 설날 전날,2015-02-18,2015-02-22,during,638,2015-02-21
+all,seollal,holiday-2016-02-06,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2016-02-06,2016-02-10,during,688,2016-02-06
+all,seollal,holiday-2017-01-27,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2017-01-27,2017-01-30,during,739,2017-01-28
+all,seollal,holiday-2018-02-15,설날 / 설날 다음날 / 설날 전날,2018-02-15,2018-02-18,during,794,2018-02-17
+all,seollal,holiday-2019-02-02,설날 / 설날 다음날 / 설날 전날,2019-02-02,2019-02-06,during,844,2019-02-02
+all,seollal,holiday-2020-01-24,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2020-01-24,2020-01-27,during,895,2020-01-25
+all,seollal,holiday-2021-02-11,설날 / 설날 다음날 / 설날 전날,2021-02-11,2021-02-14,during,950,2021-02-13
+all,seollal,holiday-2022-01-29,설날 / 설날 다음날 / 설날 전날,2022-01-29,2022-02-02,during,1000,2022-01-29
+all,seollal,holiday-2023-01-21,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2023-01-21,2023-01-24,during,1051,2023-01-21
+all,seollal,holiday-2024-02-09,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2024-02-09,2024-02-12,during,1106,2024-02-10
+all,seollal,holiday-2025-01-25,설날 / 설날 다음날 / 설날 전날 / 임시공휴일,2025-01-25,2025-01-30,during,1156,2025-01-25
+all,seollal,holiday-2026-02-14,설날 / 설날 다음날 / 설날 전날,2026-02-14,2026-02-18,during,1211,2026-02-14
+all,seollal,holiday-2003-01-31,설날 / 설날 다음날 / 설날 전날,2003-01-31,2003-02-02,after,10,2003-02-08
+all,seollal,holiday-2004-01-21,설날 / 설날 다음날 / 설날 전날,2004-01-21,2004-01-25,after,61,2004-01-31
+all,seollal,holiday-2005-02-08,설날 / 설날 다음날 / 설날 전날,2005-02-08,2005-02-10,after,115,2005-02-12
+all,seollal,holiday-2006-01-28,설날 / 설날 다음날 / 설날 전날,2006-01-28,2006-01-30,after,166,2006-02-04
+all,seollal,holiday-2007-02-17,설날 / 설날 다음날 / 설날 전날,2007-02-17,2007-02-19,after,221,2007-02-24
+all,seollal,holiday-2008-02-06,설날 / 설날 다음날 / 설날 전날,2008-02-06,2008-02-10,after,272,2008-02-16
+all,seollal,holiday-2009-01-24,설날 / 설날 다음날 / 설날 전날,2009-01-24,2009-01-27,after,322,2009-01-31
+all,seollal,holiday-2010-02-13,설날 / 설날 다음날 / 설날 전날,2010-02-13,2010-02-15,after,377,2010-02-20
+all,seollal,holiday-2011-02-02,설날 / 설날 다음날 / 설날 전날,2011-02-02,2011-02-06,after,428,2011-02-12
+all,seollal,holiday-2012-01-21,설날 / 설날 다음날 / 설날 전날,2012-01-21,2012-01-24,after,478,2012-01-28
+all,seollal,holiday-2013-02-09,설날 / 설날 다음날 / 설날 전날,2013-02-09,2013-02-11,after,533,2013-02-16
+all,seollal,holiday-2014-01-30,설날 / 설날 다음날 / 설날 전날,2014-01-30,2014-02-02,after,584,2014-02-08
+all,seollal,holiday-2015-02-18,설날 / 설날 다음날 / 설날 전날,2015-02-18,2015-02-22,after,639,2015-02-28
+all,seollal,holiday-2016-02-06,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2016-02-06,2016-02-10,after,689,2016-02-13
+all,seollal,holiday-2017-01-27,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2017-01-27,2017-01-30,after,740,2017-02-04
+all,seollal,holiday-2018-02-15,설날 / 설날 다음날 / 설날 전날,2018-02-15,2018-02-18,after,795,2018-02-24
+all,seollal,holiday-2019-02-02,설날 / 설날 다음날 / 설날 전날,2019-02-02,2019-02-06,after,845,2019-02-09
+all,seollal,holiday-2020-01-24,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2020-01-24,2020-01-27,after,896,2020-02-01
+all,seollal,holiday-2021-02-11,설날 / 설날 다음날 / 설날 전날,2021-02-11,2021-02-14,after,951,2021-02-20
+all,seollal,holiday-2022-01-29,설날 / 설날 다음날 / 설날 전날,2022-01-29,2022-02-02,after,1001,2022-02-05
+all,seollal,holiday-2023-01-21,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2023-01-21,2023-01-24,after,1052,2023-01-28
+all,seollal,holiday-2024-02-09,설날 / 설날 다음날 / 설날 대체 휴일 / 설날 전날,2024-02-09,2024-02-12,after,1107,2024-02-17
+all,seollal,holiday-2025-01-25,설날 / 설날 다음날 / 설날 전날 / 임시공휴일,2025-01-25,2025-01-30,after,1157,2025-02-01
+all,seollal,holiday-2026-02-14,설날 / 설날 다음날 / 설날 전날,2026-02-14,2026-02-18,after,1212,2026-02-21
+all,chuseok,holiday-2003-09-10,추석 / 추석 다음날 / 추석 전날,2003-09-10,2003-09-14,before,40,2003-09-06
+all,chuseok,holiday-2004-09-25,추석 / 추석 다음날 / 추석 전날,2004-09-25,2004-09-29,before,94,2004-09-18
+all,chuseok,holiday-2005-09-17,추석 / 추석 다음날 / 추석 전날,2005-09-17,2005-09-19,before,145,2005-09-10
+all,chuseok,holiday-2006-10-05,추석 / 추석 다음날 / 추석 전날,2006-10-05,2006-10-08,before,200,2006-09-30
+all,chuseok,holiday-2007-09-22,추석 / 추석 다음날 / 추석 전날,2007-09-22,2007-09-26,before,250,2007-09-15
+all,chuseok,holiday-2008-09-13,추석 / 추석 다음날 / 추석 전날,2008-09-13,2008-09-15,before,301,2008-09-06
+all,chuseok,holiday-2009-10-02,개천절 / 추석 / 추석 다음날 / 추석 전날,2009-10-02,2009-10-04,before,356,2009-09-26
+all,chuseok,holiday-2010-09-21,추석 / 추석 다음날 / 추석 전날,2010-09-21,2010-09-23,before,407,2010-09-18
+all,chuseok,holiday-2011-09-10,추석 / 추석 다음날 / 추석 전날,2011-09-10,2011-09-13,before,457,2011-09-03
+all,chuseok,holiday-2012-09-29,추석 / 추석 다음날 / 추석 전날,2012-09-29,2012-10-01,before,512,2012-09-22
+all,chuseok,holiday-2013-09-18,추석 / 추석 다음날 / 추석 전날,2013-09-18,2013-09-22,before,563,2013-09-14
+all,chuseok,holiday-2014-09-06,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2014-09-06,2014-09-10,before,613,2014-08-30
+all,chuseok,holiday-2015-09-26,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2015-09-26,2015-09-29,before,668,2015-09-19
+all,chuseok,holiday-2016-09-14,추석 / 추석 다음날 / 추석 전날,2016-09-14,2016-09-18,before,719,2016-09-10
+all,chuseok,holiday-2017-09-30,개천절 / 임시공휴일 / 추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날 / 한글날,2017-09-30,2017-10-09,before,773,2017-09-23
+all,chuseok,holiday-2018-09-22,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2018-09-22,2018-09-26,before,824,2018-09-15
+all,chuseok,holiday-2019-09-12,추석 / 추석 다음날 / 추석 전날,2019-09-12,2019-09-15,before,875,2019-09-07
+all,chuseok,holiday-2020-09-30,개천절 / 추석 / 추석 다음날 / 추석 전날,2020-09-30,2020-10-04,before,930,2020-09-26
+all,chuseok,holiday-2021-09-18,추석 / 추석 다음날 / 추석 전날,2021-09-18,2021-09-22,before,980,2021-09-11
+all,chuseok,holiday-2022-09-09,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2022-09-09,2022-09-12,before,1031,2022-09-03
+all,chuseok,holiday-2023-09-28,개천절 / 임시공휴일 / 추석 / 추석 다음날 / 추석 전날,2023-09-28,2023-10-03,before,1086,2023-09-23
+all,chuseok,holiday-2024-09-14,추석 / 추석 다음날 / 추석 전날,2024-09-14,2024-09-18,before,1136,2024-09-07
+all,chuseok,holiday-2025-10-03,개천절 / 추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날 / 한글날,2025-10-03,2025-10-09,before,1191,2025-09-27
+all,chuseok,holiday-2026-09-24,추석 / 추석 다음날 / 추석 전날,2026-09-24,2026-09-27,before,1242,2026-09-19
+all,chuseok,holiday-2003-09-10,추석 / 추석 다음날 / 추석 전날,2003-09-10,2003-09-14,during,41,2003-09-13
+all,chuseok,holiday-2004-09-25,추석 / 추석 다음날 / 추석 전날,2004-09-25,2004-09-29,during,95,2004-09-25
+all,chuseok,holiday-2005-09-17,추석 / 추석 다음날 / 추석 전날,2005-09-17,2005-09-19,during,146,2005-09-17
+all,chuseok,holiday-2006-10-05,추석 / 추석 다음날 / 추석 전날,2006-10-05,2006-10-08,during,201,2006-10-07
+all,chuseok,holiday-2007-09-22,추석 / 추석 다음날 / 추석 전날,2007-09-22,2007-09-26,during,251,2007-09-22
+all,chuseok,holiday-2008-09-13,추석 / 추석 다음날 / 추석 전날,2008-09-13,2008-09-15,during,302,2008-09-13
+all,chuseok,holiday-2009-10-02,개천절 / 추석 / 추석 다음날 / 추석 전날,2009-10-02,2009-10-04,during,357,2009-10-03
+all,chuseok,holiday-2011-09-10,추석 / 추석 다음날 / 추석 전날,2011-09-10,2011-09-13,during,458,2011-09-10
+all,chuseok,holiday-2012-09-29,추석 / 추석 다음날 / 추석 전날,2012-09-29,2012-10-01,during,513,2012-09-29
+all,chuseok,holiday-2013-09-18,추석 / 추석 다음날 / 추석 전날,2013-09-18,2013-09-22,during,564,2013-09-21
+all,chuseok,holiday-2014-09-06,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2014-09-06,2014-09-10,during,614,2014-09-06
+all,chuseok,holiday-2015-09-26,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2015-09-26,2015-09-29,during,669,2015-09-26
+all,chuseok,holiday-2016-09-14,추석 / 추석 다음날 / 추석 전날,2016-09-14,2016-09-18,during,720,2016-09-17
+all,chuseok,holiday-2017-09-30,개천절 / 임시공휴일 / 추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날 / 한글날,2017-09-30,2017-10-09,during,774,2017-09-30
+all,chuseok,holiday-2017-09-30,개천절 / 임시공휴일 / 추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날 / 한글날,2017-09-30,2017-10-09,during,775,2017-10-07
+all,chuseok,holiday-2018-09-22,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2018-09-22,2018-09-26,during,825,2018-09-22
+all,chuseok,holiday-2019-09-12,추석 / 추석 다음날 / 추석 전날,2019-09-12,2019-09-15,during,876,2019-09-14
+all,chuseok,holiday-2020-09-30,개천절 / 추석 / 추석 다음날 / 추석 전날,2020-09-30,2020-10-04,during,931,2020-10-03
+all,chuseok,holiday-2021-09-18,추석 / 추석 다음날 / 추석 전날,2021-09-18,2021-09-22,during,981,2021-09-18
+all,chuseok,holiday-2022-09-09,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2022-09-09,2022-09-12,during,1032,2022-09-10
+all,chuseok,holiday-2023-09-28,개천절 / 임시공휴일 / 추석 / 추석 다음날 / 추석 전날,2023-09-28,2023-10-03,during,1087,2023-09-30
+all,chuseok,holiday-2024-09-14,추석 / 추석 다음날 / 추석 전날,2024-09-14,2024-09-18,during,1137,2024-09-14
+all,chuseok,holiday-2025-10-03,개천절 / 추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날 / 한글날,2025-10-03,2025-10-09,during,1192,2025-10-04
+all,chuseok,holiday-2026-09-24,추석 / 추석 다음날 / 추석 전날,2026-09-24,2026-09-27,during,1243,2026-09-26
+all,chuseok,holiday-2003-09-10,추석 / 추석 다음날 / 추석 전날,2003-09-10,2003-09-14,after,42,2003-09-20
+all,chuseok,holiday-2004-09-25,추석 / 추석 다음날 / 추석 전날,2004-09-25,2004-09-29,after,96,2004-10-02
+all,chuseok,holiday-2005-09-17,추석 / 추석 다음날 / 추석 전날,2005-09-17,2005-09-19,after,147,2005-09-24
+all,chuseok,holiday-2006-10-05,추석 / 추석 다음날 / 추석 전날,2006-10-05,2006-10-08,after,202,2006-10-14
+all,chuseok,holiday-2007-09-22,추석 / 추석 다음날 / 추석 전날,2007-09-22,2007-09-26,after,252,2007-09-29
+all,chuseok,holiday-2008-09-13,추석 / 추석 다음날 / 추석 전날,2008-09-13,2008-09-15,after,303,2008-09-20
+all,chuseok,holiday-2009-10-02,개천절 / 추석 / 추석 다음날 / 추석 전날,2009-10-02,2009-10-04,after,358,2009-10-10
+all,chuseok,holiday-2010-09-21,추석 / 추석 다음날 / 추석 전날,2010-09-21,2010-09-23,after,408,2010-09-25
+all,chuseok,holiday-2011-09-10,추석 / 추석 다음날 / 추석 전날,2011-09-10,2011-09-13,after,459,2011-09-17
+all,chuseok,holiday-2012-09-29,추석 / 추석 다음날 / 추석 전날,2012-09-29,2012-10-01,after,514,2012-10-06
+all,chuseok,holiday-2013-09-18,추석 / 추석 다음날 / 추석 전날,2013-09-18,2013-09-22,after,565,2013-09-28
+all,chuseok,holiday-2014-09-06,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2014-09-06,2014-09-10,after,615,2014-09-13
+all,chuseok,holiday-2015-09-26,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2015-09-26,2015-09-29,after,670,2015-10-03
+all,chuseok,holiday-2016-09-14,추석 / 추석 다음날 / 추석 전날,2016-09-14,2016-09-18,after,721,2016-09-24
+all,chuseok,holiday-2017-09-30,개천절 / 임시공휴일 / 추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날 / 한글날,2017-09-30,2017-10-09,after,776,2017-10-14
+all,chuseok,holiday-2018-09-22,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2018-09-22,2018-09-26,after,826,2018-09-29
+all,chuseok,holiday-2019-09-12,추석 / 추석 다음날 / 추석 전날,2019-09-12,2019-09-15,after,877,2019-09-21
+all,chuseok,holiday-2020-09-30,개천절 / 추석 / 추석 다음날 / 추석 전날,2020-09-30,2020-10-04,after,932,2020-10-10
+all,chuseok,holiday-2021-09-18,추석 / 추석 다음날 / 추석 전날,2021-09-18,2021-09-22,after,982,2021-09-25
+all,chuseok,holiday-2022-09-09,추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날,2022-09-09,2022-09-12,after,1033,2022-09-17
+all,chuseok,holiday-2023-09-28,개천절 / 임시공휴일 / 추석 / 추석 다음날 / 추석 전날,2023-09-28,2023-10-03,after,1088,2023-10-07
+all,chuseok,holiday-2024-09-14,추석 / 추석 다음날 / 추석 전날,2024-09-14,2024-09-18,after,1138,2024-09-21
+all,chuseok,holiday-2025-10-03,개천절 / 추석 / 추석 다음날 / 추석 대체 휴일 / 추석 전날 / 한글날,2025-10-03,2025-10-09,after,1193,2025-10-11
+all,chuseok,holiday-2026-09-24,추석 / 추석 다음날 / 추석 전날,2026-09-24,2026-09-27,after,1244,2026-10-03
+all,elections,election-2002-12-19,제16대 대통령선거,2002-12-19,2002-12-19,before,2,2002-12-14
+all,elections,election-2004-04-15,제17대 국회의원선거,2004-04-15,2004-04-15,before,71,2004-04-10
+all,elections,election-2006-05-31,제4회 전국동시지방선거,2006-05-31,2006-05-31,before,182,2006-05-27
+all,elections,election-2007-12-19,제17대 대통령선거,2007-12-19,2007-12-19,before,263,2007-12-15
+all,elections,election-2008-04-09,제18대 국회의원선거,2008-04-09,2008-04-09,before,279,2008-04-05
+all,elections,election-2010-06-02,제5회 전국동시지방선거,2010-06-02,2010-06-02,before,391,2010-05-29
+all,elections,election-2012-04-11,제19대 국회의원선거,2012-04-11,2012-04-11,before,488,2012-04-07
+all,elections,election-2012-12-19,제18대 대통령선거,2012-12-19,2012-12-19,before,524,2012-12-15
+all,elections,election-2014-06-04,제6회 전국동시지방선거,2014-06-04,2014-06-04,before,600,2014-05-31
+all,elections,election-2016-04-13,제20대 국회의원선거,2016-04-13,2016-04-13,before,697,2016-04-09
+all,elections,election-2017-05-09,제19대 대통령선거,2017-05-09,2017-05-09,before,753,2017-05-06
+all,elections,election-2018-06-13,제7회 전국동시지방선거,2018-06-13,2018-06-13,before,810,2018-06-09
+all,elections,election-2020-04-15,제21대 국회의원선거,2020-04-15,2020-04-15,before,906,2020-04-11
+all,elections,election-2022-03-09,제20대 대통령선거,2022-03-09,2022-03-09,before,1005,2022-03-05
+all,elections,election-2022-06-01,제8회 전국동시지방선거,2022-06-01,2022-06-01,before,1017,2022-05-28
+all,elections,election-2024-04-10,제22대 국회의원선거,2024-04-10,2024-04-10,before,1114,2024-04-06
+all,elections,election-2025-06-03,제21대 대통령선거,2025-06-03,2025-06-03,before,1174,2025-05-31
+all,elections,election-2026-06-03,제9회 전국동시지방선거,2026-06-03,2026-06-03,before,1226,2026-05-30
+all,elections,election-2002-12-19,제16대 대통령선거,2002-12-19,2002-12-19,after,3,2002-12-21
+all,elections,election-2004-04-15,제17대 국회의원선거,2004-04-15,2004-04-15,after,72,2004-04-17
+all,elections,election-2006-05-31,제4회 전국동시지방선거,2006-05-31,2006-05-31,after,183,2006-06-03
+all,elections,election-2007-12-19,제17대 대통령선거,2007-12-19,2007-12-19,after,264,2007-12-22
+all,elections,election-2008-04-09,제18대 국회의원선거,2008-04-09,2008-04-09,after,280,2008-04-12
+all,elections,election-2010-06-02,제5회 전국동시지방선거,2010-06-02,2010-06-02,after,392,2010-06-05
+all,elections,election-2012-04-11,제19대 국회의원선거,2012-04-11,2012-04-11,after,489,2012-04-14
+all,elections,election-2012-12-19,제18대 대통령선거,2012-12-19,2012-12-19,after,525,2012-12-22
+all,elections,election-2014-06-04,제6회 전국동시지방선거,2014-06-04,2014-06-04,after,601,2014-06-07
+all,elections,election-2016-04-13,제20대 국회의원선거,2016-04-13,2016-04-13,after,698,2016-04-16
+all,elections,election-2017-05-09,제19대 대통령선거,2017-05-09,2017-05-09,after,754,2017-05-13
+all,elections,election-2018-06-13,제7회 전국동시지방선거,2018-06-13,2018-06-13,after,811,2018-06-16
+all,elections,election-2020-04-15,제21대 국회의원선거,2020-04-15,2020-04-15,after,907,2020-04-18
+all,elections,election-2022-03-09,제20대 대통령선거,2022-03-09,2022-03-09,after,1006,2022-03-12
+all,elections,election-2022-06-01,제8회 전국동시지방선거,2022-06-01,2022-06-01,after,1018,2022-06-04
+all,elections,election-2024-04-10,제22대 국회의원선거,2024-04-10,2024-04-10,after,1115,2024-04-13
+all,elections,election-2025-06-03,제21대 대통령선거,2025-06-03,2025-06-03,after,1175,2025-06-07
+all,elections,election-2026-06-03,제9회 전국동시지방선거,2026-06-03,2026-06-03,after,1227,2026-06-06
+all,presidential,election-2002-12-19,제16대 대통령선거,2002-12-19,2002-12-19,before,2,2002-12-14
+all,presidential,election-2007-12-19,제17대 대통령선거,2007-12-19,2007-12-19,before,263,2007-12-15
+all,presidential,election-2012-12-19,제18대 대통령선거,2012-12-19,2012-12-19,before,524,2012-12-15
+all,presidential,election-2017-05-09,제19대 대통령선거,2017-05-09,2017-05-09,before,753,2017-05-06
+all,presidential,election-2022-03-09,제20대 대통령선거,2022-03-09,2022-03-09,before,1005,2022-03-05
+all,presidential,election-2025-06-03,제21대 대통령선거,2025-06-03,2025-06-03,before,1174,2025-05-31
+all,presidential,election-2002-12-19,제16대 대통령선거,2002-12-19,2002-12-19,after,3,2002-12-21
+all,presidential,election-2007-12-19,제17대 대통령선거,2007-12-19,2007-12-19,after,264,2007-12-22
+all,presidential,election-2012-12-19,제18대 대통령선거,2012-12-19,2012-12-19,after,525,2012-12-22
+all,presidential,election-2017-05-09,제19대 대통령선거,2017-05-09,2017-05-09,after,754,2017-05-13
+all,presidential,election-2022-03-09,제20대 대통령선거,2022-03-09,2022-03-09,after,1006,2022-03-12
+all,presidential,election-2025-06-03,제21대 대통령선거,2025-06-03,2025-06-03,after,1175,2025-06-07
+all,assembly,election-2004-04-15,제17대 국회의원선거,2004-04-15,2004-04-15,before,71,2004-04-10
+all,assembly,election-2008-04-09,제18대 국회의원선거,2008-04-09,2008-04-09,before,279,2008-04-05
+all,assembly,election-2012-04-11,제19대 국회의원선거,2012-04-11,2012-04-11,before,488,2012-04-07
+all,assembly,election-2016-04-13,제20대 국회의원선거,2016-04-13,2016-04-13,before,697,2016-04-09
+all,assembly,election-2020-04-15,제21대 국회의원선거,2020-04-15,2020-04-15,before,906,2020-04-11
+all,assembly,election-2024-04-10,제22대 국회의원선거,2024-04-10,2024-04-10,before,1114,2024-04-06
+all,assembly,election-2004-04-15,제17대 국회의원선거,2004-04-15,2004-04-15,after,72,2004-04-17
+all,assembly,election-2008-04-09,제18대 국회의원선거,2008-04-09,2008-04-09,after,280,2008-04-12
+all,assembly,election-2012-04-11,제19대 국회의원선거,2012-04-11,2012-04-11,after,489,2012-04-14
+all,assembly,election-2016-04-13,제20대 국회의원선거,2016-04-13,2016-04-13,after,698,2016-04-16
+all,assembly,election-2020-04-15,제21대 국회의원선거,2020-04-15,2020-04-15,after,907,2020-04-18
+all,assembly,election-2024-04-10,제22대 국회의원선거,2024-04-10,2024-04-10,after,1115,2024-04-13
+all,local,election-2006-05-31,제4회 전국동시지방선거,2006-05-31,2006-05-31,before,182,2006-05-27
+all,local,election-2010-06-02,제5회 전국동시지방선거,2010-06-02,2010-06-02,before,391,2010-05-29
+all,local,election-2014-06-04,제6회 전국동시지방선거,2014-06-04,2014-06-04,before,600,2014-05-31
+all,local,election-2018-06-13,제7회 전국동시지방선거,2018-06-13,2018-06-13,before,810,2018-06-09
+all,local,election-2022-06-01,제8회 전국동시지방선거,2022-06-01,2022-06-01,before,1017,2022-05-28
+all,local,election-2026-06-03,제9회 전국동시지방선거,2026-06-03,2026-06-03,before,1226,2026-05-30
+all,local,election-2006-05-31,제4회 전국동시지방선거,2006-05-31,2006-05-31,after,183,2006-06-03
+all,local,election-2010-06-02,제5회 전국동시지방선거,2010-06-02,2010-06-02,after,392,2010-06-05
+all,local,election-2014-06-04,제6회 전국동시지방선거,2014-06-04,2014-06-04,after,601,2014-06-07
+all,local,election-2018-06-13,제7회 전국동시지방선거,2018-06-13,2018-06-13,after,811,2018-06-16
+all,local,election-2022-06-01,제8회 전국동시지방선거,2022-06-01,2022-06-01,after,1018,2022-06-04
+all,local,election-2026-06-03,제9회 전국동시지방선거,2026-06-03,2026-06-03,after,1227,2026-06-06
+year,all_holidays,holiday-2025-12-25,기독탄신일,2025-12-25,2025-12-25,before,1203,2025-12-20
+year,all_holidays,holiday-2026-01-01,신정연휴,2026-01-01,2026-01-01,before,1204,2025-12-27
+year,all_holidays,holiday-2026-02-14,설날 / 설날 다음날 / 설날 전날,2026-02-14,2026-02-18,before,1210,2026-02-07
+year,all_holidays,holiday-2026-02-28,삼일절 / 삼일절 대체 휴일,2026-02-28,2026-03-02,before,1212,2026-02-21
+year,all_holidays,holiday-2026-05-01,노동절,2026-05-01,2026-05-03,before,1221,2026-04-25
+year,all_holidays,holiday-2026-05-05,어린이날,2026-05-05,2026-05-05,before,1222,2026-05-02
+year,all_holidays,holiday-2026-05-23,부처님오신날 / 부처님오신날 대체 휴일,2026-05-23,2026-05-25,before,1224,2026-05-16
+year,all_holidays,holiday-2026-06-03,지방선거일,2026-06-03,2026-06-03,before,1226,2026-05-30
+year,all_holidays,holiday-2026-06-06,현충일,2026-06-06,2026-06-07,before,1226,2026-05-30
+year,all_holidays,holiday-2026-07-17,제헌절,2026-07-17,2026-07-19,before,1232,2026-07-11
+year,all_holidays,holiday-2026-08-15,광복절 / 광복절 대체 휴일,2026-08-15,2026-08-17,before,1236,2026-08-08
+year,all_holidays,holiday-2026-09-24,추석 / 추석 다음날 / 추석 전날,2026-09-24,2026-09-27,before,1242,2026-09-19
+year,all_holidays,holiday-2026-10-03,개천절 / 개천절 대체 휴일,2026-10-03,2026-10-05,before,1243,2026-09-26
+year,all_holidays,holiday-2026-10-09,한글날,2026-10-09,2026-10-11,before,1244,2026-10-03
+year,all_holidays,holiday-2026-02-14,설날 / 설날 다음날 / 설날 전날,2026-02-14,2026-02-18,during,1211,2026-02-14
+year,all_holidays,holiday-2026-02-28,삼일절 / 삼일절 대체 휴일,2026-02-28,2026-03-02,during,1213,2026-02-28
+year,all_holidays,holiday-2026-05-01,노동절,2026-05-01,2026-05-03,during,1222,2026-05-02
+year,all_holidays,holiday-2026-05-23,부처님오신날 / 부처님오신날 대체 휴일,2026-05-23,2026-05-25,during,1225,2026-05-23
+year,all_holidays,holiday-2026-06-06,현충일,2026-06-06,2026-06-07,during,1227,2026-06-06
+year,all_holidays,holiday-2026-07-17,제헌절,2026-07-17,2026-07-19,during,1233,2026-07-18
+year,all_holidays,holiday-2026-08-15,광복절 / 광복절 대체 휴일,2026-08-15,2026-08-17,during,1237,2026-08-15
+year,all_holidays,holiday-2026-09-24,추석 / 추석 다음날 / 추석 전날,2026-09-24,2026-09-27,during,1243,2026-09-26
+year,all_holidays,holiday-2026-10-03,개천절 / 개천절 대체 휴일,2026-10-03,2026-10-05,during,1244,2026-10-03
+year,all_holidays,holiday-2026-10-09,한글날,2026-10-09,2026-10-11,during,1245,2026-10-10
+year,all_holidays,holiday-2025-12-25,기독탄신일,2025-12-25,2025-12-25,after,1204,2025-12-27
+year,all_holidays,holiday-2026-01-01,신정연휴,2026-01-01,2026-01-01,after,1205,2026-01-03
+year,all_holidays,holiday-2026-02-14,설날 / 설날 다음날 / 설날 전날,2026-02-14,2026-02-18,after,1212,2026-02-21
+year,all_holidays,holiday-2026-02-28,삼일절 / 삼일절 대체 휴일,2026-02-28,2026-03-02,after,1214,2026-03-07
+year,all_holidays,holiday-2026-05-01,노동절,2026-05-01,2026-05-03,after,1223,2026-05-09
+year,all_holidays,holiday-2026-05-05,어린이날,2026-05-05,2026-05-05,after,1223,2026-05-09
+year,all_holidays,holiday-2026-05-23,부처님오신날 / 부처님오신날 대체 휴일,2026-05-23,2026-05-25,after,1226,2026-05-30
+year,all_holidays,holiday-2026-06-03,지방선거일,2026-06-03,2026-06-03,after,1227,2026-06-06
+year,all_holidays,holiday-2026-06-06,현충일,2026-06-06,2026-06-07,after,1228,2026-06-13
+year,all_holidays,holiday-2026-07-17,제헌절,2026-07-17,2026-07-19,after,1234,2026-07-25
+year,all_holidays,holiday-2026-08-15,광복절 / 광복절 대체 휴일,2026-08-15,2026-08-17,after,1238,2026-08-22
+year,all_holidays,holiday-2026-09-24,추석 / 추석 다음날 / 추석 전날,2026-09-24,2026-09-27,after,1244,2026-10-03
+year,all_holidays,holiday-2026-10-03,개천절 / 개천절 대체 휴일,2026-10-03,2026-10-05,after,1245,2026-10-10
+year,all_holidays,holiday-2026-10-09,한글날,2026-10-09,2026-10-11,after,1246,2026-10-17
+year,long_breaks,holiday-2026-02-14,설날 / 설날 다음날 / 설날 전날,2026-02-14,2026-02-18,before,1210,2026-02-07
+year,long_breaks,holiday-2026-02-28,삼일절 / 삼일절 대체 휴일,2026-02-28,2026-03-02,before,1212,2026-02-21
+year,long_breaks,holiday-2026-05-01,노동절,2026-05-01,2026-05-03,before,1221,2026-04-25
+year,long_breaks,holiday-2026-05-23,부처님오신날 / 부처님오신날 대체 휴일,2026-05-23,2026-05-25,before,1224,2026-05-16
+year,long_breaks,holiday-2026-07-17,제헌절,2026-07-17,2026-07-19,before,1232,2026-07-11
+year,long_breaks,holiday-2026-08-15,광복절 / 광복절 대체 휴일,2026-08-15,2026-08-17,before,1236,2026-08-08
+year,long_breaks,holiday-2026-09-24,추석 / 추석 다음날 / 추석 전날,2026-09-24,2026-09-27,before,1242,2026-09-19
+year,long_breaks,holiday-2026-10-03,개천절 / 개천절 대체 휴일,2026-10-03,2026-10-05,before,1243,2026-09-26
+year,long_breaks,holiday-2026-10-09,한글날,2026-10-09,2026-10-11,before,1244,2026-10-03
+year,long_breaks,holiday-2026-02-14,설날 / 설날 다음날 / 설날 전날,2026-02-14,2026-02-18,during,1211,2026-02-14
+year,long_breaks,holiday-2026-02-28,삼일절 / 삼일절 대체 휴일,2026-02-28,2026-03-02,during,1213,2026-02-28
+year,long_breaks,holiday-2026-05-01,노동절,2026-05-01,2026-05-03,during,1222,2026-05-02
+year,long_breaks,holiday-2026-05-23,부처님오신날 / 부처님오신날 대체 휴일,2026-05-23,2026-05-25,during,1225,2026-05-23
+year,long_breaks,holiday-2026-07-17,제헌절,2026-07-17,2026-07-19,during,1233,2026-07-18
+year,long_breaks,holiday-2026-08-15,광복절 / 광복절 대체 휴일,2026-08-15,2026-08-17,during,1237,2026-08-15
+year,long_breaks,holiday-2026-09-24,추석 / 추석 다음날 / 추석 전날,2026-09-24,2026-09-27,during,1243,2026-09-26
+year,long_breaks,holiday-2026-10-03,개천절 / 개천절 대체 휴일,2026-10-03,2026-10-05,during,1244,2026-10-03
+year,long_breaks,holiday-2026-10-09,한글날,2026-10-09,2026-10-11,during,1245,2026-10-10
+year,long_breaks,holiday-2026-02-14,설날 / 설날 다음날 / 설날 전날,2026-02-14,2026-02-18,after,1212,2026-02-21
+year,long_breaks,holiday-2026-02-28,삼일절 / 삼일절 대체 휴일,2026-02-28,2026-03-02,after,1214,2026-03-07
+year,long_breaks,holiday-2026-05-01,노동절,2026-05-01,2026-05-03,after,1223,2026-05-09
+year,long_breaks,holiday-2026-05-23,부처님오신날 / 부처님오신날 대체 휴일,2026-05-23,2026-05-25,after,1226,2026-05-30
+year,long_breaks,holiday-2026-07-17,제헌절,2026-07-17,2026-07-19,after,1234,2026-07-25
+year,long_breaks,holiday-2026-08-15,광복절 / 광복절 대체 휴일,2026-08-15,2026-08-17,after,1238,2026-08-22
+year,long_breaks,holiday-2026-09-24,추석 / 추석 다음날 / 추석 전날,2026-09-24,2026-09-27,after,1244,2026-10-03
+year,long_breaks,holiday-2026-10-03,개천절 / 개천절 대체 휴일,2026-10-03,2026-10-05,after,1245,2026-10-10
+year,long_breaks,holiday-2026-10-09,한글날,2026-10-09,2026-10-11,after,1246,2026-10-17
+year,seollal,holiday-2026-02-14,설날 / 설날 다음날 / 설날 전날,2026-02-14,2026-02-18,before,1210,2026-02-07
+year,seollal,holiday-2026-02-14,설날 / 설날 다음날 / 설날 전날,2026-02-14,2026-02-18,during,1211,2026-02-14
+year,seollal,holiday-2026-02-14,설날 / 설날 다음날 / 설날 전날,2026-02-14,2026-02-18,after,1212,2026-02-21
+year,chuseok,holiday-2026-09-24,추석 / 추석 다음날 / 추석 전날,2026-09-24,2026-09-27,before,1242,2026-09-19
+year,chuseok,holiday-2026-09-24,추석 / 추석 다음날 / 추석 전날,2026-09-24,2026-09-27,during,1243,2026-09-26
+year,chuseok,holiday-2026-09-24,추석 / 추석 다음날 / 추석 전날,2026-09-24,2026-09-27,after,1244,2026-10-03
+year,elections,election-2026-06-03,제9회 전국동시지방선거,2026-06-03,2026-06-03,before,1226,2026-05-30
+year,elections,election-2026-06-03,제9회 전국동시지방선거,2026-06-03,2026-06-03,after,1227,2026-06-06
+year,local,election-2026-06-03,제9회 전국동시지방선거,2026-06-03,2026-06-03,before,1226,2026-05-30
+year,local,election-2026-06-03,제9회 전국동시지방선거,2026-06-03,2026-06-03,after,1227,2026-06-06

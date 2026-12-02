@@ -1,0 +1,27 @@
+{
+  "validated_at_utc": "2026-12-02T01:18:58.166390+00:00",
+  "status": "passed",
+  "raw_draw_count": 1252,
+  "cohorts_checked_against_raw_draws": 82,
+  "statistic_csv_rows_checked": {
+    "monthly_number_statistics.csv": 1080,
+    "event_number_statistics.csv": 2520
+  },
+  "event_membership_rows_checked": 1379,
+  "duplicate_event_links_deduplicated_in_cohorts": 18,
+  "special_cases": {
+    "extended_2017_chuseok_two_draws": true,
+    "no_event_rates_null": true,
+    "calendar_final_weekend_and_substitute_holiday_complete": true,
+    "updated_2026_five_day_week_days_off": 120
+  },
+  "annual_total_official_reference": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156768474",
+  "chart_payloads_checked": 18,
+  "chart_data_validation": "passed",
+  "chart_browser_render_verified": false,
+  "chart_runtime_check_limitation": "Node.js is unavailable on this host.",
+  "sha256": {
+    "data/analysis/event_statistics.json": "df3fe87ae2bab4903f09945f300d5996dc43a43080662fe4ba089f4c1fe626d9",
+    "outputs/lotto-event-number-statistics.html": "700681810238eaf1a7f09731f3914a09aecf0d2908b3287a9a8df9a4e1ab3e70"
+  }
+}

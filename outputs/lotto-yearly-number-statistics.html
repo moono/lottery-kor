@@ -1,0 +1,1161 @@
+<div id="lotto-yearly-number-statistics">
+  <section aria-labelledby="lotto-yearly-heading">
+    <div class="yearly-heading-group">
+      <h3 id="lotto-yearly-heading">최근 1년 · 날짜별 당첨번호</h3>
+      <p class="text-small text-muted" data-period-label></p>
+    </div>
+    <div class="viz-controls">
+      <label class="form-label" for="lotto-yearly-draw-select">
+        추첨일
+        <select class="form-select" id="lotto-yearly-draw-select" aria-controls="lotto-yearly-selected lotto-yearly-plot"></select>
+      </label>
+    </div>
+    <p id="lotto-yearly-selected" class="tabular-nums" aria-live="polite"></p>
+    <div id="lotto-yearly-plot" data-draw-plot></div>
+  </section>
+  <section id="lotto-yearly-frequency" data-viz-composition>
+    <div data-viz-container></div>
+    <script type="application/json" data-viz-chart>
+      {
+  "id": "lotto-yearly-frequency",
+  "title": "최근 1년 · 번호별 출현 빈도",
+  "description": "52회 추첨 · 8회 이상 나온 15개 번호 · 동률 모두 포함",
+  "height": 360,
+  "spec": {
+    "type": "horizontalBar",
+    "y": "number",
+    "x": "count",
+    "yLabel": "번호",
+    "xLabel": "출현 횟수(회)",
+    "sortOrder": "original",
+    "startAtZero": true,
+    "showLegend": false,
+    "showValues": true,
+    "valueFormat": {
+      "style": "decimal",
+      "maximumFractionDigits": 0
+    },
+    "tooltipFields": [
+      {
+        "field": "draw_count",
+        "label": "집계한 추첨 횟수"
+      },
+      {
+        "field": "last_seen",
+        "label": "기간 내 마지막 출현일"
+      }
+    ]
+  },
+  "columns": [
+    "number",
+    "count",
+    "draw_count",
+    "last_seen"
+  ],
+  "rows": [
+    [
+      "18번",
+      12,
+      52,
+      "2026-11-21"
+    ],
+    [
+      "27번",
+      12,
+      52,
+      "2026-11-14"
+    ],
+    [
+      "28번",
+      11,
+      52,
+      "2026-11-28"
+    ],
+    [
+      "38번",
+      11,
+      52,
+      "2026-10-31"
+    ],
+    [
+      "13번",
+      10,
+      52,
+      "2026-10-03"
+    ],
+    [
+      "31번",
+      10,
+      52,
+      "2026-09-19"
+    ],
+    [
+      "42번",
+      10,
+      52,
+      "2026-10-31"
+    ],
+    [
+      "16번",
+      9,
+      52,
+      "2026-11-07"
+    ],
+    [
+      "44번",
+      9,
+      52,
+      "2026-11-28"
+    ],
+    [
+      "1번",
+      8,
+      52,
+      "2026-11-14"
+    ],
+    [
+      "15번",
+      8,
+      52,
+      "2026-08-01"
+    ],
+    [
+      "19번",
+      8,
+      52,
+      "2026-11-28"
+    ],
+    [
+      "22번",
+      8,
+      52,
+      "2026-10-24"
+    ],
+    [
+      "23번",
+      8,
+      52,
+      "2026-11-28"
+    ],
+    [
+      "24번",
+      8,
+      52,
+      "2026-10-17"
+    ]
+  ]
+}
+    </script>
+  </section>
+  <script type="application/json" data-yearly-draws>
+    {
+  "periodStart": "2025-12-02",
+  "periodEnd": "2026-12-02",
+  "bonusIncluded": false,
+  "draws": [
+    {
+      "round": 1201,
+      "date": "2025-12-06",
+      "numbers": [
+        7,
+        9,
+        24,
+        27,
+        35,
+        36
+      ]
+    },
+    {
+      "round": 1202,
+      "date": "2025-12-13",
+      "numbers": [
+        5,
+        12,
+        21,
+        33,
+        37,
+        40
+      ]
+    },
+    {
+      "round": 1203,
+      "date": "2025-12-20",
+      "numbers": [
+        3,
+        6,
+        18,
+        29,
+        35,
+        39
+      ]
+    },
+    {
+      "round": 1204,
+      "date": "2025-12-27",
+      "numbers": [
+        8,
+        16,
+        28,
+        30,
+        31,
+        44
+      ]
+    },
+    {
+      "round": 1205,
+      "date": "2026-01-03",
+      "numbers": [
+        1,
+        4,
+        16,
+        23,
+        31,
+        41
+      ]
+    },
+    {
+      "round": 1206,
+      "date": "2026-01-10",
+      "numbers": [
+        1,
+        3,
+        17,
+        26,
+        27,
+        42
+      ]
+    },
+    {
+      "round": 1207,
+      "date": "2026-01-17",
+      "numbers": [
+        10,
+        22,
+        24,
+        27,
+        38,
+        45
+      ]
+    },
+    {
+      "round": 1208,
+      "date": "2026-01-24",
+      "numbers": [
+        6,
+        27,
+        30,
+        36,
+        38,
+        42
+      ]
+    },
+    {
+      "round": 1209,
+      "date": "2026-01-31",
+      "numbers": [
+        2,
+        17,
+        20,
+        35,
+        37,
+        39
+      ]
+    },
+    {
+      "round": 1210,
+      "date": "2026-02-07",
+      "numbers": [
+        1,
+        7,
+        9,
+        17,
+        27,
+        38
+      ]
+    },
+    {
+      "round": 1211,
+      "date": "2026-02-14",
+      "numbers": [
+        23,
+        26,
+        27,
+        35,
+        38,
+        40
+      ]
+    },
+    {
+      "round": 1212,
+      "date": "2026-02-21",
+      "numbers": [
+        5,
+        8,
+        25,
+        31,
+        41,
+        44
+      ]
+    },
+    {
+      "round": 1213,
+      "date": "2026-02-28",
+      "numbers": [
+        5,
+        11,
+        25,
+        27,
+        36,
+        38
+      ]
+    },
+    {
+      "round": 1214,
+      "date": "2026-03-07",
+      "numbers": [
+        10,
+        15,
+        19,
+        27,
+        30,
+        33
+      ]
+    },
+    {
+      "round": 1215,
+      "date": "2026-03-14",
+      "numbers": [
+        13,
+        15,
+        19,
+        21,
+        44,
+        45
+      ]
+    },
+    {
+      "round": 1216,
+      "date": "2026-03-21",
+      "numbers": [
+        3,
+        10,
+        14,
+        15,
+        23,
+        24
+      ]
+    },
+    {
+      "round": 1217,
+      "date": "2026-03-28",
+      "numbers": [
+        8,
+        10,
+        15,
+        20,
+        29,
+        31
+      ]
+    },
+    {
+      "round": 1218,
+      "date": "2026-04-04",
+      "numbers": [
+        3,
+        28,
+        31,
+        32,
+        42,
+        45
+      ]
+    },
+    {
+      "round": 1219,
+      "date": "2026-04-11",
+      "numbers": [
+        1,
+        2,
+        15,
+        28,
+        39,
+        45
+      ]
+    },
+    {
+      "round": 1220,
+      "date": "2026-04-18",
+      "numbers": [
+        2,
+        22,
+        25,
+        28,
+        34,
+        43
+      ]
+    },
+    {
+      "round": 1221,
+      "date": "2026-04-25",
+      "numbers": [
+        6,
+        13,
+        18,
+        28,
+        30,
+        36
+      ]
+    },
+    {
+      "round": 1222,
+      "date": "2026-05-02",
+      "numbers": [
+        4,
+        11,
+        17,
+        22,
+        32,
+        41
+      ]
+    },
+    {
+      "round": 1223,
+      "date": "2026-05-09",
+      "numbers": [
+        16,
+        18,
+        20,
+        32,
+        33,
+        39
+      ]
+    },
+    {
+      "round": 1224,
+      "date": "2026-05-16",
+      "numbers": [
+        9,
+        18,
+        21,
+        27,
+        44,
+        45
+      ]
+    },
+    {
+      "round": 1225,
+      "date": "2026-05-23",
+      "numbers": [
+        8,
+        9,
+        19,
+        25,
+        41,
+        42
+      ]
+    },
+    {
+      "round": 1226,
+      "date": "2026-05-30",
+      "numbers": [
+        4,
+        6,
+        13,
+        17,
+        26,
+        28
+      ]
+    },
+    {
+      "round": 1227,
+      "date": "2026-06-06",
+      "numbers": [
+        1,
+        14,
+        16,
+        34,
+        41,
+        44
+      ]
+    },
+    {
+      "round": 1228,
+      "date": "2026-06-13",
+      "numbers": [
+        24,
+        29,
+        30,
+        31,
+        35,
+        44
+      ]
+    },
+    {
+      "round": 1229,
+      "date": "2026-06-20",
+      "numbers": [
+        12,
+        13,
+        29,
+        34,
+        37,
+        42
+      ]
+    },
+    {
+      "round": 1230,
+      "date": "2026-06-27",
+      "numbers": [
+        3,
+        8,
+        9,
+        22,
+        28,
+        42
+      ]
+    },
+    {
+      "round": 1231,
+      "date": "2026-07-04",
+      "numbers": [
+        4,
+        13,
+        14,
+        18,
+        31,
+        38
+      ]
+    },
+    {
+      "round": 1232,
+      "date": "2026-07-11",
+      "numbers": [
+        12,
+        15,
+        19,
+        22,
+        24,
+        36
+      ]
+    },
+    {
+      "round": 1233,
+      "date": "2026-07-18",
+      "numbers": [
+        2,
+        7,
+        20,
+        25,
+        37,
+        40
+      ]
+    },
+    {
+      "round": 1234,
+      "date": "2026-07-25",
+      "numbers": [
+        1,
+        15,
+        19,
+        31,
+        35,
+        43
+      ]
+    },
+    {
+      "round": 1235,
+      "date": "2026-08-01",
+      "numbers": [
+        6,
+        7,
+        11,
+        15,
+        39,
+        43
+      ]
+    },
+    {
+      "round": 1236,
+      "date": "2026-08-08",
+      "numbers": [
+        12,
+        18,
+        21,
+        29,
+        34,
+        38
+      ]
+    },
+    {
+      "round": 1237,
+      "date": "2026-08-15",
+      "numbers": [
+        10,
+        20,
+        23,
+        34,
+        37,
+        40
+      ]
+    },
+    {
+      "round": 1238,
+      "date": "2026-08-22",
+      "numbers": [
+        2,
+        13,
+        18,
+        32,
+        38,
+        42
+      ]
+    },
+    {
+      "round": 1239,
+      "date": "2026-08-29",
+      "numbers": [
+        11,
+        13,
+        22,
+        32,
+        33,
+        36
+      ]
+    },
+    {
+      "round": 1240,
+      "date": "2026-09-05",
+      "numbers": [
+        11,
+        13,
+        19,
+        20,
+        31,
+        44
+      ]
+    },
+    {
+      "round": 1241,
+      "date": "2026-09-12",
+      "numbers": [
+        7,
+        13,
+        16,
+        23,
+        24,
+        43
+      ]
+    },
+    {
+      "round": 1242,
+      "date": "2026-09-19",
+      "numbers": [
+        2,
+        4,
+        10,
+        16,
+        31,
+        41
+      ]
+    },
+    {
+      "round": 1243,
+      "date": "2026-09-26",
+      "numbers": [
+        9,
+        18,
+        24,
+        38,
+        43,
+        44
+      ]
+    },
+    {
+      "round": 1244,
+      "date": "2026-10-03",
+      "numbers": [
+        1,
+        13,
+        18,
+        26,
+        34,
+        38
+      ]
+    },
+    {
+      "round": 1245,
+      "date": "2026-10-10",
+      "numbers": [
+        4,
+        5,
+        25,
+        28,
+        32,
+        42
+      ]
+    },
+    {
+      "round": 1246,
+      "date": "2026-10-17",
+      "numbers": [
+        16,
+        22,
+        23,
+        24,
+        27,
+        28
+      ]
+    },
+    {
+      "round": 1247,
+      "date": "2026-10-24",
+      "numbers": [
+        8,
+        14,
+        21,
+        22,
+        42,
+        45
+      ]
+    },
+    {
+      "round": 1248,
+      "date": "2026-10-31",
+      "numbers": [
+        16,
+        18,
+        27,
+        36,
+        38,
+        42
+      ]
+    },
+    {
+      "round": 1249,
+      "date": "2026-11-07",
+      "numbers": [
+        2,
+        11,
+        16,
+        25,
+        34,
+        35
+      ]
+    },
+    {
+      "round": 1250,
+      "date": "2026-11-14",
+      "numbers": [
+        1,
+        5,
+        18,
+        23,
+        27,
+        28
+      ]
+    },
+    {
+      "round": 1251,
+      "date": "2026-11-21",
+      "numbers": [
+        14,
+        18,
+        19,
+        29,
+        40,
+        45
+      ]
+    },
+    {
+      "round": 1252,
+      "date": "2026-11-28",
+      "numbers": [
+        9,
+        19,
+        23,
+        28,
+        33,
+        44
+      ]
+    }
+  ],
+  "counts": [
+    [
+      1,
+      8
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      9,
+      7
+    ],
+    [
+      10,
+      6
+    ],
+    [
+      11,
+      6
+    ],
+    [
+      12,
+      4
+    ],
+    [
+      13,
+      10
+    ],
+    [
+      14,
+      5
+    ],
+    [
+      15,
+      8
+    ],
+    [
+      16,
+      9
+    ],
+    [
+      17,
+      5
+    ],
+    [
+      18,
+      12
+    ],
+    [
+      19,
+      8
+    ],
+    [
+      20,
+      6
+    ],
+    [
+      21,
+      5
+    ],
+    [
+      22,
+      8
+    ],
+    [
+      23,
+      8
+    ],
+    [
+      24,
+      8
+    ],
+    [
+      25,
+      7
+    ],
+    [
+      26,
+      4
+    ],
+    [
+      27,
+      12
+    ],
+    [
+      28,
+      11
+    ],
+    [
+      29,
+      6
+    ],
+    [
+      30,
+      5
+    ],
+    [
+      31,
+      10
+    ],
+    [
+      32,
+      6
+    ],
+    [
+      33,
+      5
+    ],
+    [
+      34,
+      7
+    ],
+    [
+      35,
+      7
+    ],
+    [
+      36,
+      7
+    ],
+    [
+      37,
+      5
+    ],
+    [
+      38,
+      11
+    ],
+    [
+      39,
+      5
+    ],
+    [
+      40,
+      5
+    ],
+    [
+      41,
+      6
+    ],
+    [
+      42,
+      10
+    ],
+    [
+      43,
+      5
+    ],
+    [
+      44,
+      9
+    ],
+    [
+      45,
+      7
+    ]
+  ]
+}
+  </script>
+</div>
+<style>
+  #lotto-yearly-number-statistics {
+    display: grid;
+    gap: calc(var(--font-size-base) * 1.5);
+  }
+  #lotto-yearly-number-statistics .yearly-heading-group {
+    display: grid;
+    gap: calc(var(--font-size-base) * 0.25);
+    margin-bottom: calc(var(--font-size-base) * 1);
+  }
+  #lotto-yearly-number-statistics #lotto-yearly-selected {
+    margin-top: calc(var(--font-size-base) * 0.5);
+    margin-bottom: calc(var(--font-size-base) * 0.5);
+    overflow-wrap: anywhere;
+  }
+  #lotto-yearly-number-statistics .yearly-number-plot {
+    display: block;
+    width: 100%;
+  }
+  #lotto-yearly-number-statistics .yearly-number-plot text {
+    fill: var(--muted-foreground);
+  }
+  #lotto-yearly-number-statistics .yearly-number-plot .number-mark {
+    fill: var(--viz-series-1);
+  }
+  #lotto-yearly-number-statistics .yearly-number-plot .number-mark.is-selected {
+    fill: var(--viz-series-1);
+  }
+  #lotto-yearly-number-statistics .yearly-number-plot .draw-highlight {
+    fill: var(--muted);
+  }
+  #lotto-yearly-number-statistics .yearly-number-plot .axis-line {
+    stroke: var(--border);
+    stroke-width: 1;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    #lotto-yearly-number-statistics .yearly-number-plot .draw-highlight {
+      transition: x 180ms ease;
+    }
+    #lotto-yearly-number-statistics .yearly-number-plot .number-mark {
+      transition: r 180ms ease, opacity 180ms ease;
+    }
+  }
+</style>
+<script>
+  (() => {
+    const root = document.getElementById("lotto-yearly-number-statistics");
+    const data = JSON.parse(root.querySelector("[data-yearly-draws]").textContent);
+    const select = root.querySelector("#lotto-yearly-draw-select");
+    const plot = root.querySelector("[data-draw-plot]");
+    const summary = root.querySelector("#lotto-yearly-selected");
+    const byRound = new Map(data.draws.map(draw => [draw.round, draw]));
+    let selectedRound = data.draws[data.draws.length - 1].round;
+    let coordinates = new Map();
+    const ns = "http://www.w3.org/2000/svg";
+    const timestamp = value => Date.parse(value + "T00:00:00Z");
+
+    function restoreState(state) {
+      const saved = state && state.modelContent;
+      if (!saved || saved.view !== "lotto-yearly-number-statistics" || saved.version !== 1) return false;
+      if (!byRound.has(saved.selectedRound) || saved.selectedRound === selectedRound) return false;
+      selectedRound = saved.selectedRound;
+      return true;
+    }
+    restoreState(window.openai && window.openai.widgetState);
+    for (const draw of [...data.draws].reverse()) {
+      const option = document.createElement("option");
+      option.value = String(draw.round);
+      option.textContent = `${draw.date} · ${draw.round}회`;
+      select.appendChild(option);
+    }
+    root.querySelector("[data-period-label]").textContent =
+      `${data.periodStart}~${data.periodEnd} · ${data.draws.length}회 추첨 · 보너스 제외`;
+
+    function element(tag, attributes, text) {
+      const node = document.createElementNS(ns, tag);
+      for (const [name, value] of Object.entries(attributes || {})) node.setAttribute(name, String(value));
+      if (text !== undefined) node.textContent = text;
+      return node;
+    }
+
+    function updateSelection() {
+      const draw = byRound.get(selectedRound);
+      select.value = String(selectedRound);
+      summary.textContent = `${draw.date} · ${draw.round}회 · ${draw.numbers.join(" · ")}`;
+      const highlight = plot.querySelector(".draw-highlight");
+      if (highlight) highlight.setAttribute("x", coordinates.get(selectedRound) - 5);
+      for (const mark of plot.querySelectorAll(".number-mark")) {
+        const active = Number(mark.dataset.round) === selectedRound;
+        mark.classList.toggle("is-selected", active);
+        mark.setAttribute("r", active ? 4.3 : 2.5);
+        mark.setAttribute("opacity", active ? 1 : 0.55);
+      }
+    }
+
+    function renderPlot() {
+      const width = Math.max(1, plot.getBoundingClientRect().width);
+      const height = 365;
+      const left = 38, right = 14, top = 25, bottom = 55;
+      const plotWidth = Math.max(1, width - left - right);
+      const plotHeight = height - top - bottom;
+      const start = timestamp(data.periodStart), end = timestamp(data.periodEnd);
+      const x = value => left + 6 + ((timestamp(value) - start) / (end - start)) * Math.max(1, plotWidth - 12);
+      const y = value => top + ((46 - value) / 46) * plotHeight;
+      const svg = element("svg", {
+        class: "yearly-number-plot", width, height,
+        viewBox: `0 0 ${width} ${height}`, role: "img",
+        "aria-labelledby": "lotto-yearly-plot-title lotto-yearly-plot-desc"
+      });
+      svg.appendChild(element("title", {id: "lotto-yearly-plot-title"}, "날짜별 로또 당첨번호"));
+      svg.appendChild(element("desc", {id: "lotto-yearly-plot-desc"},
+        `${data.draws.length}개 추첨일의 본번호를 표시합니다. 가로축은 날짜, 세로축은 1부터 45까지 번호입니다. 날짜 선택 목록으로 각 회차의 번호 여섯 개를 확인할 수 있습니다.`));
+      coordinates = new Map(data.draws.map(draw => [draw.round, x(draw.date)]));
+      svg.appendChild(element("rect", {
+        class: "draw-highlight", x: coordinates.get(selectedRound) - 5,
+        y: top, width: 10, height: plotHeight, "pointer-events": "none"
+      }));
+      for (const tick of [1, 5, 10, 15, 20, 25, 30, 35, 40, 45]) {
+        const cy = y(tick);
+        svg.appendChild(element("line", {class: "axis-line", x1: left, x2: width - right, y1: cy, y2: cy, "pointer-events": "none"}));
+        svg.appendChild(element("text", {class: "text-small", x: left - 7, y: cy + 4, "text-anchor": "end"}, tick));
+      }
+      svg.appendChild(element("text", {class: "text-small", x: left, y: 13}, "번호"));
+      svg.appendChild(element("line", {class: "axis-line", x1: left, x2: width - right, y1: height - bottom, y2: height - bottom}));
+      const months = [];
+      const cursor = new Date(start);
+      cursor.setUTCDate(1);
+      cursor.setUTCMonth(cursor.getUTCMonth() + 1);
+      while (cursor.getTime() <= end) {
+        months.push(cursor.toISOString().slice(0, 10));
+        cursor.setUTCMonth(cursor.getUTCMonth() + 1);
+      }
+      const step = Math.max(1, Math.ceil(months.length / Math.max(2, Math.floor(plotWidth / 64))));
+      for (let i = 0; i < months.length; i += step) {
+        const position = x(months[i]);
+        svg.appendChild(element("line", {class: "axis-line", x1: position, x2: position, y1: height - bottom, y2: height - bottom + 4}));
+        svg.appendChild(element("text", {
+          class: "text-small", x: position, y: height - bottom + 20,
+          "text-anchor": position > width - 35 ? "end" : position < 30 ? "start" : "middle"
+        }, months[i].slice(2, 7).replace("-", ".")));
+      }
+      svg.appendChild(element("text", {class: "text-small", x: left + plotWidth / 2, y: height - 7, "text-anchor": "middle"}, "추첨일"));
+      for (const draw of data.draws) {
+        for (const number of draw.numbers) {
+          const active = draw.round === selectedRound;
+          svg.appendChild(element("circle", {
+            class: `number-mark${active ? " is-selected" : ""}`,
+            cx: x(draw.date), cy: y(number), r: active ? 4.3 : 2.5,
+            opacity: active ? 1 : 0.55, "data-round": draw.round,
+            "data-tooltip": `${draw.date} · ${draw.round}회 · ${number}번`,
+            "aria-label": `${draw.date}, ${draw.round}회, ${number}번`
+          }));
+        }
+      }
+      plot.replaceChildren(svg);
+    }
+
+    select.addEventListener("change", () => {
+      const next = Number(select.value);
+      if (!byRound.has(next) || next === selectedRound) return;
+      selectedRound = next;
+      updateSelection();
+      if (window.openai && typeof window.openai.setWidgetState === "function") {
+        window.openai.setWidgetState({
+          modelContent: {view: "lotto-yearly-number-statistics", version: 1, selectedRound,
+            selectedDate: byRound.get(selectedRound).date, periodStart: data.periodStart, periodEnd: data.periodEnd},
+          privateContent: null
+        }).catch(() => {});
+      }
+    });
+    function onGlobals(event) {
+      const state = event.detail && event.detail.globals && event.detail.globals.widgetState;
+      if (restoreState(state)) updateSelection();
+    }
+    window.addEventListener("openai:set_globals", onGlobals);
+    renderPlot();
+    updateSelection();
+    const resize = new ResizeObserver(renderPlot);
+    resize.observe(plot);
+    const cleanup = new MutationObserver(() => {
+      if (!root.isConnected) {
+        resize.disconnect();
+        window.removeEventListener("openai:set_globals", onGlobals);
+        cleanup.disconnect();
+      }
+    });
+    cleanup.observe(document.documentElement, {childList: true, subtree: true});
+  })();
+</script>
+<script type="module">
+  import { mountChart } from "https://persistent.oaistatic.com/plugins/visualize/charts/1.8.4/element.js";
+  const root = document.getElementById("lotto-yearly-number-statistics");
+  const section = root.querySelector("#lotto-yearly-frequency");
+  const config = JSON.parse(section.querySelector("[data-viz-chart]").textContent);
+  mountChart(section.querySelector("[data-viz-container]"), config);
+</script>

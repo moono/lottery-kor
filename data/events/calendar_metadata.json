@@ -1,0 +1,47 @@
+{
+  "generated_at_utc": "2026-12-02T01:13:54.688447+00:00",
+  "calendar_provider": "holidays",
+  "version": "0.110",
+  "calendar_documentation": "https://holidays.readthedocs.io/en/latest/auto_gen_docs/south_korea/",
+  "calendar_years": [
+    2002,
+    2027
+  ],
+  "holiday_date_count": 448,
+  "category": "public",
+  "observed": true,
+  "official_api_download": false,
+  "all_dates_individually_officially_verified": false,
+  "official_spot_checks": {
+    "2025-01-27": "임시공휴일",
+    "2025-01-28": "설날 전날",
+    "2025-01-29": "설날",
+    "2025-01-30": "설날 다음날",
+    "2025-10-05": "추석 전날",
+    "2025-10-06": "추석",
+    "2025-10-07": "추석 다음날",
+    "2025-10-08": "추석 대체 휴일",
+    "2026-02-16": "설날 전날",
+    "2026-02-17": "설날",
+    "2026-02-18": "설날 다음날",
+    "2026-09-24": "추석 전날",
+    "2026-09-25": "추석",
+    "2026-09-26": "추석 다음날",
+    "2026-05-01": "노동절",
+    "2026-07-17": "제헌절",
+    "2023-10-02": "임시공휴일"
+  },
+  "official_election_dates_verified": 18,
+  "official_sources": {
+    "kasi_2025": "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2025",
+    "kasi_2026": "https://www.kasi.re.kr/publication/post/newsMaterial/32031?cPage=3",
+    "temporary_2025_01_27": "https://www.korea.kr/news/policyNewsView.do?newsId=148938953",
+    "temporary_2023_10_02": "https://www.korea.kr/briefing/stateCouncilView.do?newsId=148919801",
+    "holiday_changes_2026": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156768474",
+    "elections_through_2025": "https://www.index.go.kr/unity/potal/main/EachDtlPageDetail.do?idx_cd=1747",
+    "election_2026": "https://www.korea.kr/news/policyNewsView.do?newsId=148963711",
+    "kasi_api_reference": "https://www.data.go.kr/data/15012690/openapi.do"
+  },
+  "calendar_sha256": "02db7228777d08b769bb230e2b9eb433835ca74fb8c861414acfc94e4f484b09",
+  "note": "Rule-generated calendar; official spot checks and all 18 in-range national election dates checked. Not an official API extract."
+}

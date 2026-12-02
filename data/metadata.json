@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-02T00:37:32.906394+00:00",
+  "draw_timezone": "Asia/Seoul",
+  "draw_count": 1252,
+  "first_draw": 1,
+  "last_draw": 1252,
+  "first_draw_date": "2002-12-07",
+  "last_draw_date": "2026-11-28",
+  "sources": {
+    "lotto_data": {
+      "url": "https://papaya5rhw1984.github.io/lotto-data/all.json",
+      "final_url": "https://papaya5rhw1984.github.io/lotto-data/all.json",
+      "fetched_at_utc": "2026-12-02T00:37:32.659223+00:00",
+      "http_status": 200,
+      "etag": "\"6b0b3d53-bf9cb\"",
+      "last_modified": "Sat, 28 Nov 2026 20:45:07 GMT",
+      "bytes": 784843,
+      "sha256": "e82015aba94876248892c84c072d3e9dc33ab740c1e76ac09d32cc59406d6078",
+      "raw_file": "raw/lotto_data.json"
+    },
+    "project_l": {
+      "url": "https://raw.githubusercontent.com/youngeun9100/project-l-data/main/data/winning_numbers.json",
+      "final_url": "https://raw.githubusercontent.com/youngeun9100/project-l-data/main/data/winning_numbers.json",
+      "fetched_at_utc": "2026-12-02T00:37:32.808644+00:00",
+      "http_status": 200,
+      "etag": "\"5cdf6093115b880f9573f759f981fbfe40cd6b90a595909efdffdc683555f176\"",
+      "last_modified": null,
+      "bytes": 220168,
+      "sha256": "a71e75006888b363d23597fed7e8ac59a0caecd2f6f4048c226a61f26f7668f9",
+      "raw_file": "raw/project_l.json"
+    }
+  },
+  "official_results_url": "https://www.dhlottery.co.kr/lt645/result",
+  "official_data_verified": false,
+  "monetary_data_cross_checked": false,
+  "source_collection_independence_verified": false,
+  "sales_volume_derivation": {
+    "formula": "sold_games_derived = sales_amount_krw / game_price_krw",
+    "unit": "games (six-number selections), not physical tickets or buyers",
+    "price_rules": [
+      {
+        "first_draw": 1,
+        "last_draw": 87,
+        "price_krw": 2000
+      },
+      {
+        "first_draw": 88,
+        "last_draw": null,
+        "price_krw": 1000
+      }
+    ],
+    "price_change_source": "https://m.korea.kr/news/policyNewsView.do?newsId=60009911",
+    "price_change_effective_date": "2004-08-01"
+  },
+  "validation": {
+    "continuous_draw_numbers": true,
+    "weekly_draw_dates": true,
+    "valid_numbers_and_bonus": true,
+    "matched_number_and_date_rows": 1252,
+    "missing_sales_amount_rows": 0,
+    "sales_exactly_divisible_by_game_price": true,
+    "missing_prize_entries_count": 16,
+    "missing_prize_entries": [
+      {
+        "draw_no": 1,
+        "rank": 1,
+        "missing_fields": [
+          "winners",
+          "prize"
+        ]
+      },
+      {
+        "draw_no": 3,
+        "rank": 2,
+        "missing_fields": [
+          "winners",
+          "prize"
+        ]
+      },
+      {
+        "draw_no": 4,
+        "rank": 1,
+        "missing_fields": [
+          "winners",
+          "prize"
+        ]
+      },
+      {
+        "draw_no": 5,
+        "rank": 1,
+        "missing_fields": [
+          "winners",
+          "prize"
+        ]
+      },
+      {
+        "draw_no": 5,
+        "rank": 2,
+        "missing_fields": [
+          "winners",
+          "prize"
+        ]
+      },
+      {
+        "draw_no": 7,
+        "rank": 1,
+        "missing_fields": [
+          "winners",
+          "prize"
+        ]
+      },
+      {
+        "draw_no": 8,
+        "rank": 1,
+        "missing_fields": [
+          "winners",
+          "prize"
+        ]
+      },
+      {
+        "draw_no": 9,
+        "rank": 1,
+        "missing_fields": [
+          "winners",
+          "prize"
+        ]
+      },
+      {
+        "draw_no": 13,
+        "rank": 1,
+        "missing_fields": [
+          "winners",
+          "prize"
+        ]
+      },
+      {
+        "draw_no": 18,
+        "rank": 1,
+        "missing_fields": [
+          "winners",
+          "prize"
+        ]
+      },
+      {
+        "draw_no": 24,
+        "rank": 1,
+        "missing_fields": [
+          "winners",
+          "prize"
+        ]
+      },
+      {
+        "draw_no": 41,
+        "rank": 1,
+        "missing_fields": [
+          "winners",
+          "prize"
+        ]
+      },
+      {
+        "draw_no": 71,
+        "rank": 1,
+        "missing_fields": [
+          "winners",
+          "prize"
+        ]
+      },
+      {
+        "draw_no": 289,
+        "rank": 1,
+        "missing_fields": [
+          "winners",
+          "prize"
+        ]
+      },
+      {
+        "draw_no": 295,
+        "rank": 1,
+        "missing_fields": [
+          "winners",
+          "prize"
+        ]
+      },
+      {
+        "draw_no": 463,
+        "rank": 1,
+        "missing_fields": [
+          "winners",
+          "prize"
+        ]
+      }
+    ],
+    "null_counts_by_column": {
+      "draw_no": 0,
+      "draw_date": 0,
+      "number_1": 0,
+      "number_2": 0,
+      "number_3": 0,
+      "number_4": 0,
+      "number_5": 0,
+      "number_6": 0,
+      "bonus_number": 0,
+      "sales_amount_krw": 0,
+      "game_price_krw": 0,
+      "sold_games_derived": 0,
+      "rank_1_winners": 14,
+      "rank_1_prize_krw": 14,
+      "rank_2_winners": 2,
+      "rank_2_prize_krw": 2,
+      "rank_3_winners": 0,
+      "rank_3_prize_krw": 0,
+      "rank_4_winners": 0,
+      "rank_4_prize_krw": 0,
+      "rank_5_winners": 0,
+      "rank_5_prize_krw": 0,
+      "rank_1_auto_winners": 267,
+      "rank_1_semi_auto_winners": 1044,
+      "rank_1_manual_winners": 419
+    }
+  },
+  "missing_value_policy": "Preserve missing source fields as JSON null / CSV empty; do not infer zero.",
+  "files": {
+    "raw/lotto_data.json": {
+      "bytes": 784843,
+      "sha256": "e82015aba94876248892c84c072d3e9dc33ab740c1e76ac09d32cc59406d6078"
+    },
+    "raw/project_l.json": {
+      "bytes": 220168,
+      "sha256": "a71e75006888b363d23597fed7e8ac59a0caecd2f6f4048c226a61f26f7668f9"
+    },
+    "lotto_draws.csv": {
+      "bytes": 162448,
+      "sha256": "1961d99d764bea5a2f8d242237348093abc5a62f26d186750a4a8e246d69ebe1"
+    },
+    "lotto_draws.json": {
+      "bytes": 886529,
+      "sha256": "35ee3fddae5e2a0bed3001d26f775b005429180638b57372954199e0b3f20e65"
+    }
+  }
+}
