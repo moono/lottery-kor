@@ -1,0 +1,69 @@
+name: Update lottery data
+
+on:
+  schedule:
+    # KST Sunday 22:15: Saturday upstream updates + 24h (and 15–45m margin).
+    - cron: '15 13 * * 0'
+    # KST Monday 10:15: Sunday upstream retries + 24h (and 15–45m margin).
+    - cron: '15 1 * * 1'
+    # KST Tuesday 10:15: one more attempt if either mirror was delayed.
+    - cron: '15 1 * * 2'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: lottery-data-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+      commit: ${{ steps.commit.outputs.commit }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Fetch, cross-check and rebuild statistics
+        run: python scripts/update_lotto_data.py --report /tmp/lottery-update.json
+      - name: Verify refreshed data and static build
+        run: |
+          python -m unittest discover -s tests -v
+          python scripts/build_pages.py
+      - name: Commit changed data
+        id: commit
+        run: |
+          git add data/lotto_draws.json data/lotto_draws.csv data/metadata.json data/raw/lotto_data.json data/raw/project_l.json data/analysis/event_statistics.json data/analysis/event_statistics_metadata.json data/analysis/monthly_number_statistics.csv data/analysis/event_number_statistics.csv data/analysis/event_draw_memberships.csv data/events/holiday_periods.json
+          if git diff --cached --quiet; then
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'data: refresh lottery draws and statistics'
+          git push origin "HEAD:${{ github.event.repository.default_branch }}"
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Write run summary
+        if: always()
+        run: |
+          if [ -f /tmp/lottery-update.json ]; then
+            cat /tmp/lottery-update.json >> "$GITHUB_STEP_SUMMARY"
+          fi
+  pages:
+    needs: update
+    if: needs.update.outputs.changed == 'true' && vars.ENABLE_PAGES == 'true'
+    # GITHUB_TOKEN pushes do not trigger another push workflow. Deploy explicitly.
+    uses: ./.github/workflows/pages.yml
+    with:
+      ref: ${{ needs.update.outputs.commit }}

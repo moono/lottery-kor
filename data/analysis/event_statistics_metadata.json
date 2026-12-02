@@ -1,8 +1,9 @@
 {
-  "generated_at_utc": "2026-12-02T01:17:53.485107+00:00",
+  "generated_at_utc": "2026-12-02T04:06:34.752212+00:00",
   "as_of": "2026-12-02",
   "source_draws_sha256": "35ee3fddae5e2a0bed3001d26f775b005429180638b57372954199e0b3f20e65",
   "source_calendar_sha256": "02db7228777d08b769bb230e2b9eb433835ca74fb8c861414acfc94e4f484b09",
+  "source_elections_sha256": "cd04660caefb89f7b850590f43655bdae0db6461cc93754b8f43fc4010367cf3",
   "bonus_included": false,
   "rate_definition": "number of distinct draws containing this number / number of distinct draws in the cohort",
   "holiday_period_definition": "Consecutive named public holidays and adjacent Saturday/Sunday days; ordinary weekends alone excluded. Five-day-week comparison convention applied uniformly to all years, not a claim about historical work schedules.",

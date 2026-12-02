@@ -2,6 +2,7 @@ import json
 import random
 import threading
 import unittest
+from unittest.mock import patch
 from collections import Counter
 from http.server import ThreadingHTTPServer
 from itertools import combinations
@@ -41,11 +42,13 @@ class GeneratorTests(unittest.TestCase):
 
     def test_empty_event_does_not_fall_back_to_random(self):
         options = {'scope': 'year', 'theme': 'event', 'event': 'presidential', 'phase': 'before'}
-        preview, counts, _ = self.data.cohort(options)
-        self.assertFalse(preview['can_generate'])
-        self.assertEqual(preview['draw_count'], 0)
-        with self.assertRaises(InputError) as context:
-            self.data.generate(options)
+        cohort = self.data.events['scopes']['year']['events']['presidential']['phases']['before']
+        with patch.dict(cohort, {'draw_numbers': []}):
+            preview, counts, _ = self.data.cohort(options)
+            self.assertFalse(preview['can_generate'])
+            self.assertEqual(preview['draw_count'], 0)
+            with self.assertRaises(InputError) as context:
+                self.data.generate(options)
         self.assertEqual(context.exception.status, 422)
 
     def test_invalid_event_and_scope_options(self):
@@ -123,7 +126,7 @@ class HttpTests(unittest.TestCase):
         status, _, body = self.request('/api/data')
         self.assertEqual(status, 200)
         payload = json.loads(body)
-        self.assertEqual(payload['draws'][-1]['numbers'], [9, 19, 23, 28, 33, 44])
+        self.assertEqual(payload['draws'][-1]['numbers'], LotteryData().draws[-1]['numbers'])
         status, _, body = self.request('/api/generate', b'{"theme":"random","count":5}')
         self.assertEqual(status, 200)
         self.assertEqual(len(json.loads(body)['sets']), 5)
@@ -134,8 +137,10 @@ class HttpTests(unittest.TestCase):
             self.assertEqual(status, 400)
             self.assertIn('application/json', headers['Content-Type'])
             self.assertTrue(json.loads(result)['error'])
-        status, _, _ = self.request('/api/generate', b'{"scope":"year","theme":"event","event":"presidential"}')
-        self.assertEqual(status, 422)
+        for group, event in LotteryData().events['scopes']['year']['events'].items():
+            if event['phases']['before']['draw_count'] == 0:
+                body = json.dumps({'scope': 'year', 'theme': 'event', 'event': group}).encode()
+                self.assertEqual(self.request('/api/generate', body)[0], 422)
 
     def test_static_and_download_allowlist(self):
         for path in ['/../README.md', '/.git/config', '/downloads/../metadata.json', '/not-found']:

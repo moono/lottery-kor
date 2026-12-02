@@ -66,7 +66,7 @@ class LotteryData:
     def combination_result(self, query):
         scope = query.get("scope", "all")
         size = integer(query.get("size", 2), "조합 크기", 2, 4)
-        minimum = integer(query.get("min_count", 2), "최소 출현", 1, 1252)
+        minimum = integer(query.get("min_count", 2), "최소 출현", 1, len(self.draws))
         limit = integer(query.get("limit", 20), "표시 개수", 5, 100)
         counts = self.combination_counts(scope, size)
         ordered = sorted(((c, n) for c, n in counts.items() if n >= minimum), key=lambda item: (-item[1], item[0]))
@@ -205,7 +205,7 @@ def handler_factory(data):
                     self.send_json(data.cohort(query)[0])
                 elif url.path == "/fonts/PretendardVariable.woff2":
                     self.send_body((STATIC / "fonts/PretendardVariable.woff2").read_bytes(), "font/woff2")
-                elif url.path in {"/", "/index.html", "/app.js", "/theme.js", "/styles.css", "/favicon.svg"}:
+                elif url.path in {"/", "/index.html", "/app.js", "/theme.js", "/static-api.js", "/styles.css", "/favicon.svg"}:
                     name = "index.html" if url.path == "/" else url.path[1:]
                     mime = {".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml"}
                     self.send_body((STATIC / name).read_bytes(), mime[Path(name).suffix] + "; charset=utf-8")

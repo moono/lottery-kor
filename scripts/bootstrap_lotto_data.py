@@ -138,9 +138,8 @@ def json_bytes(value):
     return (json.dumps(value, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
 
 
-def main():
-    with ThreadPoolExecutor(max_workers=2) as pool:
-        fetched = list(pool.map(fetch, SOURCES.items()))
+def build_artifacts(fetched):
+    """Prepare a validated snapshot in memory, without touching saved data."""
     documents = {name: parsed for name, _, parsed, _ in fetched}
     rows, missing_prizes = normalize(documents["lotto_data"], documents["project_l"])
     csv_buffer = io.StringIO(newline="")
@@ -194,6 +193,13 @@ def main():
         },
     }
     artifacts["metadata.json"] = json_bytes(metadata)
+    return rows, artifacts
+
+
+def main():
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        fetched = list(pool.map(fetch, SOURCES.items()))
+    rows, artifacts = build_artifacts(fetched)
     output = ROOT / "data"
     output.mkdir(parents=True, exist_ok=True)
     # Download and validate everything before replacing any saved snapshot.
@@ -208,7 +214,7 @@ def main():
             target.parent.mkdir(parents=True, exist_ok=True)
             (staging / name).replace(target)
     print(f"Saved {len(rows)} draws ({rows[0]['draw_date']} to {rows[-1]['draw_date']}) to {output}")
-    print(f"Number/date cross-check: {len(rows)} matched; missing prize entries: {len(missing_prizes)}")
+    print(f"Number/date cross-check: {len(rows)} matched")
 
 
 if __name__ == "__main__":

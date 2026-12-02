@@ -22,6 +22,11 @@ def main():
         page.on('pageerror', lambda error: errors.append(str(error)))
         page.on('response', lambda response: failures.append(f'{response.status} {response.url}') if response.status >= 400 else None)
         page.goto(args.url, wait_until='networkidle')
+        static = page.locator('meta[name="lotto-runtime"]').get_attribute('content') == 'static'
+        bootstrap = page.evaluate("""async () => (await fetch(new URL(
+          document.querySelector('meta[name="lotto-runtime"]').content === 'static' ? './data/bootstrap.json' : './api/data', location.href))).json()""")
+        year = bootstrap['events']['scopes']['year']
+        empty_event = next((g for g, e in year['events'].items() if not e['phases']['before']['draw_count']), None)
         page.evaluate('document.fonts.ready')
         assert page.evaluate('document.fonts.check("16px Pretendard", "한글")')
         expect(page.locator('#generate-button')).to_be_enabled()
@@ -44,20 +49,28 @@ def main():
         for theme in ['random', 'frequent', 'rare', 'recent', 'pair', 'triple', 'monthly', 'event', 'sales', 'prize']:
             page.locator(f'[data-theme="{theme}"]').click()
             expect(page.locator('#generate-button')).to_be_enabled()
-            with page.expect_response(lambda response: response.url.endswith('/api/generate') and response.request.method == 'POST') as response:
+            if static:
+                page.locator('#custom-count').fill('6')
                 page.locator('#generate-button').click()
-            assert response.value.status == 200
-            assert response.value.json()['basis']['theme'] == theme
+                expect(page.locator('.ticket')).to_have_count(6)
+                page.locator('[data-count="5"]').click()
+                page.locator('#generate-button').click()
+            else:
+                with page.expect_response(lambda response: response.url.endswith('/api/generate') and response.request.method == 'POST') as response:
+                    page.locator('#generate-button').click()
+                assert response.value.status == 200
+                assert response.value.json()['basis']['theme'] == theme
             expect(page.locator('.ticket')).to_have_count(5)
         page.locator('[data-theme="event"]').click()
         page.locator('#global-scope').select_option('year')
-        page.locator('#generator-event').select_option('presidential')
-        expect(page.locator('#generator-basis')).to_contain_text('추첨이 없습니다')
-        expect(page.locator('#generate-button')).to_be_disabled()
+        if empty_event:
+            page.locator('#generator-event').select_option(empty_event)
+            expect(page.locator('#generator-basis')).to_contain_text('추첨이 없습니다')
+            expect(page.locator('#generate-button')).to_be_disabled()
         page.locator('[data-page="frequency"]').click()
         expect(page.locator('[data-number]')).to_have_count(45)
         page.locator('[data-number="18"]').click()
-        expect(page.locator('#frequency-detail')).to_contain_text('18번 · 12회')
+        expect(page.locator('#frequency-detail')).to_contain_text(f"18번 · {year['baseline']['number_counts'][17]}회")
         page.locator('#global-scope').select_option('all')
         page.locator('[data-page="combinations"]').click()
         expect(page.locator('[data-combo]')).to_have_count(20)
@@ -70,9 +83,9 @@ def main():
         page.locator('[data-partner="1"]').click()
         expect(page.locator('#pair-detail')).to_contain_text('45 · 1 조합')
         page.locator('[data-page="yearly"]').click()
-        expect(page.locator('[data-draw]')).to_have_count(52)
+        expect(page.locator('[data-draw]')).to_have_count(year['baseline']['draw_count'])
         page.locator('[data-draw]').first.click()
-        expect(page.locator('#year-detail')).to_contain_text('1201회')
+        expect(page.locator('#year-detail')).to_contain_text(f"{year['baseline']['draw_numbers'][0]}회")
         page.locator('#calendar-year').select_option('2002')
         expect(page.locator('[data-draw]')).to_have_count(4)
         page.locator('#year-number').select_option('10')

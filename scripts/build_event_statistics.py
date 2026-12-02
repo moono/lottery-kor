@@ -9,6 +9,7 @@ from bisect import bisect_left, bisect_right
 from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 DAY = timedelta(days=1)
@@ -100,11 +101,8 @@ def check_period_examples(periods):
             raise ValueError(f"Unexpected holiday boundary: {first}~{last}")
 
 
-def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--as-of", type=date.fromisoformat, default=date(2026, 12, 2))
-    args = parser.parse_args()
-    source = ROOT / "data/lotto_draws.json"
+def build(root, as_of):
+    source = root / "data/lotto_draws.json"
     raw = json.loads(source.read_text(encoding="utf-8"))
     draws = [{"round": r["draw_no"], "date": date.fromisoformat(r["draw_date"]),
               "numbers": [r[f"number_{i}"] for i in range(1, 7)]} for r in raw]
@@ -112,14 +110,17 @@ def main():
         raise ValueError("Invalid winning numbers")
     if [r["round"] for r in draws] != list(range(1, len(draws) + 1)):
         raise ValueError("Draw sequence has gaps or duplicates")
-    calendar_path = ROOT / "data/events/kr_public_holidays.csv"
+    calendar_path = root / "data/events/kr_public_holidays.csv"
+    calendar_meta = json.loads((root / "data/events/calendar_metadata.json").read_text())
+    if as_of.year > calendar_meta["calendar_years"][1]:
+        raise ValueError("Public holiday calendar has expired; update the reviewed calendar first.")
     calendar = {date.fromisoformat(r["date"]): r["name"] for r in read_csv(calendar_path)}
     periods = make_holiday_periods(calendar)
     check_period_examples(periods)
     elections = [{
         "event_id": f"election-{r['date']}", "start": r["date"], "end": r["date"],
         "name": r["name"], "groups": ["elections", r["event_type"]],
-    } for r in read_csv(ROOT / "data/events/elections.csv")]
+    } for r in read_csv(root / "data/events/elections.csv")]
     by_round = {r["round"]: r for r in draws}
     draw_dates = [r["date"] for r in draws]
     events = periods + elections
@@ -138,14 +139,14 @@ def main():
                        "during": [r["round"] for r in during],
                        "after": [draws[after_idx]["round"]]})
     try:
-        recent_start = args.as_of.replace(year=args.as_of.year - 1)
+        recent_start = as_of.replace(year=as_of.year - 1)
     except ValueError:
-        recent_start = args.as_of.replace(year=args.as_of.year - 1, day=28)
+        recent_start = as_of.replace(year=as_of.year - 1, day=28)
     scopes = {
-        "all": (draws[0]["date"], args.as_of, "전체 이력"),
-        "year": (recent_start, args.as_of, "최근 1년"),
+        "all": (draws[0]["date"], as_of, "전체 이력"),
+        "year": (recent_start, as_of, "최근 1년"),
     }
-    result = {"as_of": args.as_of.isoformat(), "groups": GROUPS, "scopes": {}}
+    result = {"as_of": as_of.isoformat(), "groups": GROUPS, "scopes": {}}
     monthly_csv, event_csv, memberships = [], [], []
     for scope, (first, last, label) in scopes.items():
         included = [r for r in draws if first <= r["date"] <= last]
@@ -194,7 +195,7 @@ def main():
             "actual_start": included[0]["date"].isoformat(), "actual_end": included[-1]["date"].isoformat(),
             "baseline": baseline, "monthly": monthly, "events": group_results,
         }
-    destination = ROOT / "data/analysis"
+    destination = root / "data/analysis"
     destination.mkdir(parents=True, exist_ok=True)
     for filename, table in [("monthly_number_statistics.csv", monthly_csv),
                             ("event_number_statistics.csv", event_csv),
@@ -202,12 +203,13 @@ def main():
         write_csv(destination / filename, list(table[0]), table)
     (destination / "event_statistics.json").write_text(
         json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    (ROOT / "data/events/holiday_periods.json").write_text(
+    (root / "data/events/holiday_periods.json").write_text(
         json.dumps(periods, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     metadata = {
-        "generated_at_utc": datetime.now(timezone.utc).isoformat(), "as_of": args.as_of.isoformat(),
+        "generated_at_utc": datetime.now(timezone.utc).isoformat(), "as_of": as_of.isoformat(),
         "source_draws_sha256": hashlib.sha256(source.read_bytes()).hexdigest(),
         "source_calendar_sha256": hashlib.sha256(calendar_path.read_bytes()).hexdigest(),
+        "source_elections_sha256": hashlib.sha256((root / "data/events/elections.csv").read_bytes()).hexdigest(),
         "bonus_included": False,
         "rate_definition": "number of distinct draws containing this number / number of distinct draws in the cohort",
         "holiday_period_definition": "Consecutive named public holidays and adjacent Saturday/Sunday days; ordinary weekends alone excluded. Five-day-week comparison convention applied uniformly to all years, not a claim about historical work schedules.",
@@ -228,6 +230,14 @@ def main():
             event = scope["events"][group]
             print(group, "events", event["event_count"], "cohorts",
                   {p: s["draw_count"] for p, s in event["phases"].items() if p != "baseline"})
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--as-of", type=date.fromisoformat,
+                        default=datetime.now(ZoneInfo("Asia/Seoul")).date())
+    args = parser.parse_args()
+    build(ROOT, args.as_of)
 
 
 if __name__ == "__main__":

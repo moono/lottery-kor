@@ -47,6 +47,8 @@
 
 ## 다시 수집하기
 
+정기 갱신은 `python3 scripts/update_lotto_data.py`를 사용합니다. 통계 재생성까지 검증한 뒤 반영하고 동일 자료는 다시 쓰지 않습니다. 출처 일정과 실패 처리, GitHub Actions 및 Docker 운영 방법은 [갱신 안내](../docs/data-updates.md)에 있습니다. 아래 명령은 초기 적재 도구입니다.
+
 프로젝트 루트에서 Python 3 표준 라이브러리만으로 실행합니다.
 
 ```sh

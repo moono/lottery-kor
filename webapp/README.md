@@ -12,9 +12,12 @@ Python 표준 라이브러리 HTTP 서버와 HTML/CSS/JavaScript로 만든 로�
 - `static/index.html`: 앱 구조와 탐색 메뉴.
 - `static/styles.css`: 데스크톱·태블릿·모바일 화면.
 - `static/app.js`: 통계 화면, 필터, 차트, 결과 복사·저장.
+- `static/static-api.js`: Pages 정적 데이터 조회·브라우저 번호 생성. Python 서버 모드에서는 기존 API를 사용합니다.
 - `static/fonts/`: [Pretendard](https://github.com/orioncactus/pretendard) 가변 글꼴. SIL Open Font License 1.1 원문을 함께 포함합니다.
 
 외부 CDN을 사용하지 않아 첫 실행부터 한글 글꼴·차트·데이터가 모두 로컬에서 제공됩니다.
+
+`python3 scripts/build_pages.py`로 같은 화면과 기능을 GitHub Pages용 정적 앱으로 빌드할 수 있습니다. [Pages 안내](../docs/github-pages.md), [주간 갱신 안내](../docs/data-updates.md)를 참고하세요.
 
 ## 화면 테마
 
@@ -24,7 +27,7 @@ Python 표준 라이브러리 HTTP 서버와 HTML/CSS/JavaScript로 만든 로�
 
 ## 생성 방식
 
-1세트는 1~45의 서로 다른 6개 번호입니다. 각 번호를 뽑은 후 후보에서 제거하는 가중 추출을 사용하고, 한 요청 안에서 같은 세트는 다시 뽑습니다. Python `secrets.SystemRandom`을 사용합니다.
+1세트는 1~45의 서로 다른 6개 번호입니다. 각 번호를 뽑은 후 후보에서 제거하는 가중 추출을 사용하고, 한 요청 안에서 같은 세트는 다시 뽑습니다. 서버 모드는 Python `secrets.SystemRandom`, Pages는 Web Crypto를 사용합니다. 테마별 집계와 가중치 기준은 두 모드 모두 같은 Python 코드로 산출합니다.
 
 | 테마 | 방법 |
 | --- | --- |

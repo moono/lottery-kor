@@ -2,6 +2,12 @@
 
 한국 로또 6/45 분석을 위한 프로젝트입니다.
 
+## 주간 자동 갱신과 GitHub Pages
+
+- 데이터 출처의 토요일 갱신에서 하루 지난 **일요일 22:15 KST**에 수집합니다. 제공자 재시도 다음 날인 월요일 10:15, 지연 복구용 화요일 10:15에도 확인합니다. 두 출처를 대조하고 월별·행사별 통계를 함께 재생성하며 실패 시 기존 데이터를 유지합니다.
+- GitHub Actions가 갱신 데이터의 검증·커밋과 선택적 Pages 재배포를 처리합니다. 원격 Docker 서버용 수집·재시작 래퍼도 제공합니다. [갱신 일정·운영 안내](docs/data-updates.md)
+- `python3 scripts/build_pages.py`로 API 서버가 필요 없는 정적 앱을 빌드합니다. 기존 Docker 및 Python 실행 방식은 그대로 사용할 수 있습니다. [GitHub Pages 활성화·배포 안내](docs/github-pages.md)
+
 ## Docker Compose로 실행 (원격 서버)
 
 원격 서버의 프로젝트 폴더에서 실행합니다. Docker Engine과 `docker compose` 플러그인이 필요하며, 서버에 Python을 별도로 설치할 필요는 없습니다.
@@ -44,7 +50,7 @@ python3 -m webapp.server
 - **명절·이벤트**: 설·추석·공휴일·긴 연휴·선거 종류별 전/중/후 비교, 표본 수와 전체 기간 기준값, 생성 조건 연결.
 - **판매·당첨금**: 판매액·계산한 판매 게임 수·1등 당첨금·당첨 게임 수 추이, 회차별 조회.
 
-전체 이력과 최근 1년을 전환할 수 있습니다. 기준일은 저장된 분석 데이터의 `as_of`이며, 페이지를 열 때 자동으로 갱신하지 않습니다. 최근 1년은 현재 스냅샷에서 2025-12-02~2026-12-02입니다.
+전체 이력과 최근 1년을 전환할 수 있습니다. 기준일은 저장된 분석 데이터의 `as_of`이며 새 데이터 반영 시 한국 날짜로 갱신합니다. 페이지를 열 때 외부 출처를 직접 수집하지 않습니다.
 
 상단의 **자동 · 라이트 · 다크** 버튼으로 테마를 바꿀 수 있습니다. 기본값은 브라우저 설정을 따르는 자동이며, 수동 선택은 브라우저에 저장됩니다. 통계 색상과 번호·버튼의 글자 대비도 테마에 맞춰 조정합니다.
 
@@ -78,11 +84,10 @@ uv run --with playwright python tests/theme_browser.py
 
 월별·설날·추석·공휴일·선거일 전후 번호 통계는 [행사별 분석 설명](data/analysis/README.md)과 [집계 JSON](data/analysis/event_statistics.json)에 저장되어 있습니다.
 
-초기 데이터를 다시 내려받으려면 다음 명령을 실행합니다.
+번호·금액과 관련 통계를 함께 갱신하려면 다음 명령을 실행합니다.
 
 ```sh
-python3 scripts/bootstrap_lotto_data.py
-python3 scripts/build_event_statistics.py --as-of YYYY-MM-DD
+python3 scripts/update_lotto_data.py
 ```
 
-`YYYY-MM-DD`를 실제 분석 기준일로 바꿉니다. 데이터를 갱신한 뒤 웹앱 서버를 다시 시작해야 반영됩니다. 공휴일·선거 목록의 생성 범위를 벗어나는 새 기간은 달력과 선거 자료부터 갱신해야 합니다.
+데이터를 갱신한 뒤 웹앱 서버를 다시 시작해야 반영됩니다. Docker에서는 `bash scripts/update_data_and_restart.sh`가 변경이 있을 때 재시작까지 처리합니다. 초기 적재용 `bootstrap_lotto_data.py`도 유지하며, 공휴일·선거 달력은 비정기 발표를 검토한 뒤 별도로 갱신합니다.

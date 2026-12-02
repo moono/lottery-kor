@@ -54,12 +54,10 @@ ssh -N -L 18080:127.0.0.1:8080 사용자@원격서버
 현재 데이터는 서버 시작 시 메모리로 읽습니다. 호스트에서 데이터와 분석을 갱신한 다음 컨테이너를 다시 시작하세요.
 
 ```sh
-python3 scripts/bootstrap_lotto_data.py
-python3 scripts/build_event_statistics.py --as-of YYYY-MM-DD
-docker compose restart web
+bash scripts/update_data_and_restart.sh
 ```
 
-`YYYY-MM-DD`는 실제 기준일로 바꿉니다. 이 갱신 명령에는 호스트 Python이 필요합니다. 웹앱 컨테이너는 수집 작업을 자동 수행하지 않습니다. 공휴일·선거 데이터의 범위를 확장할 때에는 달력과 선거 목록도 갱신해야 합니다.
+이 갱신 명령에는 호스트 Python 3.10 이상이 필요합니다. 두 출처를 대조하고 통계 재생성까지 성공한 실제 변경이 있을 때만 `web`을 재시작합니다. 웹앱 컨테이너 자체는 수집 작업을 수행하지 않으며 [주간 갱신 안내](data-updates.md)의 호스트 cron으로 자동 실행할 수 있습니다. 공휴일·선거 달력은 비정기 발표를 검토한 뒤 별도로 갱신합니다.
 
 ## 운영 명령
 

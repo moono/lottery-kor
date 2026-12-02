@@ -43,6 +43,10 @@ def main():
         page = context.new_page()
         page.on('pageerror', lambda error: errors.append(str(error)))
         page.goto(args.url, wait_until='networkidle')
+        bootstrap = page.evaluate("""async () => (await fetch(new URL(
+          document.querySelector('meta[name="lotto-runtime"]').content === 'static' ? './data/bootstrap.json' : './api/data', location.href))).json()""")
+        empty_event = next((g for g in ['presidential', 'assembly', 'local']
+                            if not bootstrap['events']['scopes']['year']['events'][g]['event_count']), None)
         expect(page.locator('html')).to_have_attribute('data-color-mode', 'system')
         expect(page.locator('html')).to_have_attribute('data-theme', 'dark')
         assert page.evaluate('getComputedStyle(document.documentElement).colorScheme') == 'dark'
@@ -117,13 +121,14 @@ def main():
 
         page.locator('[data-page="events"]').click()
         page.locator('#global-scope').select_option('year')
-        page.locator('#event-group').select_option('presidential')
-        for mode in ['light', 'dark']:
-            page.locator(f'button[data-color-mode="{mode}"]').click()
-            expect(page.locator('.empty-cell')).to_have_count(90)
-            assert page.locator('.empty-cell').first.inner_text() == '—'
-            assert 'repeating-linear-gradient' in page.locator('.empty-cell').first.evaluate('n => getComputedStyle(n).backgroundImage')
-            assert not [c for c in page.evaluate(CONTRAST) if c['contrast'] < 4.5]
+        if empty_event:
+            page.locator('#event-group').select_option(empty_event)
+            for mode in ['light', 'dark']:
+                page.locator(f'button[data-color-mode="{mode}"]').click()
+                expect(page.locator('.empty-cell')).to_have_count(90)
+                assert page.locator('.empty-cell').first.inner_text() == '—'
+                assert 'repeating-linear-gradient' in page.locator('.empty-cell').first.evaluate('n => getComputedStyle(n).backgroundImage')
+                assert not [c for c in page.evaluate(CONTRAST) if c['contrast'] < 4.5]
         page.locator('button[data-color-mode="dark"]').focus()
         page.keyboard.press('Enter')
         expect(page.locator('html')).to_have_attribute('data-theme', 'dark')
