@@ -187,13 +187,73 @@ function drawList(rows, limit = 6) {
     )
     .join("")}</div>`;
 }
+const ratePalette = [
+  [241, 249, 245],
+  [195, 230, 209],
+  [127, 193, 157],
+  [48, 137, 101],
+  [7, 76, 57],
+];
+function rateScale(rates) {
+  const observed = rates.filter(Number.isFinite);
+  return {
+    min: observed.length ? Math.min(...observed) : null,
+    max: observed.length ? Math.max(...observed) : null,
+    hasMissing: observed.length < rates.length,
+  };
+}
+function rateColorStyle(rate, scale) {
+  if (!Number.isFinite(rate)) return "";
+  const fraction =
+    scale.max > scale.min
+      ? (rate - scale.min) / (scale.max - scale.min)
+      : rate > 0
+        ? 0.5
+        : 0;
+  const position =
+    Math.max(0, Math.min(1, fraction)) * (ratePalette.length - 1);
+  const index = Math.min(Math.floor(position), ratePalette.length - 2);
+  const rgb = ratePalette[index].map((channel, i) =>
+    Math.round(
+      channel + (ratePalette[index + 1][i] - channel) * (position - index),
+    ),
+  );
+  const linear = rgb.map((channel) => {
+    const value = channel / 255;
+    return value <= 0.04045 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4;
+  });
+  const luminance =
+    linear[0] * 0.2126 + linear[1] * 0.7152 + linear[2] * 0.0722;
+  const text =
+    (luminance + 0.05) / 0.05 >= 1.05 / (luminance + 0.05)
+      ? "#000000"
+      : "#ffffff";
+  return `--rate-fill:rgb(${rgb.join(",")});--rate-text:${text}`;
+}
+function rateLegend(scale) {
+  if (scale.min == null) return '<div class="heat-legend">표본 없음</div>';
+  const gradient = ratePalette.map((rgb) => `rgb(${rgb.join(",")})`).join(",");
+  return `<div class="heat-legend" data-color-min="${scale.min}" data-color-max="${scale.max}">
+    ${
+      scale.min === scale.max
+        ? `<span>출현율 ${pct(scale.min)} · 모든 값 동일</span>`
+        : `<span>낮음 ${pct(scale.min)}</span><span class="legend-gradient" style="background:linear-gradient(90deg,${gradient})" aria-hidden="true"></span><span>높음 ${pct(scale.max)}</span><span class="legend-note">현재 화면의 최저~최고</span>`
+    }
+    ${scale.hasMissing ? '<span class="legend-note">— 표본 없음</span>' : ""}
+  </div>`;
+}
 function numberGrid(
   counts,
   total,
   { selected = 0, attr = "number", omit = 0 } = {},
 ) {
   const max = Math.max(...counts, 1);
-  return `<div class="number-grid">${counts.map((c, i) => (i + 1 === omit ? "" : `<button class="number-tile ${selected === i + 1 ? "selected" : ""}" data-${attr}="${i + 1}" aria-pressed="${selected === i + 1}" aria-label="${i + 1}번, ${total}회 중 ${c}회, ${pct(total ? c / total : null)}"><span class="num">${String(i + 1).padStart(2, "0")}</span><span class="freq">${c}회 · ${pct(total ? c / total : null)}</span><span class="mini-track"><i style="width:${(c / max) * 100}%"></i></span></button>`)).join("")}</div>`;
+  const scale = rateScale(
+    counts.flatMap((c, i) =>
+      i + 1 === omit ? [] : [total ? c / total : null],
+    ),
+  );
+  return `<div class="number-grid">${counts.map((c, i) => (i + 1 === omit ? "" : `<button class="number-tile ${selected === i + 1 ? "selected" : ""}" style="${rateColorStyle(total ? c / total : null, scale)}" data-rate="${total ? c / total : ""}" data-${attr}="${i + 1}" aria-pressed="${selected === i + 1}" aria-label="${i + 1}번, ${total}회 중 ${c}회, ${pct(total ? c / total : null)}"><span class="num">${String(i + 1).padStart(2, "0")}</span><span class="freq">${c}회 · ${pct(total ? c / total : null)}</span><span class="mini-track"><i style="width:${(c / max) * 100}%"></i></span></button>`)).join("")}</div>${rateLegend(scale)}`;
 }
 function bars(
   items,
@@ -656,18 +716,18 @@ function renderYearly() {
 }
 
 function heatTable(cohorts, { type, selectedNumber, selectedKey }) {
+  // All columns, including the baseline, share the visible range.
+  const scale = rateScale(cohorts.flatMap((c) => c.number_rates));
   return `<div class="heat-wrap"><table class="heat-table ${type}"><thead><tr><th scope="col">번호</th>${cohorts.map((c) => `<th scope="col">${c.label}<br><span class="muted">${fmt.format(c.draw_count)}회</span></th>`).join("")}</tr></thead><tbody>${Array.from(
     { length: 45 },
     (_, i) =>
       `<tr><th scope="row">${i + 1}</th>${cohorts
         .map((c) => {
           const rate = c.number_rates[i];
-          return `<td><button class="heat-cell ${rate == null ? "empty-cell" : ""}" style="--strength:${rate == null ? 0 : 0.04 + Math.min(rate, 1) * 0.6}" data-heat-key="${c.key}" data-heat-number="${i + 1}" aria-pressed="${selectedNumber === i + 1 && String(selectedKey) === String(c.key)}" aria-label="${c.label}, ${i + 1}번, ${c.draw_count}회 중 ${c.number_counts[i]}회, ${pct(rate)}" title="${c.label} · ${i + 1}번: ${c.number_counts[i]} / ${c.draw_count}회">${pct(rate)}</button></td>`;
+          return `<td><button class="heat-cell ${rate == null ? "empty-cell" : ""}" style="${rateColorStyle(rate, scale)}" data-rate="${rate ?? ""}" data-heat-key="${c.key}" data-heat-number="${i + 1}" aria-pressed="${selectedNumber === i + 1 && String(selectedKey) === String(c.key)}" aria-label="${c.label}, ${i + 1}번, ${c.draw_count}회 중 ${c.number_counts[i]}회, ${pct(rate)}" title="${c.label} · ${i + 1}번: ${c.number_counts[i]} / ${c.draw_count}회">${pct(rate)}</button></td>`;
         })
         .join("")}</tr>`,
-  ).join(
-    "",
-  )}</tbody></table></div><div class="heat-legend"><span>출현율 0%</span><span class="legend-gradient"></span><span>100%</span></div>`;
+  ).join("")}</tbody></table></div>${rateLegend(scale)}`;
 }
 function renderMonthly() {
   const scope = data.events.scopes[state.scope],

@@ -703,7 +703,8 @@ h1 {
   gap: 8px;
 }
 .number-tile {
-  background: #f8fafb;
+  background: var(--rate-fill, #f8fafb);
+  color: var(--rate-text, var(--ink));
   border: 1px solid transparent;
   border-radius: 10px;
   padding: 11px 3px;
@@ -713,25 +714,27 @@ h1 {
 }
 .number-tile:hover,
 .number-tile.selected {
-  border-color: var(--teal);
-  background: var(--soft);
+  border-color: #163f31;
+  box-shadow:
+    0 0 0 1px #163f31,
+    inset 0 0 0 1px #fff;
 }
 .number-tile .num {
   font-size: 14px;
   font-weight: 650;
   display: block;
-  color: var(--ink);
+  color: inherit;
 }
 .number-tile .freq {
-  font-size: 10px;
-  color: var(--muted);
+  font-size: 11px;
+  color: inherit;
   display: block;
   margin: 5px 0 7px;
 }
 .number-tile .mini-track {
   height: 3px;
   width: 70%;
-  background: #e3eae8;
+  background: color-mix(in srgb, currentColor 15%, transparent);
   margin: auto;
   border-radius: 2px;
   overflow: hidden;
@@ -739,7 +742,7 @@ h1 {
 }
 .number-tile .mini-track i {
   display: block;
-  background: var(--teal);
+  background: currentColor;
   height: 100%;
 }
 .detail {
@@ -827,7 +830,7 @@ h1 {
 }
 .bar-fill {
   height: 100%;
-  background: #8bc0b0;
+  background: #31886c;
   min-width: 0;
   border-radius: 4px;
 }
@@ -875,33 +878,40 @@ h1 {
   border-radius: 4px;
   min-height: 28px;
   padding: 4px 0;
-  background: rgba(23, 121, 104, var(--strength));
-  font-size: 10px;
-  color: #244f45;
+  background: var(--rate-fill, #f4f5f6);
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--rate-text, var(--ink));
   white-space: nowrap;
 }
 .heat-cell[aria-pressed="true"] {
-  border-color: #17624e;
-  box-shadow: 0 0 0 1px #17624e;
+  border-color: #163f31;
+  box-shadow:
+    0 0 0 1px #163f31,
+    inset 0 0 0 1px #fff;
 }
 .heat-cell.empty-cell {
-  background: #f4f5f6;
-  color: #a6aeb5;
+  background: repeating-linear-gradient(135deg, #f3f4f6 0 4px, #e4e7eb 4px 6px);
+  color: #57616d;
 }
 .heat-legend {
   display: flex;
   justify-content: flex-end;
   align-items: center;
+  flex-wrap: wrap;
   gap: 9px;
-  font-size: 10px;
+  font-size: 11px;
   color: var(--muted);
   margin-top: 13px;
 }
 .legend-gradient {
   width: 90px;
-  height: 7px;
+  height: 9px;
+  flex-shrink: 0;
   border-radius: 4px;
-  background: linear-gradient(90deg, #f4f8f6, #8abfb0);
+}
+.legend-note {
+  white-space: nowrap;
 }
 .timeline-wrap {
   overflow: auto;
@@ -945,10 +955,10 @@ h1 {
   border-radius: 3px;
 }
 .timeline-dot.hit {
-  background: #5ca891;
+  background: #287e60;
 }
 .timeline-dot.highlight {
-  background: #c89839;
+  background: #a86515;
 }
 .timeline-note {
   font-size: 11px;
