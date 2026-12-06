@@ -1,33 +1,33 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-02T00:37:32.906394+00:00",
+  "generated_at_utc": "2026-12-06T21:15:01.326269+00:00",
   "draw_timezone": "Asia/Seoul",
-  "draw_count": 1252,
+  "draw_count": 1253,
   "first_draw": 1,
-  "last_draw": 1252,
+  "last_draw": 1253,
   "first_draw_date": "2002-12-07",
-  "last_draw_date": "2026-11-28",
+  "last_draw_date": "2026-12-05",
   "sources": {
     "lotto_data": {
       "url": "https://papaya5rhw1984.github.io/lotto-data/all.json",
       "final_url": "https://papaya5rhw1984.github.io/lotto-data/all.json",
-      "fetched_at_utc": "2026-12-02T00:37:32.659223+00:00",
+      "fetched_at_utc": "2026-12-06T21:15:01.284030+00:00",
       "http_status": 200,
-      "etag": "\"6b0b3d53-bf9cb\"",
-      "last_modified": "Sat, 28 Nov 2026 20:45:07 GMT",
-      "bytes": 784843,
-      "sha256": "e82015aba94876248892c84c072d3e9dc33ab740c1e76ac09d32cc59406d6078",
+      "etag": "\"6b147d34-bfc5f\"",
+      "last_modified": "Sat, 05 Dec 2026 21:08:04 GMT",
+      "bytes": 785503,
+      "sha256": "d82f4e4f32c855f6e6c54713ffb59577aa8dfa536d25edb36913a547e51a2973",
       "raw_file": "raw/lotto_data.json"
     },
     "project_l": {
       "url": "https://raw.githubusercontent.com/youngeun9100/project-l-data/main/data/winning_numbers.json",
       "final_url": "https://raw.githubusercontent.com/youngeun9100/project-l-data/main/data/winning_numbers.json",
-      "fetched_at_utc": "2026-12-02T00:37:32.808644+00:00",
+      "fetched_at_utc": "2026-12-06T21:15:01.195836+00:00",
       "http_status": 200,
-      "etag": "\"5cdf6093115b880f9573f759f981fbfe40cd6b90a595909efdffdc683555f176\"",
+      "etag": "\"b1aa47d69d1f3e3d7c3c077040e346cf71bf60ed3fb5f298e118fb015471b424\"",
       "last_modified": null,
-      "bytes": 220168,
-      "sha256": "a71e75006888b363d23597fed7e8ac59a0caecd2f6f4048c226a61f26f7668f9",
+      "bytes": 220345,
+      "sha256": "68fab660ac3cb10462d73767868b351eb2b89a4b3ff089505352de9e8d5cc8d0",
       "raw_file": "raw/project_l.json"
     }
   },
@@ -57,7 +57,7 @@
     "continuous_draw_numbers": true,
     "weekly_draw_dates": true,
     "valid_numbers_and_bonus": true,
-    "matched_number_and_date_rows": 1252,
+    "matched_number_and_date_rows": 1253,
     "missing_sales_amount_rows": 0,
     "sales_exactly_divisible_by_game_price": true,
     "missing_prize_entries_count": 16,
@@ -222,20 +222,20 @@
   "missing_value_policy": "Preserve missing source fields as JSON null / CSV empty; do not infer zero.",
   "files": {
     "raw/lotto_data.json": {
-      "bytes": 784843,
-      "sha256": "e82015aba94876248892c84c072d3e9dc33ab740c1e76ac09d32cc59406d6078"
+      "bytes": 785503,
+      "sha256": "d82f4e4f32c855f6e6c54713ffb59577aa8dfa536d25edb36913a547e51a2973"
     },
     "raw/project_l.json": {
-      "bytes": 220168,
-      "sha256": "a71e75006888b363d23597fed7e8ac59a0caecd2f6f4048c226a61f26f7668f9"
+      "bytes": 220345,
+      "sha256": "68fab660ac3cb10462d73767868b351eb2b89a4b3ff089505352de9e8d5cc8d0"
     },
     "lotto_draws.csv": {
-      "bytes": 162448,
-      "sha256": "1961d99d764bea5a2f8d242237348093abc5a62f26d186750a4a8e246d69ebe1"
+      "bytes": 162583,
+      "sha256": "404c39b6285e15ccfe6dd8ab6dd02df48d9e7ae2b782ff52685a348134478e36"
     },
     "lotto_draws.json": {
-      "bytes": 886529,
-      "sha256": "35ee3fddae5e2a0bed3001d26f775b005429180638b57372954199e0b3f20e65"
+      "bytes": 887237,
+      "sha256": "9cb7c0677e0e084afc6d8e967cbb31a849e7911ba647b5b8fd45870fa9f6eb76"
     }
   }
 }
