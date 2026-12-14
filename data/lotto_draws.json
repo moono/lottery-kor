@@ -33829,5 +33829,32 @@
     "rank_1_auto_winners": 9,
     "rank_1_semi_auto_winners": 1,
     "rank_1_manual_winners": 6
+  },
+  {
+    "draw_no": 1254,
+    "draw_date": "2026-12-12",
+    "number_1": 24,
+    "number_2": 33,
+    "number_3": 36,
+    "number_4": 39,
+    "number_5": 41,
+    "number_6": 43,
+    "bonus_number": 23,
+    "sales_amount_krw": 118150581000,
+    "game_price_krw": 1000,
+    "sold_games_derived": 118150581,
+    "rank_1_winners": 20,
+    "rank_1_prize_krw": 1465062394,
+    "rank_2_winners": 74,
+    "rank_2_prize_krw": 65993802,
+    "rank_3_winners": 3058,
+    "rank_3_prize_krw": 1596973,
+    "rank_4_winners": 148633,
+    "rank_4_prize_krw": 50000,
+    "rank_5_winners": 2515062,
+    "rank_5_prize_krw": 5000,
+    "rank_1_auto_winners": 13,
+    "rank_1_semi_auto_winners": 1,
+    "rank_1_manual_winners": 6
   }
 ]
