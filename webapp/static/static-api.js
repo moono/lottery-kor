@@ -1,4 +1,5 @@
 // The build exports cohorts from Python; only filtering and random sampling run here.
+import { generateHybrid } from "./hybrid.js";
 function integer(value, name, low, high) {
   if (
     !["number", "string"].includes(typeof value) ||
@@ -75,6 +76,15 @@ export function createStaticApi(loader = fetchJSON) {
     const count = integer(options.count ?? 5, "세트 수", 1, 100);
     const basis = await preview(options);
     if (!basis.can_generate) throw new Error(basis.reason);
+    if (basis.theme === "hybrid") {
+      const recipe = await load(`hybrid-${basis.scope}`);
+      return {
+        sets: generateHybrid(recipe, count, cryptoInteger),
+        count,
+        basis,
+        notice: "통계 점수는 과거 기록에 맞는 정도이며 당첨 확률이 아닙니다.",
+      };
+    }
     const anchors = ["pair", "triple"].includes(basis.theme)
       ? (
           await load(

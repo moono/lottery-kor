@@ -14,3 +14,7 @@ webapp/**/*.py[cod]
 !data/analysis/monthly_number_statistics.csv
 !data/analysis/event_number_statistics.csv
 !data/analysis/event_draw_memberships.csv
+!data/events/
+!data/events/calendar_metadata.json
+!data/events/holiday_periods.json
+!data/events/elections.csv

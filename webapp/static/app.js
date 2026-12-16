@@ -91,6 +91,7 @@ const pages = {
   ],
 };
 const themes = [
+  ["hybrid", "✦", "I'm feeling lucky", "여러 통계를 함께 반영한 종합 생성"],
   ["random", "↝", "완전 무작위", "모든 번호에 같은 가중치"],
   ["frequent", "↗", "자주 나온 번호", "출현 빈도에 가중치"],
   ["rare", "↘", "적게 나온 번호", "낮은 출현 빈도에 가중치"],
@@ -398,8 +399,8 @@ function render() {
 function renderGenerator() {
   const latest = data.draws.at(-1);
   content.innerHTML = `<div class="latest-strip"><div><span class="latest-title">최근 추첨 <strong>${latest.draw_no}회</strong></span><small>${latest.draw_date}</small></div><div class="row">${balls(latest.numbers)}<span class="bonus-plus">+</span>${ball(latest.bonus_number)}<span class="small muted">보너스</span></div></div>
-    <div class="section-grid"><section class="card"><div class="card-header"><div><h2>어떤 기록에서 시작할까요?</h2><p>테마의 기준에 따라 번호를 무작위로 조합합니다.</p></div><span class="pill">10 THEMES</span></div>
-    <div class="step-label"><span>01</span> 생성 테마 선택</div><div class="theme-grid">${themes.map(([id, icon, label, note]) => `<button class="theme" data-theme="${id}" aria-pressed="${state.theme === id}"><span class="theme-icon" aria-hidden="true">${icon}</span><span><strong>${label}</strong><small>${note}</small></span></button>`).join("")}</div>
+    <div class="section-grid"><section class="card"><div class="card-header"><div><h2>어떤 기록에서 시작할까요?</h2><p>테마의 기준에 따라 번호를 무작위로 조합합니다.</p></div><span class="pill">${themes.length} THEMES</span></div>
+    <div class="step-label"><span>01</span> 생성 테마 선택</div><div class="theme-grid">${themes.map(([id, icon, label, note]) => `<button class="theme ${id === "hybrid" ? "lucky-theme" : ""}" data-theme="${id}" aria-pressed="${state.theme === id}"><span class="theme-icon" aria-hidden="true">${icon}</span><span><strong>${label}</strong><small>${note}</small></span></button>`).join("")}</div>
     ${state.theme === "monthly" ? `<div class="sub-controls"><label>추첨월<select id="generator-month">${monthOptions(state.month)}</select></label></div>` : ""}
     ${state.theme === "event" ? `<div class="sub-controls"><label>행사<select id="generator-event">${eventOptions(state.event)}</select></label><label>추첨 시점<select id="generator-phase">${phaseOptions(state.event, state.phase)}</select></label></div>` : ""}
     <div class="divider"></div><div class="step-label"><span>02</span> 몇 개의 세트를 만들까요?</div><div class="quantity-row">${[1, 5, 10, 15, 20].map((n) => `<button class="quantity ${state.count === n ? "active" : ""}" data-count="${n}" aria-pressed="${state.count === n}">${n}개</button>`).join("")}<label class="small muted" for="custom-count">직접 입력</label><input id="custom-count" type="number" min="1" max="100" step="1" value="${state.count}" aria-label="생성 세트 수, 1부터 100"></div>
@@ -441,6 +442,10 @@ function renderGenerator() {
     };
   $("#generate-button").onclick = generate;
   $("#explore-theme").onclick = () => {
+    if (state.theme === "hybrid") {
+      go("about");
+      return;
+    }
     if (["pair", "triple"].includes(state.theme))
       state.comboSize = state.theme === "pair" ? 2 : 3;
     if (state.theme === "recent") state.year = "rolling";
@@ -487,7 +492,9 @@ function updateQuantity(sync = true) {
   });
   const button = $("#generate-button");
   button.textContent = validCount()
-    ? `${state.count}개 세트 만들기 ↗`
+    ? state.theme === "hybrid"
+      ? `I'm feeling lucky · ${state.count}세트 ↗`
+      : `${state.count}개 세트 만들기 ↗`
     : "1~100 사이 정수를 입력해 주세요";
   button.disabled = !validCount() || button.dataset.allowed !== "true";
 }
@@ -503,6 +510,15 @@ async function updatePreview() {
     if (seq !== previewSequence || state.page !== "generate") return;
     $("#generator-basis").innerHTML =
       `<strong>${escapeHTML(result.label)} · ${fmt.format(result.draw_count)}회 기준</strong><br>${result.period_start ? `${result.period_start} ~ ${result.period_end}<br>` : ""}${escapeHTML(result.method)}${result.notes.length ? `<br>${result.notes.map(escapeHTML).join("<br>")}` : ""}${result.reason ? `<div class="warning">${escapeHTML(result.reason)}</div>` : ""}`;
+    if (result.theme === "hybrid") {
+      const context = result.event_contexts
+        .map((c) => `${c.name} · ${phaseNames[c.phase]} (${c.group_label})`)
+        .join(" / ");
+      $("#generator-basis").insertAdjacentHTML(
+        "beforeend",
+        `<p class="lucky-context">기준 추첨일 <strong>${escapeHTML(result.target_date)}</strong><br>저장된 최신 회차의 다음 추첨일${context ? `<br>${escapeHTML(context)}` : ""}</p><details class="lucky-breakdown"><summary>통계별 반영 비중 보기</summary><ul>${result.components.map((c) => `<li><span>${escapeHTML(c.label)} <small>· ${fmt.format(c.draw_count)}회</small></span><strong>${(c.weight / 100).toFixed(1)}%</strong>${c.reason ? `<small class="lucky-reason">${escapeHTML(c.reason)}</small>` : ""}</li>`).join("")}</ul><p class="small">표본 수를 보정한 생성 비중입니다. 검증된 최적 비중이나 당첨 확률이 아닙니다.</p></details>`,
+      );
+    }
     button.dataset.allowed = String(result.can_generate);
     updateQuantity(false);
   } catch (error) {
@@ -536,6 +552,10 @@ async function generate() {
     if (state.page === "generate") updateQuantity(false);
   }
 }
+function luckySetDetails(set) {
+  if (set.score == null) return "";
+  return `<details class="lucky-breakdown"><summary>통계 점수 ${set.score.toFixed(2)} / 100 · 반영 내역</summary><ul>${set.contributions.map((c) => `<li><span>${escapeHTML(c.label)}</span><strong>${c.points.toFixed(2)}점</strong></li>`).join("")}</ul><p class="small">과거 통계와의 부합 점수이며 당첨 확률이 아닙니다. 항목별 반올림으로 합계에 차이가 있을 수 있습니다.</p></details>`;
+}
 function renderGenerationResults() {
   const result = state.generated;
   $("#result-count").textContent = result ? `${result.count} SETS` : "";
@@ -545,7 +565,7 @@ function renderGenerationResults() {
     return;
   }
   $("#generation-results").innerHTML =
-    `<p class="result-basis">${escapeHTML(result.basis.label)} · ${fmt.format(result.basis.draw_count)}회 기록 기반</p>${result.sets.map((set, i) => `<div class="ticket"><div class="ticket-heading"><span>SET ${String(i + 1).padStart(2, "0")}</span><button class="text-button" data-copy-set="${i}" aria-label="${i + 1}번 세트 복사">복사</button></div>${balls(set.numbers)}${set.anchor.length ? `<p class="ticket-note">함께 나온 조합 ${set.anchor.join(" · ")} 포함</p>` : ""}</div>`).join("")}<div class="result-actions"><button class="secondary" id="copy-all">전체 복사</button><button class="secondary" id="download-sets">CSV 저장 ↓</button></div>`;
+    `<p class="result-basis">${escapeHTML(result.basis.label)} · ${fmt.format(result.basis.draw_count)}회 기록 기반</p>${result.sets.map((set, i) => `<div class="ticket"><div class="ticket-heading"><span>SET ${String(i + 1).padStart(2, "0")}</span><button class="text-button" data-copy-set="${i}" aria-label="${i + 1}번 세트 복사">복사</button></div>${balls(set.numbers)}${set.anchor.length ? `<p class="ticket-note">함께 나온 조합 ${set.anchor.join(" · ")} 포함</p>` : ""}${luckySetDetails(set)}</div>`).join("")}<div class="result-actions"><button class="secondary" id="copy-all">전체 복사</button><button class="secondary" id="download-sets">CSV 저장 ↓</button></div>`;
   $$("[data-copy-set]").forEach(
     (b) =>
       (b.onclick = () =>
@@ -949,7 +969,7 @@ function drawTrend(node, rows, metric, selected, onSelect) {
 
 function renderAbout() {
   const m = data.metadata;
-  content.innerHTML = `<article class="card methodology"><section><h2>현재 데이터 스냅샷</h2><p>${m.first_draw_date}부터 ${m.last_draw_date}까지 ${fmt.format(m.draw_count)}회가 저장되어 있습니다. 분석 기준일은 ${data.events.as_of}입니다. 최근 1년은 이 기준일로부터 1년 전까지이며, 페이지를 열 때 자동으로 새 회차를 수집하지 않습니다.</p><p>번호와 날짜는 두 공개 데이터의 ${fmt.format(m.validation.matched_number_and_date_rows)}개 행을 대조했습니다. 공식 결과와 직접 대조한 데이터는 아니며, 두 자료의 수집 경로가 서로 독립적인지도 확인하지 못했습니다. 판매액·당첨금은 별도의 공식 검증이 완료되지 않았습니다.</p><div class="download-links"><a class="secondary" href="./downloads/lotto_draws.csv">전체 추첨 CSV ↓</a><a class="secondary" href="./downloads/monthly_number_statistics.csv">월별 통계 CSV ↓</a><a class="secondary" href="./downloads/event_number_statistics.csv">행사 통계 CSV ↓</a><a class="secondary" href="./downloads/event_draw_memberships.csv">행사·추첨 연결 CSV ↓</a></div></section><section><h2>번호를 생성하는 방식</h2><p>모든 세트는 1~45 중 중복 없는 번호 6개이며, 한 번의 생성 안에서 동일한 세트도 중복되지 않습니다. 무작위 테마는 동일 가중치, 빈도 테마는 해당 번호의 출현 횟수 + 1을 가중치로 뽑습니다. 저빈도 테마는 최다 출현 횟수 − 해당 번호의 횟수 + 1을 사용합니다.</p><p>조합 테마는 2회 이상 반복된 2개/3개 조합을 출현 횟수에 비례해 먼저 뽑고 나머지를 채웁니다. 월별·행사·판매량·당첨금 테마는 조건에 맞는 회차에서 번호별 빈도를 계산합니다. 판매량과 당첨금 테마는 각 지표 상위 25% 회차를 사용하며 경계의 동률을 포함합니다.</p><p>표본이 없는 조건은 생성하지 않습니다. 이 방식은 과거 기록을 활용한 선택 규칙이며 예측 모델이 아닙니다. 공정한 6/45 추첨에서 개별 6개 조합의 1등 확률은 모두 1 / 8,145,060입니다.</p></section><section><h2>통계의 분모와 행사 기간</h2><p>출현율은 그 번호 또는 조합이 나온 회차 수 ÷ 집계한 서로 다른 추첨 회차 수입니다. 보너스 번호는 제외합니다. 표본이 0이면 0% 대신 공란으로 표시합니다. 월별 통계는 양력 추첨월로 묶습니다.</p><p>공휴일과 인접한 토요일·일요일을 연속 기간으로 묶고 직전 1회, 기간 중 추첨 전부, 직후 1회를 비교합니다. 전후 추첨이 모두 분석 범위 안에 있는 행사만 포함합니다. 주 5일제 기준을 모든 연도에 같은 방식으로 적용한 분석 정의로, 과거 실제 근무 형태를 복원한 것은 아닙니다. 그룹과 시점 사이에 회차가 겹칠 수 있으므로 통계를 더하면 안 됩니다.</p><p>선거는 대통령선거·국회의원선거·전국동시지방선거이며 재보궐·사전투표는 제외합니다. 달력은 holidays 0.110의 규칙으로 생성 후 주요 날짜를 공식 자료와 대조했습니다. 전체 날짜를 공식 API에서 받은 자료는 아닙니다.</p></section><section><h2>출처</h2><ul><li><a href="${escapeHTML(m.sources.lotto_data.url)}" target="_blank" rel="noreferrer">회차별 번호·판매·당첨 데이터</a></li><li><a href="${escapeHTML(m.sources.project_l.url)}" target="_blank" rel="noreferrer">번호·날짜 교차 확인 자료</a></li><li><a href="https://www.kasi.re.kr/publication/post/newsMaterial/32031?cPage=3" target="_blank" rel="noreferrer">한국천문연구원 월력요항</a></li><li><a href="https://www.index.go.kr/unity/potal/main/EachDtlPageDetail.do?idx_cd=1747" target="_blank" rel="noreferrer">e-나라지표 공직선거 실시현황</a></li></ul></section></article>`;
+  content.innerHTML = `<article class="card methodology"><section><h2>현재 데이터 스냅샷</h2><p>${m.first_draw_date}부터 ${m.last_draw_date}까지 ${fmt.format(m.draw_count)}회가 저장되어 있습니다. 분석 기준일은 ${data.events.as_of}입니다. 최근 1년은 이 기준일로부터 1년 전까지이며, 페이지를 열 때 자동으로 새 회차를 수집하지 않습니다.</p><p>번호와 날짜는 두 공개 데이터의 ${fmt.format(m.validation.matched_number_and_date_rows)}개 행을 대조했습니다. 공식 결과와 직접 대조한 데이터는 아니며, 두 자료의 수집 경로가 서로 독립적인지도 확인하지 못했습니다. 판매액·당첨금은 별도의 공식 검증이 완료되지 않았습니다.</p><div class="download-links"><a class="secondary" href="./downloads/lotto_draws.csv">전체 추첨 CSV ↓</a><a class="secondary" href="./downloads/monthly_number_statistics.csv">월별 통계 CSV ↓</a><a class="secondary" href="./downloads/event_number_statistics.csv">행사 통계 CSV ↓</a><a class="secondary" href="./downloads/event_draw_memberships.csv">행사·추첨 연결 CSV ↓</a></div></section><section><h2>번호를 생성하는 방식</h2><p>I'm feeling lucky는 기간·최근 1년·월·연중 시기·행사·판매량·당첨금과 2·3·4개 반복 조합을 함께 반영합니다. 기준일은 저장된 최신 회차의 다음 추첨일이며, 표본 수가 적은 항목의 비중을 낮추고 같은 추첨 목록은 중복 반영하지 않습니다. 여러 후보 중 종합 점수를 가중치로 무작위 선택합니다. 점수는 과거 기록과의 부합 정도이며 당첨 확률이 아닙니다.</p><p>모든 세트는 1~45 중 중복 없는 번호 6개이며, 한 번의 생성 안에서 동일한 세트도 중복되지 않습니다. 무작위 테마는 동일 가중치, 빈도 테마는 해당 번호의 출현 횟수 + 1을 가중치로 뽑습니다. 저빈도 테마는 최다 출현 횟수 − 해당 번호의 횟수 + 1을 사용합니다.</p><p>조합 테마는 2회 이상 반복된 2개/3개 조합을 출현 횟수에 비례해 먼저 뽑고 나머지를 채웁니다. 월별·행사·판매량·당첨금 테마는 조건에 맞는 회차에서 번호별 빈도를 계산합니다. 판매량과 당첨금 테마는 각 지표 상위 25% 회차를 사용하며 경계의 동률을 포함합니다.</p><p>표본이 없는 조건은 생성하지 않습니다. 이 방식은 과거 기록을 활용한 선택 규칙이며 예측 모델이 아닙니다. 공정한 6/45 추첨에서 개별 6개 조합의 1등 확률은 모두 1 / 8,145,060입니다.</p></section><section><h2>통계의 분모와 행사 기간</h2><p>출현율은 그 번호 또는 조합이 나온 회차 수 ÷ 집계한 서로 다른 추첨 회차 수입니다. 보너스 번호는 제외합니다. 표본이 0이면 0% 대신 공란으로 표시합니다. 월별 통계는 양력 추첨월로 묶습니다.</p><p>공휴일과 인접한 토요일·일요일을 연속 기간으로 묶고 직전 1회, 기간 중 추첨 전부, 직후 1회를 비교합니다. 전후 추첨이 모두 분석 범위 안에 있는 행사만 포함합니다. 주 5일제 기준을 모든 연도에 같은 방식으로 적용한 분석 정의로, 과거 실제 근무 형태를 복원한 것은 아닙니다. 그룹과 시점 사이에 회차가 겹칠 수 있으므로 통계를 더하면 안 됩니다.</p><p>선거는 대통령선거·국회의원선거·전국동시지방선거이며 재보궐·사전투표는 제외합니다. 달력은 holidays 0.110의 규칙으로 생성 후 주요 날짜를 공식 자료와 대조했습니다. 전체 날짜를 공식 API에서 받은 자료는 아닙니다.</p></section><section><h2>출처</h2><ul><li><a href="${escapeHTML(m.sources.lotto_data.url)}" target="_blank" rel="noreferrer">회차별 번호·판매·당첨 데이터</a></li><li><a href="${escapeHTML(m.sources.project_l.url)}" target="_blank" rel="noreferrer">번호·날짜 교차 확인 자료</a></li><li><a href="https://www.kasi.re.kr/publication/post/newsMaterial/32031?cPage=3" target="_blank" rel="noreferrer">한국천문연구원 월력요항</a></li><li><a href="https://www.index.go.kr/unity/potal/main/EachDtlPageDetail.do?idx_cd=1747" target="_blank" rel="noreferrer">e-나라지표 공직선거 실시현황</a></li></ul></section></article>`;
 }
 
 $$("[data-page]").forEach(

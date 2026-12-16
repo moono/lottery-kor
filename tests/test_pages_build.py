@@ -25,7 +25,7 @@ class PagesBuildTests(unittest.TestCase):
             self.assertNotIn('src="/', (output / 'index.html').read_text())
             self.assertEqual({p.name for p in output.iterdir()},
                              {'index.html', 'styles.css', 'app.js', 'theme.js', 'static-api.js',
-                              'favicon.svg', '.nojekyll', 'fonts', 'data', 'downloads'})
+                              'hybrid.js', 'favicon.svg', '.nojekyll', 'fonts', 'data', 'downloads'})
             self.assertEqual(len(list((output / 'downloads').glob('*.csv'))), 4)
 
 

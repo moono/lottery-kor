@@ -11,6 +11,8 @@ COPY --chown=10001:10001 data/analysis/event_statistics.json \
     data/analysis/monthly_number_statistics.csv \
     data/analysis/event_number_statistics.csv \
     data/analysis/event_draw_memberships.csv ./data/analysis/
+COPY --chown=10001:10001 data/events/calendar_metadata.json \
+    data/events/holiday_periods.json data/events/elections.csv ./data/events/
 
 USER 10001:10001
 

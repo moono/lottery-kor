@@ -1589,3 +1589,38 @@ footer {
     scroll-behavior: auto !important;
   }
 }
+
+/* Hybrid theme and its optional score details use the active color tokens. */
+.lucky-theme {
+  grid-column: 1 / -1;
+}
+.lucky-context {
+  margin-top: 12px;
+}
+.lucky-breakdown {
+  margin-top: 12px;
+  font-size: 12px;
+  line-height: 1.65;
+}
+.lucky-breakdown summary {
+  cursor: pointer;
+  color: var(--ink);
+  padding: 6px 0;
+}
+.lucky-breakdown ul {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0;
+}
+.lucky-breakdown li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2px 12px;
+  padding: 5px 0;
+}
+.lucky-breakdown small {
+  color: var(--muted);
+}
+.lucky-reason {
+  grid-column: 1 / -1;
+}

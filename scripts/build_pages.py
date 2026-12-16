@@ -41,7 +41,7 @@ def build(output, root=ROOT):
     data = LotteryData(root)
     output.mkdir(parents=True, exist_ok=True)
     # Explicit allowlist: never copy .env, raw mirrors, source code or Git files.
-    for name in ("index.html", "styles.css", "app.js", "theme.js", "static-api.js", "favicon.svg"):
+    for name in ("index.html", "styles.css", "app.js", "theme.js", "static-api.js", "hybrid.js", "favicon.svg"):
         shutil.copyfile(root / "webapp/static" / name, output / name)
     shutil.copytree(root / "webapp/static/fonts", output / "fonts", dirs_exist_ok=True)
     index = output / "index.html"
@@ -60,6 +60,7 @@ def build(output, root=ROOT):
     save("bootstrap.json", data.bootstrap())
     save("previews.json", {preview_key(o): data.cohort(o)[0] for o in preview_options(data)})
     for scope in ("all", "year"):
+        save(f"hybrid-{scope}.json", data.hybrid_recipe(scope))
         for size in (2, 3, 4):
             counts = data.combination_counts(scope, size)
             ordered = sorted(counts.items(), key=lambda item: (-item[1], item[0]))

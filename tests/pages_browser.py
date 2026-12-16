@@ -11,6 +11,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts.build_pages import preview_options
 from webapp.server import LotteryData
+from webapp.hybrid import generate_sets, score_set
+from test_hybrid import DeterministicRandom
 
 
 def main():
@@ -58,10 +60,25 @@ def main():
                     assert row['numbers'] == sorted(row['numbers'])
                     assert all(1 <= n <= 45 for n in row['numbers'])
                     assert set(row['anchor']) <= set(row['numbers'])
+                    if theme == 'hybrid':
+                        scored = score_set(data.hybrid_recipe(scope), row['numbers'])
+                        assert row['score'] == scored['score']
+                        assert row['contributions'] == scored['contributions']
                     if theme in ['pair', 'triple']:
                         size = 2 if theme == 'pair' else 3
                         assert len(row['anchor']) == size
                         assert data.combination_counts(scope, size)[tuple(row['anchor'])] >= 2
+            actual = page.evaluate("""async (scope) => {
+              const {generateHybrid} = await import(new URL('./hybrid.js', location.href));
+              const recipe = await (await fetch(new URL(`./data/hybrid-${scope}.json`, location.href))).json();
+              let state = 2026;
+              return generateHybrid(recipe, 15, maximum => {
+                state = (Math.imul(1664525, state) + 1013904223) >>> 0;
+                return state % maximum;
+              });
+            }""", scope)
+            expected = json.loads(json.dumps(generate_sets(data.hybrid_recipe(scope), 15, DeterministicRandom())))
+            assert actual == expected, 'Hybrid Python/JavaScript sampling mismatch'
         for options in [{'count': 0}, {'count': 101}, {'count': True}, {'count': 1.2},
                         {'scope': 'invalid'}, {'theme': 'event', 'event': 'elections', 'phase': 'during'}]:
             assert page.evaluate("""async o => { try { await testApi('/api/generate', {body:JSON.stringify(o)}); return false; } catch { return true; } }""", options)

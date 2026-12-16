@@ -46,7 +46,7 @@ def main():
         page.locator('#custom-count').fill('0')
         expect(page.locator('#generate-button')).to_be_disabled()
         page.locator('[data-count="5"]').click()
-        for theme in ['random', 'frequent', 'rare', 'recent', 'pair', 'triple', 'monthly', 'event', 'sales', 'prize']:
+        for theme in ['hybrid', 'random', 'frequent', 'rare', 'recent', 'pair', 'triple', 'monthly', 'event', 'sales', 'prize']:
             page.locator(f'[data-theme="{theme}"]').click()
             expect(page.locator('#generate-button')).to_be_enabled()
             if static:
@@ -61,6 +61,16 @@ def main():
                 assert response.value.status == 200
                 assert response.value.json()['basis']['theme'] == theme
             expect(page.locator('.ticket')).to_have_count(5)
+        page.locator('[data-theme="hybrid"]').click()
+        expect(page.locator('[data-theme="hybrid"]')).to_contain_text("I'm feeling lucky")
+        expect(page.locator('#generate-button')).to_contain_text("I'm feeling lucky")
+        expect(page.locator('#generate-button')).to_be_enabled()
+        page.locator('#generate-button').click()
+        expect(page.locator('.ticket .lucky-breakdown')).to_have_count(5)
+        page.locator('#generator-basis summary').click()
+        expect(page.locator('#generator-basis .lucky-breakdown li')).to_have_count(10)
+        page.locator('.ticket .lucky-breakdown summary').first.click()
+        expect(page.locator('.ticket .lucky-breakdown').first).to_contain_text('당첨 확률이 아닙니다')
         page.locator('[data-theme="event"]').click()
         page.locator('#global-scope').select_option('year')
         if empty_event:
@@ -149,7 +159,7 @@ def main():
                 page.screenshot(path=str(output / f'webapp-{width}.png'), full_page=True)
         assert not errors, errors
         assert not failures, failures
-        report = {'status': 'passed', 'functional_checks': ['10 generator themes', '15 unique sets', 'CSV export', 'clipboard copy', 'invalid count', 'empty event cohort', 'frequency selection', '2/3/4-number combinations', 'pair selection', 'year/date selection', 'monthly-to-generator handoff', 'event-to-generator handoff', 'financial missing values', 'bundled Korean font'], 'responsive_checks': page_checks, 'javascript_errors': errors, 'http_errors': failures}
+        report = {'status': 'passed', 'functional_checks': ['11 generator themes', '15 unique sets', 'CSV export', 'clipboard copy', 'invalid count', 'empty event cohort', 'frequency selection', '2/3/4-number combinations', 'pair selection', 'year/date selection', 'monthly-to-generator handoff', 'event-to-generator handoff', 'financial missing values', 'bundled Korean font'], 'responsive_checks': page_checks, 'javascript_errors': errors, 'http_errors': failures}
         (output / 'report.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
         print(json.dumps({'status':'passed', 'functional_checks':len(report['functional_checks']), 'responsive_checks':len(page_checks), 'javascript_errors':errors}, ensure_ascii=False))
         browser.close()

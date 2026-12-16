@@ -12,7 +12,8 @@ fingerprint=$(python3 - <<'PY'
 from pathlib import Path
 import hashlib
 h = hashlib.sha256()
-for name in ['data/lotto_draws.json', 'data/metadata.json', 'data/analysis/event_statistics.json']:
+for name in ['data/lotto_draws.json', 'data/metadata.json', 'data/analysis/event_statistics.json',
+             'data/events/calendar_metadata.json', 'data/events/holiday_periods.json', 'data/events/elections.csv']:
     h.update(Path(name).read_bytes())
 print(h.hexdigest())
 PY

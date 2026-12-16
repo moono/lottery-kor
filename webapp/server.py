@@ -10,10 +10,12 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from itertools import combinations
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
+from webapp.hybrid import build_recipe, generate_sets
 
 ROOT = Path(__file__).resolve().parents[1]
 STATIC = ROOT / "webapp/static"
 THEMES = {
+    "hybrid": "I'm feeling lucky",
     "random": "완전 무작위", "frequent": "자주 나온 번호", "rare": "적게 나온 번호",
     "recent": "최근 1년", "pair": "함께 나온 두 번호", "triple": "함께 나온 세 번호",
     "monthly": "월별 번호", "event": "명절·공휴일·선거",
@@ -59,6 +61,10 @@ class LotteryData:
             raise InputError("분석 기간이 올바르지 않습니다.")
         return [self.by_round[n] for n in self.events["scopes"][name]["baseline"]["draw_numbers"]]
 
+    @lru_cache(maxsize=2)
+    def hybrid_recipe(self, scope):
+        return build_recipe(self, scope)
+
     @lru_cache(maxsize=32)
     def combination_counts(self, scope, size):
         return Counter(c for r in self.scope(scope) for c in combinations(r["numbers"], size))
@@ -82,6 +88,9 @@ class LotteryData:
             raise InputError("지원하지 않는 테마입니다.")
         scope = options.get("scope", "all")
         rows = self.scope(scope)
+        if theme == "hybrid":
+            preview = self.hybrid_recipe(scope)["preview"]
+            return preview, Counter(dict(enumerate(preview["counts"], 1))), []
         label = THEMES[theme]
         notes = []
         anchors = []
@@ -146,6 +155,10 @@ class LotteryData:
             raise InputError(preview["reason"], 422)
         rng = rng or secrets.SystemRandom()
         theme = preview["theme"]
+        if theme == "hybrid":
+            return {"sets": generate_sets(self.hybrid_recipe(preview["scope"]), count, rng),
+                    "count": count, "basis": preview,
+                    "notice": "통계 점수는 과거 기록에 맞는 정도이며 당첨 확률이 아닙니다."}
         maximum = max(frequencies.values(), default=0)
         weights = {n: 1 if theme == "random" else maximum - frequencies[n] + 1 if theme == "rare"
                    else frequencies[n] + 1 for n in range(1, 46)}
@@ -205,7 +218,7 @@ def handler_factory(data):
                     self.send_json(data.cohort(query)[0])
                 elif url.path == "/fonts/PretendardVariable.woff2":
                     self.send_body((STATIC / "fonts/PretendardVariable.woff2").read_bytes(), "font/woff2")
-                elif url.path in {"/", "/index.html", "/app.js", "/theme.js", "/static-api.js", "/styles.css", "/favicon.svg"}:
+                elif url.path in {"/", "/index.html", "/app.js", "/theme.js", "/static-api.js", "/hybrid.js", "/styles.css", "/favicon.svg"}:
                     name = "index.html" if url.path == "/" else url.path[1:]
                     mime = {".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml"}
                     self.send_body((STATIC / name).read_bytes(), mime[Path(name).suffix] + "; charset=utf-8")
